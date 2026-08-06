@@ -1,0 +1,21 @@
+{
+  "name": "friendly-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "chunk": "node tools/pipeline/bin/chunk.js",
+    "translate": "node tools/pipeline/bin/translate.js",
+    "qa": "node tools/pipeline/bin/qa.js",
+    "seed": "node tools/pipeline/bin/seed.js"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.65.0"
+  }
+}
