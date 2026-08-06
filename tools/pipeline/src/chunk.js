@@ -20,9 +20,13 @@ export function chunkText({ slug, text }) {
   let pendingHeading = null;
 
   const flush = () => {
-    if (buffer.length === 0) return;
+    if (buffer.length === 0 && !pendingHeading) return;
     const body = buffer.join("");
-    const original = pendingHeading ? `${pendingHeading}\n${body}` : body;
+    const original = pendingHeading
+      ? body
+        ? `${pendingHeading}\n${body}`
+        : pendingHeading
+      : body;
     chunks.push({
       _id: `${slug}-${String(chunks.length).padStart(4, "0")}`,
       sutra_slug: slug,
@@ -39,8 +43,11 @@ export function chunkText({ slug, text }) {
       pendingHeading = line;
       continue;
     }
+    let firstOnLine = true;
     for (const s of splitSentences(line)) {
-      buffer.push(s);
+      const prefixed = firstOnLine && buffer.length > 0 ? `\n${s}` : s;
+      firstOnLine = false;
+      buffer.push(prefixed);
       const chars = buffer.join("").length;
       if (
         buffer.length >= MAX_SENTENCES ||

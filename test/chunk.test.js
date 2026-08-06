@@ -45,6 +45,26 @@ describe("chunkText", () => {
     expect(chunks[1].original).toBe("法会因由分第一\n丙。丁。");
   });
 
+  it("keeps a heading with no following body as its own chunk", () => {
+    const chunks = chunkText({ slug: "x", text: "甲。乙。\n法会因由分第一" });
+    expect(chunks[0].original).toBe("甲。乙。");
+    expect(chunks[1].original).toBe("法会因由分第一");
+  });
+
+  it("keeps a heading immediately followed by another heading as its own chunk", () => {
+    const chunks = chunkText({
+      slug: "x",
+      text: "法会因由分第一\n善现启请分第二\n甲。乙。",
+    });
+    expect(chunks[0].original).toBe("法会因由分第一");
+    expect(chunks[1].original).toBe("善现启请分第二\n甲。乙。");
+  });
+
+  it("preserves the line break between a terminator-less line and the next sentence line", () => {
+    const chunks = chunkText({ slug: "x", text: "南无阿弥陀佛\n甲。乙。丙。" });
+    expect(chunks[0].original).toBe("南无阿弥陀佛\n甲。乙。丙。");
+  });
+
   it("is deterministic across repeated runs", () => {
     const text = Array.from({ length: 30 }, (_, i) => sentence(i)).join("");
     const a = chunkText({ slug: "x", text });
