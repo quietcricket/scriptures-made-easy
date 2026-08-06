@@ -269,7 +269,10 @@ Create `test/chunk.test.js`:
 import { describe, it, expect } from "vitest";
 import { chunkText } from "../tools/pipeline/src/chunk.js";
 
-const sentence = (n) => `这是第${n}句话,长度大约二十来个汉字用于测试分块逻辑。`;
+// ~44 chars each, so three of them clear the 120-character threshold
+// while two do not — that is what the threshold test below depends on.
+const sentence = (n) =>
+  `这是第${n}句话,内容较长,用来测试分块逻辑是否会在满三句且超过一百二十个字符时正确断开。`;
 
 describe("chunkText", () => {
   it("assigns zero-padded contiguous ids", () => {
