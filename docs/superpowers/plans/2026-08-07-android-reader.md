@@ -1118,27 +1118,51 @@ git commit -m "feat(pipeline): publish content bundle and deploy to EC2"
 - Consumes: nothing.
 - Produces: a buildable, testable Android project. `./gradlew test` and `./gradlew assembleDebug` both succeed headlessly. Every later Android task depends on this.
 
-- [ ] **Step 1: Install the Android SDK on the build machine**
+- [ ] **Step 1: Install the toolchain — no sudo, no global config changes**
 
-JDK 17 is required. Check it first: `java -version` should report 17.x. On Arch: `sudo pacman -S jdk17-openjdk` and select it with `sudo archlinux-java set java-17-openjdk`.
+This machine has `mise` (already managing Node) but no JDK and no Gradle. Install both through mise, scoped to this project, rather than system-wide with `pacman` — no root required, and removing `mise.toml` fully reverts it.
 
-Then install the command-line SDK tools:
+Create `mise.toml` at the repository root:
+
+```toml
+[tools]
+java = "temurin-17"
+gradle = "8.11.1"
+```
+
+Then, from the repository root:
+
+```bash
+mise install
+mise exec -- java -version   # expect openjdk 17.x
+mise exec -- gradle --version
+```
+
+Next install the Android SDK command-line tools. These live outside the repo (they are ~1GB and machine-scoped, not project-scoped):
 
 ```bash
 mkdir -p ~/android-sdk/cmdline-tools
 cd ~/android-sdk/cmdline-tools
 curl -fsSL -o tools.zip https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
 unzip -q tools.zip && rm tools.zip && mv cmdline-tools latest
+cd -
 export ANDROID_HOME="$HOME/android-sdk"
-export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
-yes | sdkmanager --licenses
-sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+yes | mise exec -- "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses
+mise exec -- "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
+  "platform-tools" "platforms;android-35" "build-tools;35.0.0"
 ```
 
-Add the `ANDROID_HOME` and `PATH` exports to `~/.bashrc` so later steps and future sessions find them.
+**Do not modify `~/.bashrc` or any other file outside this repository.** Gradle finds the SDK through `android/local.properties`, which is the idiomatic mechanism and is already gitignored:
 
-Verify: `sdkmanager --list_installed`
+```bash
+mkdir -p android
+printf 'sdk.dir=%s/android-sdk\n' "$HOME" > android/local.properties
+```
+
+Verify: `mise exec -- "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --list_installed`
 Expected: lists `platform-tools`, `platforms;android-35`, `build-tools;35.0.0`.
+
+Every later Gradle command in this plan runs under mise, e.g. `mise exec -- ./gradlew test`.
 
 - [ ] **Step 2: Write the Gradle configuration**
 
@@ -1371,12 +1395,12 @@ class SmokeTest {
 From `android/`:
 
 ```bash
-gradle wrapper --gradle-version 8.11.1
-./gradlew test
-./gradlew assembleDebug
+mise exec -- gradle wrapper --gradle-version 8.11.1
+mise exec -- ./gradlew test
+mise exec -- ./gradlew assembleDebug
 ```
 
-If the `gradle` command is not installed, install it (`sudo pacman -S gradle`) only to generate the wrapper; afterwards always use `./gradlew`.
+`gradle` itself comes from mise (Step 1) and is used only to generate the wrapper; every command after that goes through `./gradlew`.
 
 Expected: `test` passes 1 test; `assembleDebug` produces `app/build/outputs/apk/debug/app-debug.apk`.
 
