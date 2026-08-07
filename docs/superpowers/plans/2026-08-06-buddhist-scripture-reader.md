@@ -1,5 +1,11 @@
 # 佛典白话阅读器 Implementation Plan
 
+> **SUPERSEDED by `2026-08-07-android-reader.md`.** The WeChat mini app was
+> abandoned (类目 approval unobtainable); the target is now an Android APK.
+> Tasks 1–3 of this plan (project scaffold, CBETA cleaner, deterministic
+> chunker) were completed and remain valid — the successor plan carries them
+> forward. Tasks 8–15 are void.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Build a WeChat mini app that reads Buddhist scriptures in modern Chinese, where every chunk has three pre-generated translation variants the reader can switch between, plus an offline Node pipeline that produces those translations.
