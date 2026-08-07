@@ -51,6 +51,7 @@ export async function translateAll({
   retries = 3,
   now = () => new Date().toISOString(),
   onProgress = null,
+  onRecord = null,
 }) {
   const done = new Map(existing.map((t) => [t._id, t]));
   const pending = jobs.filter((job) => !done.has(job.id));
@@ -69,7 +70,7 @@ export async function translateAll({
         try {
           const text = (await run(job.prompt, job)).trim();
           if (!text) throw new Error("empty response");
-          translations.push({
+          const record = {
             _id: job.id,
             chunk_id: job.chunkId,
             style: job.style,
@@ -77,7 +78,9 @@ export async function translateAll({
             model: MODEL,
             prompt_version: PROMPT_VERSION,
             created_at: now(),
-          });
+          };
+          translations.push(record);
+          if (onRecord) onRecord(record);
           lastError = null;
           break;
         } catch (error) {

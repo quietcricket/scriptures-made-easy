@@ -1,5 +1,5 @@
 import { spawn } from "node:child_process";
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -97,6 +97,22 @@ function runCodex(prompt) {
   });
 }
 
+// Writes atomically: a kill mid-write must never leave translations.json truncated
+// or corrupt, since the next run loads it straight back in as `existing`.
+function flush(records) {
+  const sorted = [...records].sort((a, b) => a._id.localeCompare(b._id));
+  const tmpPath = `${translationsPath}.tmp-${process.pid}`;
+  writeFileSync(tmpPath, JSON.stringify(sorted, null, 2) + "\n");
+  renameSync(tmpPath, translationsPath);
+}
+
+// Persisted incrementally so a run killed partway through (roughly 20 minutes for
+// the full corpus) doesn't lose everything it already completed. Flushed every 10
+// successful translations rather than after every single one to avoid rewriting a
+// (potentially large) file hundreds of times.
+const persisted = [...existing];
+let sinceFlush = 0;
+
 const { translations, failures } = await translateAll({
   jobs,
   existing,
@@ -105,11 +121,19 @@ const { translations, failures } = await translateAll({
   onProgress: (done, total) => {
     if (done % 10 === 0 || done === total) console.log(`  ${done}/${total}`);
   },
+  onRecord: (record) => {
+    persisted.push(record);
+    sinceFlush++;
+    if (sinceFlush >= 10) {
+      flush(persisted);
+      sinceFlush = 0;
+    }
+  },
 });
 
 // Sorted so re-runs produce a stable diff rather than reordering the whole file.
 translations.sort((a, b) => a._id.localeCompare(b._id));
-writeFileSync(translationsPath, JSON.stringify(translations, null, 2) + "\n");
+flush(translations);
 console.log(`wrote ${translations.length} translations`);
 
 if (failures.length > 0) {

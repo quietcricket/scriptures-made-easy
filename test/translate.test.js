@@ -167,4 +167,47 @@ describe("translateAll", () => {
     expect(events).toHaveLength(6);
     expect(events.at(-1)).toEqual([6, 6]);
   });
+
+  it("fires onRecord once per successful translation, matching the returned records", async () => {
+    const jobs = buildJobs({ chunks, glossary });
+    const seen = [];
+    const { translations } = await translateAll({
+      jobs,
+      run: async () => "译文",
+      now: NOW,
+      onRecord: (record) => seen.push(record),
+    });
+
+    expect(seen).toHaveLength(6);
+    expect(seen.map((r) => r._id).sort()).toEqual(translations.map((t) => t._id).sort());
+    for (const record of seen) {
+      expect(translations).toContainEqual(record);
+    }
+  });
+
+  it("does not fire onRecord for failed or already-existing jobs", async () => {
+    const jobs = buildJobs({ chunks, glossary });
+    const existing = [{ _id: "x-0000::plain", chunk_id: "x-0000", style: "plain", text: "旧译文" }];
+    const seen = [];
+
+    const { failures } = await translateAll({
+      jobs: [
+        ...jobs,
+        { id: "bad::plain", chunkId: "bad", style: "plain", prompt: "p" },
+      ],
+      existing,
+      run: async (prompt, job) => {
+        if (job.id.startsWith("bad")) throw new Error("always fails");
+        return "新译文";
+      },
+      retries: 1,
+      now: NOW,
+      onRecord: (record) => seen.push(record),
+    });
+
+    expect(failures.map((f) => f.id)).toEqual(["bad::plain"]);
+    expect(seen.map((r) => r._id)).not.toContain("x-0000::plain");
+    expect(seen.map((r) => r._id)).not.toContain("bad::plain");
+    expect(seen).toHaveLength(5);
+  });
 });
