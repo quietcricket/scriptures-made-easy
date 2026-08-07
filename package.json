@@ -12,7 +12,9 @@
     "chunk": "node tools/pipeline/bin/chunk.js",
     "translate": "node tools/pipeline/bin/translate.js",
     "qa": "node tools/pipeline/bin/qa.js",
-    "seed": "node tools/pipeline/bin/seed.js"
+    "seed": "node tools/pipeline/bin/seed.js",
+    "publish": "node tools/pipeline/bin/publish.js",
+    "deploy": "bash tools/pipeline/bin/deploy.sh"
   },
   "devDependencies": {
     "vitest": "^2.1.0"
