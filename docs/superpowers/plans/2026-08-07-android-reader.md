@@ -4,9 +4,9 @@
 
 **Goal:** Ship an Android APK that reads Buddhist scriptures in modern Chinese, where every passage has three pre-generated translation variants the reader can switch between, fed by an offline Node pipeline that publishes JSON to an EC2 host.
 
-**Architecture:** Three pieces. The Node pipeline (`tools/pipeline/`) cleans CBETA text, chunks it into frozen-ID passages, calls the Claude Message Batches API three times per chunk, and publishes `manifest.json` + `sutras/<slug>.json` — rsynced to EC2 *and* copied into the app's assets as an offline seed. nginx on EC2 serves those files over HTTPS as static content; there is no API and no writes in v1. The Android app (Kotlin + Compose) loads the bundled seed on first launch, then syncs any sutra whose `content_version` advanced, storing content in Room and reader preferences in DataStore.
+**Architecture:** Three pieces. The Node pipeline (`tools/pipeline/`) cleans CBETA text, chunks it into frozen-ID passages, invokes the local Codex CLI three times per chunk (once per style), and publishes `manifest.json` + `sutras/<slug>.json` — rsynced to EC2 *and* copied into the app's assets as an offline seed. nginx on EC2 serves those files over HTTPS as static content; there is no API and no writes in v1. The Android app (Kotlin + Compose) loads the bundled seed on first launch, then syncs any sutra whose `content_version` advanced, storing content in Room and reader preferences in DataStore.
 
-**Tech Stack:** Node 20 (ESM, Vitest, `@anthropic-ai/sdk`); Kotlin 2.0 + Jetpack Compose, Room, DataStore, OkHttp, kotlinx.serialization; Gradle KTS; JDK 17.
+**Tech Stack:** Node 20 (ESM, Vitest) driving the Codex CLI; Kotlin 2.0 + Jetpack Compose, Room, DataStore, OkHttp, kotlinx.serialization; Gradle KTS; JDK 17.
 
 **Supersedes:** `2026-08-06-buddhist-scripture-reader.md`. Its Tasks 1–3 (project scaffold, CBETA cleaner, deterministic chunker) are **already complete and committed** — do not redo them. Its Tasks 8–15 (CloudBase seeding, WeChat mini app) are void. This plan's Tasks 1–4 are the surviving pipeline tasks from that plan, renumbered.
 
@@ -14,14 +14,15 @@
 
 - **Node side:** Node 20+. ESM only (`"type": "module"`). No TypeScript. Tests in `test/**/*.test.js` under Vitest.
 - **Android side:** Kotlin 2.0.21, JDK 17, `compileSdk` 35, `targetSdk` 35, `minSdk` 26. Gradle Kotlin DSL (`.kts`), never Groovy.
-- Model for all translation calls: `claude-opus-5`. Exact string, no date suffix.
+- Translation runs through the locally installed **Codex CLI**, model `gpt-5.6-sol` (exact string — the bare `5.6-sol` is rejected by the server). Invocation:
+  `codex exec -m gpt-5.6-sol --ignore-user-config --sandbox read-only --ephemeral --skip-git-repo-check -o <file> <prompt>`.
+  Auth comes from the user's existing ChatGPT login; there is no API key and no per-token billing.
 - **Chunk IDs are frozen.** Format `` `${sutra_slug}-${String(seq).padStart(4, "0")}` `` — e.g. `xinjing-0007`, `seq` 0-indexed. Once published, IDs and boundaries never change; re-chunking means a new sutra version, never an in-place edit.
 - The three style keys are exactly `literal`, `plain`, `gloss`. They are JSON keys, Room column values, and DataStore values — they must match in every layer.
-- The app never calls an LLM. No API keys ship in the APK.
+- The app never calls an LLM. No API keys or model credentials ship in the APK.
 - All remote content is fetched over **HTTPS**. Cleartext HTTP stays blocked by the default network security config.
 - Reading progress, per-chunk variant choices, and settings are local to the device. v1 writes nothing to the server.
 - All Chinese UI copy is Simplified Chinese.
-- `ANTHROPIC_API_KEY` comes from the environment. Never write a key into a file.
 - Package name: `com.fojing.reader`.
 
 ---
@@ -245,160 +246,431 @@ git commit -m "feat(pipeline): add three style personas and term glossary"
 
 ---
 
-### Task 3: Batch translation runner
+### Task 3: Translation runner (Codex CLI)
 
 **Files:**
 - Create: `tools/pipeline/src/translate.js`
 - Create: `tools/pipeline/bin/translate.js`
+- Test: `test/translate.test.js`
+- Modify: `package.json` (drop the unused `@anthropic-ai/sdk` dependency)
 
 **Interfaces:**
 - Consumes: `STYLES`, `buildSystemPrompt`, `buildUserPrompt` (Task 2); `data/chunks.json` (Task 1).
 - Produces:
-  - `buildBatchRequests({ chunks, glossary }) -> Array<{ custom_id, params }>` — `custom_id` is `` `${chunk._id}::${style.key}` ``
-  - `parseBatchResults(results) -> Array<{ _id, chunk_id, style, text, model, prompt_version, created_at }>`
+  - `buildJobs({ chunks, glossary }) -> Array<{ id, chunkId, style, prompt }>` — `id` is `` `${chunk._id}::${style.key}` ``
+  - `translateAll({ jobs, existing, run, concurrency, now, retries }) -> Promise<{ translations, failures }>`
+  - `MODEL`, `PROMPT_VERSION`
   - CLI writing `tools/pipeline/data/translations.json`
 
-Uses the Message Batches API — 50% cheaper than standard rates, results within an hour.
+There is no batch API here — each job is one `codex exec` invocation, roughly 7–8 seconds. At ~300 chunks × 3 styles that is ~900 invocations: about two hours serial, about twenty minutes at six-way concurrency. Two properties follow from that and are requirements, not niceties:
 
-- [ ] **Step 1: Write the request builder and result parser**
+- **Resumable.** A run that dies at job 600 must not redo the first 599. `translateAll` skips any job already present in `existing`, and the CLI loads `translations.json` as `existing` and writes it back incrementally.
+- **Retried.** A single flaky invocation must not poison a two-hour run. Each job retries up to `retries` times before being recorded as a failure; failures never abort the run.
+
+`run` is injected, which is what makes all of this unit-testable without spawning a single process.
+
+- [ ] **Step 1: Write the failing test**
+
+Create `test/translate.test.js`:
+
+```javascript
+import { describe, it, expect } from "vitest";
+import { buildJobs, translateAll, MODEL, PROMPT_VERSION } from "../tools/pipeline/src/translate.js";
+
+const chunks = [
+  { _id: "x-0000", sutra_slug: "x", seq: 0, original: "甲。" },
+  { _id: "x-0001", sutra_slug: "x", seq: 1, original: "乙。" },
+];
+const glossary = { 般若: "智慧" };
+
+const NOW = () => "2026-08-07T00:00:00.000Z";
+
+describe("buildJobs", () => {
+  it("creates one job per chunk per style", () => {
+    const jobs = buildJobs({ chunks, glossary });
+    expect(jobs).toHaveLength(6);
+    expect(new Set(jobs.map((j) => j.style))).toEqual(new Set(["literal", "plain", "gloss"]));
+  });
+
+  it("ids each job as chunkId::style", () => {
+    const jobs = buildJobs({ chunks, glossary });
+    expect(jobs.map((j) => j.id)).toContain("x-0000::plain");
+  });
+
+  it("includes the neighbouring chunks as context in the prompt", () => {
+    const jobs = buildJobs({ chunks, glossary });
+    const second = jobs.find((j) => j.id === "x-0001::plain");
+    expect(second.prompt).toContain("【上文】");
+    expect(second.prompt).toContain("甲。");
+    expect(second.prompt).toContain("【本段】");
+  });
+
+  it("omits the context markers at the corpus edges", () => {
+    const jobs = buildJobs({ chunks, glossary });
+    const first = jobs.find((j) => j.id === "x-0000::plain");
+    expect(first.prompt).not.toContain("【上文】");
+    expect(first.prompt).toContain("【下文】");
+  });
+
+  it("carries the glossary into every prompt", () => {
+    const jobs = buildJobs({ chunks, glossary });
+    for (const job of jobs) expect(job.prompt).toContain("般若 → 智慧");
+  });
+});
+
+describe("translateAll", () => {
+  it("returns one record per job with provenance fields", async () => {
+    const jobs = buildJobs({ chunks, glossary });
+    const { translations, failures } = await translateAll({
+      jobs,
+      run: async () => "译文",
+      now: NOW,
+    });
+
+    expect(failures).toEqual([]);
+    expect(translations).toHaveLength(6);
+    expect(translations[0]).toMatchObject({
+      style: expect.any(String),
+      text: "译文",
+      model: MODEL,
+      prompt_version: PROMPT_VERSION,
+      created_at: "2026-08-07T00:00:00.000Z",
+    });
+  });
+
+  it("skips jobs already present in existing, and keeps them in the output", async () => {
+    const jobs = buildJobs({ chunks, glossary });
+    const existing = [{ _id: "x-0000::plain", chunk_id: "x-0000", style: "plain", text: "旧译文" }];
+    const seen = [];
+
+    const { translations } = await translateAll({
+      jobs,
+      existing,
+      run: async (prompt, job) => {
+        seen.push(job.id);
+        return "新译文";
+      },
+      now: NOW,
+    });
+
+    expect(seen).not.toContain("x-0000::plain");
+    expect(seen).toHaveLength(5);
+    expect(translations.find((t) => t._id === "x-0000::plain").text).toBe("旧译文");
+    expect(translations).toHaveLength(6);
+  });
+
+  it("retries a failing job and succeeds on a later attempt", async () => {
+    let attempts = 0;
+    const { translations, failures } = await translateAll({
+      jobs: [{ id: "a::plain", chunkId: "a", style: "plain", prompt: "p" }],
+      run: async () => {
+        attempts++;
+        if (attempts < 3) throw new Error("codex blew up");
+        return "终于成功";
+      },
+      retries: 3,
+      now: NOW,
+    });
+
+    expect(attempts).toBe(3);
+    expect(failures).toEqual([]);
+    expect(translations[0].text).toBe("终于成功");
+  });
+
+  it("records a failure after exhausting retries without aborting the run", async () => {
+    const { translations, failures } = await translateAll({
+      jobs: [
+        { id: "bad::plain", chunkId: "bad", style: "plain", prompt: "p" },
+        { id: "good::plain", chunkId: "good", style: "plain", prompt: "p" },
+      ],
+      run: async (prompt, job) => {
+        if (job.id.startsWith("bad")) throw new Error("always fails");
+        return "好";
+      },
+      retries: 2,
+      now: NOW,
+    });
+
+    expect(failures.map((f) => f.id)).toEqual(["bad::plain"]);
+    expect(translations.map((t) => t._id)).toEqual(["good::plain"]);
+  });
+
+  it("treats an empty response as a failure rather than storing a blank translation", async () => {
+    const { translations, failures } = await translateAll({
+      jobs: [{ id: "a::plain", chunkId: "a", style: "plain", prompt: "p" }],
+      run: async () => "   ",
+      retries: 1,
+      now: NOW,
+    });
+
+    expect(translations).toEqual([]);
+    expect(failures).toHaveLength(1);
+  });
+
+  it("never exceeds the configured concurrency", async () => {
+    let inFlight = 0;
+    let peak = 0;
+    const jobs = Array.from({ length: 20 }, (_, i) => ({
+      id: `c${i}::plain`, chunkId: `c${i}`, style: "plain", prompt: "p",
+    }));
+
+    await translateAll({
+      jobs,
+      concurrency: 4,
+      now: NOW,
+      run: async () => {
+        inFlight++;
+        peak = Math.max(peak, inFlight);
+        await new Promise((r) => setTimeout(r, 5));
+        inFlight--;
+        return "好";
+      },
+    });
+
+    expect(peak).toBeLessThanOrEqual(4);
+    expect(peak).toBeGreaterThan(1);
+  });
+
+  it("reports progress through the onProgress callback", async () => {
+    const jobs = buildJobs({ chunks, glossary });
+    const events = [];
+    await translateAll({
+      jobs,
+      run: async () => "译文",
+      now: NOW,
+      onProgress: (done, total) => events.push([done, total]),
+    });
+    expect(events).toHaveLength(6);
+    expect(events.at(-1)).toEqual([6, 6]);
+  });
+});
+```
+
+- [ ] **Step 2: Run it to verify it fails**
+
+Run: `npx vitest run test/translate.test.js`
+Expected: FAIL — `Failed to resolve import "../tools/pipeline/src/translate.js"`.
+
+- [ ] **Step 3: Write the implementation**
 
 Create `tools/pipeline/src/translate.js`:
 
 ```javascript
 import { STYLES, buildSystemPrompt, buildUserPrompt } from "./styles.js";
 
-export const MODEL = "claude-opus-5";
+export const MODEL = "gpt-5.6-sol";
 export const PROMPT_VERSION = 1;
 
-export function buildBatchRequests({ chunks, glossary }) {
+/**
+ * One job per (chunk, style). Codex takes a single prompt string, so the system
+ * and user halves are concatenated here rather than sent as separate roles.
+ */
+export function buildJobs({ chunks, glossary }) {
   const bySutra = new Map();
   for (const chunk of chunks) {
     if (!bySutra.has(chunk.sutra_slug)) bySutra.set(chunk.sutra_slug, []);
     bySutra.get(chunk.sutra_slug).push(chunk);
   }
 
-  const requests = [];
+  const jobs = [];
   for (const style of STYLES) {
     const system = buildSystemPrompt(style, glossary);
     for (const list of bySutra.values()) {
       list.forEach((chunk, i) => {
-        requests.push({
-          custom_id: `${chunk._id}::${style.key}`,
-          params: {
-            model: MODEL,
-            max_tokens: 4000,
-            system: [
-              { type: "text", text: system, cache_control: { type: "ephemeral" } },
-            ],
-            messages: [
-              {
-                role: "user",
-                content: buildUserPrompt({
-                  prev: list[i - 1]?.original ?? null,
-                  current: chunk.original,
-                  next: list[i + 1]?.original ?? null,
-                }),
-              },
-            ],
-          },
+        const user = buildUserPrompt({
+          prev: list[i - 1]?.original ?? null,
+          current: chunk.original,
+          next: list[i + 1]?.original ?? null,
+        });
+        jobs.push({
+          id: `${chunk._id}::${style.key}`,
+          chunkId: chunk._id,
+          style: style.key,
+          prompt: `${system}\n\n---\n\n${user}`,
         });
       });
     }
   }
-  return requests;
+  return jobs;
 }
 
-export function parseBatchResults(results) {
-  const out = [];
-  for (const result of results) {
-    const [chunk_id, style] = result.custom_id.split("::");
-    if (result.result.type !== "succeeded") {
-      console.error(`FAILED ${result.custom_id}: ${result.result.type}`);
-      continue;
+/**
+ * Runs every job through `run`, at most `concurrency` at a time.
+ *
+ * Jobs already present in `existing` are skipped and passed straight through, so
+ * a run interrupted after hundreds of invocations resumes instead of restarting.
+ * A job that keeps failing is recorded in `failures` and never aborts the run.
+ */
+export async function translateAll({
+  jobs,
+  existing = [],
+  run,
+  concurrency = 6,
+  retries = 3,
+  now = () => new Date().toISOString(),
+  onProgress = null,
+}) {
+  const done = new Map(existing.map((t) => [t._id, t]));
+  const pending = jobs.filter((job) => !done.has(job.id));
+
+  const translations = [...done.values()];
+  const failures = [];
+  let completed = 0;
+  let cursor = 0;
+
+  async function worker() {
+    while (cursor < pending.length) {
+      const job = pending[cursor++];
+      let lastError = null;
+
+      for (let attempt = 1; attempt <= retries; attempt++) {
+        try {
+          const text = (await run(job.prompt, job)).trim();
+          if (!text) throw new Error("empty response");
+          translations.push({
+            _id: job.id,
+            chunk_id: job.chunkId,
+            style: job.style,
+            text,
+            model: MODEL,
+            prompt_version: PROMPT_VERSION,
+            created_at: now(),
+          });
+          lastError = null;
+          break;
+        } catch (error) {
+          lastError = error;
+        }
+      }
+
+      if (lastError) failures.push({ id: job.id, error: String(lastError.message ?? lastError) });
+
+      completed++;
+      if (onProgress) onProgress(completed, pending.length);
     }
-    const text = result.result.message.content
-      .filter((block) => block.type === "text")
-      .map((block) => block.text)
-      .join("")
-      .trim();
-    out.push({
-      _id: `${chunk_id}::${style}`,
-      chunk_id,
-      style,
-      text,
-      model: MODEL,
-      prompt_version: PROMPT_VERSION,
-      created_at: new Date().toISOString(),
-    });
   }
-  return out;
+
+  await Promise.all(
+    Array.from({ length: Math.min(concurrency, pending.length) }, () => worker()),
+  );
+
+  return { translations, failures };
 }
 ```
 
-- [ ] **Step 2: Write the CLI**
+- [ ] **Step 4: Run the tests**
+
+Run: `npx vitest run test/translate.test.js`
+Expected: PASS — 12 tests.
+
+- [ ] **Step 5: Write the CLI**
 
 Create `tools/pipeline/bin/translate.js`:
 
 ```javascript
-import { readFileSync, writeFileSync } from "node:fs";
+import { execFile } from "node:child_process";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import Anthropic from "@anthropic-ai/sdk";
-import { buildBatchRequests, parseBatchResults } from "../src/translate.js";
+import { promisify } from "node:util";
+import { buildJobs, translateAll, MODEL } from "../src/translate.js";
 
+const execFileAsync = promisify(execFile);
 const here = dirname(fileURLToPath(import.meta.url));
 const dataDir = join(here, "..", "data");
+const translationsPath = join(dataDir, "translations.json");
 
 const onlySlug = process.argv[2] ?? null; // e.g. `npm run translate xinjing`
 
-const glossary = JSON.parse(readFileSync(join(dataDir, "glossary.json"), "utf8"));
-let chunks = JSON.parse(readFileSync(join(dataDir, "chunks.json"), "utf8"));
+const read = (name) => JSON.parse(readFileSync(join(dataDir, name), "utf8"));
+
+let existing = [];
+try {
+  existing = JSON.parse(readFileSync(translationsPath, "utf8"));
+} catch {
+  // First run — nothing to resume from.
+}
+
+let chunks = read("chunks.json");
 if (onlySlug) chunks = chunks.filter((c) => c.sutra_slug === onlySlug);
 
-const requests = buildBatchRequests({ chunks, glossary });
-console.log(`submitting ${requests.length} requests for ${chunks.length} chunks`);
+const jobs = buildJobs({ chunks, glossary: read("glossary.json") });
+const remaining = jobs.filter((j) => !existing.some((t) => t._id === j.id)).length;
+console.log(`${jobs.length} jobs for ${chunks.length} chunks — ${remaining} to run`);
 
-const client = new Anthropic();
-const batch = await client.messages.batches.create({ requests });
-console.log(`batch ${batch.id} submitted`);
-
-let status = batch;
-while (status.processing_status !== "ended") {
-  await new Promise((r) => setTimeout(r, 30_000));
-  status = await client.messages.batches.retrieve(batch.id);
-  console.log(`  ${status.processing_status} — ${status.request_counts.processing} processing`);
+/** One `codex exec` per job. The reply is read from -o rather than parsed out of stdout. */
+async function runCodex(prompt) {
+  const dir = mkdtempSync(join(tmpdir(), "fojing-"));
+  const outFile = join(dir, "out.txt");
+  try {
+    await execFileAsync(
+      "codex",
+      [
+        "exec",
+        "-m", MODEL,
+        "--ignore-user-config",
+        "--sandbox", "read-only",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "-C", dir,
+        "-o", outFile,
+        prompt,
+      ],
+      { maxBuffer: 32 * 1024 * 1024 },
+    );
+    return readFileSync(outFile, "utf8");
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 }
 
-const results = [];
-for await (const result of await client.messages.batches.results(batch.id)) {
-  results.push(result);
+const { translations, failures } = await translateAll({
+  jobs,
+  existing,
+  run: runCodex,
+  concurrency: Number(process.env.FOJING_CONCURRENCY ?? 6),
+  onProgress: (done, total) => {
+    if (done % 10 === 0 || done === total) console.log(`  ${done}/${total}`);
+  },
+});
+
+// Sorted so re-runs produce a stable diff rather than reordering the whole file.
+translations.sort((a, b) => a._id.localeCompare(b._id));
+writeFileSync(translationsPath, JSON.stringify(translations, null, 2) + "\n");
+console.log(`wrote ${translations.length} translations`);
+
+if (failures.length > 0) {
+  console.error(`${failures.length} failed — re-run to retry just these:`);
+  for (const f of failures) console.error(`  ${f.id}: ${f.error}`);
+  process.exitCode = 1;
 }
-
-const translations = parseBatchResults(results);
-console.log(`parsed ${translations.length} translations`);
-
-writeFileSync(
-  join(dataDir, "translations.json"),
-  JSON.stringify(translations, null, 2) + "\n",
-);
 ```
 
-- [ ] **Step 3: Run it on 心经 only**
+- [ ] **Step 6: Drop the unused Anthropic dependency**
 
-Requires `ANTHROPIC_API_KEY` in the environment.
+The scaffold installed `@anthropic-ai/sdk` for the superseded design. Nothing imports it now.
+
+Run: `npm uninstall @anthropic-ai/sdk`
+Then: `npm test`
+Expected: the suite still passes.
+
+- [ ] **Step 7: Run it on 心经 only**
+
+Requires the Codex CLI logged in (`codex login status` reports a ChatGPT login). No API key.
 
 Run: `npm run translate xinjing`
-Expected: submits ~3× the 心经 chunk count (tens of requests, well under $1), polls until the batch ends, writes `tools/pipeline/data/translations.json`.
+Expected: roughly 3× the 心经 chunk count of invocations at ~7s each, six at a time; progress every 10; writes `tools/pipeline/data/translations.json`. Re-running immediately should report `0 to run`.
 
-- [ ] **Step 4: Read the output and judge it**
+- [ ] **Step 8: Read the output and judge it**
 
 Open `translations.json` and read several chunks across all three styles. This is the project's viability gate: if the three variants are not meaningfully different and genuinely good, stop and iterate on `styles.js` and the glossary before translating anything else.
 
-- [ ] **Step 5: Commit**
+- [ ] **Step 9: Commit**
 
 ```bash
-git add tools/pipeline/src/translate.js tools/pipeline/bin/translate.js tools/pipeline/data/translations.json
-git commit -m "feat(pipeline): add batch translation runner"
+git add tools/pipeline/src/translate.js tools/pipeline/bin/translate.js test/translate.test.js tools/pipeline/data/translations.json package.json package-lock.json
+git commit -m "feat(pipeline): add resumable Codex-backed translation runner"
 ```
 
 ---
@@ -3322,10 +3594,13 @@ Expected: no output. Any removed `_id` means existing chunks shifted, which orph
 - [ ] **Step 3: Translate, QA, publish**
 
 ```bash
-npm run translate      # ~$8 for a ~300-chunk corpus
+npm run translate      # ~900 codex invocations; ~20 min at the default 6-way concurrency
 npm run qa             # review every flagged chunk by hand
 npm run publish        # writes dist/ and android/app/src/main/assets/seed/
 ```
+
+`translate` is resumable and idempotent: if it dies partway, or reports failures at
+the end, run it again and it picks up only what is missing.
 
 - [ ] **Step 4: Set up the host and deploy**
 
@@ -3373,15 +3648,20 @@ npm install
 npm test
 
 npm run chunk              # raw text → data/chunks.json (FROZEN once published)
-npm run translate          # chunks → translations.json via Message Batches
+npm run translate          # chunks → translations.json via the Codex CLI
 npm run translate xinjing  # ...or one sutra at a time
 npm run qa                 # flag suspicious translations for review
 npm run publish            # → tools/pipeline/dist/ and the app's assets/seed/
 npm run deploy             # rsync dist/ to the EC2 host
 ```
 
-Environment: `ANTHROPIC_API_KEY` for `translate`; `FOJING_DEPLOY_HOST` and
-`FOJING_DEPLOY_PATH` for `deploy`.
+Translation shells out to the locally installed **Codex CLI** (`gpt-5.6-sol`),
+authenticated by your existing ChatGPT login — there is no API key. Each passage
+is one invocation of roughly 7 seconds, run six at a time; override with
+`FOJING_CONCURRENCY`. The step is resumable: it skips anything already in
+`translations.json`, so an interrupted run continues rather than restarting.
+
+Environment: `FOJING_DEPLOY_HOST` and `FOJING_DEPLOY_PATH` for `deploy`.
 
 **Chunk IDs are frozen.** Once published, chunk boundaries never change — they
 are the join key for translations and readers' saved per-passage choices.

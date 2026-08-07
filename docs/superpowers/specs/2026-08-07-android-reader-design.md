@@ -207,7 +207,7 @@ Unchanged from the superseded design and already partly built. A Node project un
 CBETA text
   ↓ clean            strip markup, keep punctuation and 品 boundaries
   ↓ chunk            3-5 sentences, frozen zero-padded IDs
-  ↓ translate ×3     Claude Message Batches, claude-opus-5
+  ↓ translate ×3     Codex CLI, gpt-5.6-sol, resumable, 6-way concurrent
   ↓ QA               flag length outliers, untranslated glossary terms, missing variants
   ↓ publish          emit manifest.json + sutras/<slug>.json, rsync to EC2,
                      and copy the same files into app/src/main/assets/seed/
@@ -216,12 +216,17 @@ CBETA text
 The publish step replaces the superseded design's CloudBase seeding. It is the only
 pipeline stage that changed.
 
-**Model:** `claude-opus-5`. Classical-to-modern translation is a judgment task and the
+**Model:** `gpt-5.6-sol`, driven through the locally installed Codex CLI
+(`codex exec`), authenticated by the developer's existing ChatGPT login. There is no API
+key and no per-token billing. Classical-to-modern translation is a judgment task and the
 quality of the three variants *is* the product.
 
-**Cost:** roughly 300 chunks × 3 variants ≈ 900 requests at ~1.5k in / ~400 out tokens —
-about $16 at standard rates, about $8 through the Message Batches API. Cheap enough to
-re-run the whole corpus whenever the prompts improve.
+**Throughput, not cost.** Codex has no batch endpoint, so each of the ~900 passage-style
+pairs is its own invocation of roughly 7 seconds: about two hours serial, about twenty
+minutes six-way concurrent. Two properties follow and are requirements rather than
+niceties — the runner is **resumable** (a run that dies at job 600 skips the first 599 on
+restart) and **retried** (one flaky invocation cannot poison a long run; persistent
+failures are reported at the end and never abort it).
 
 **The three styles** (keys are exact, and are used as JSON keys, Room column values, and
 DataStore values — they must match everywhere): `literal` 直译严谨, `plain` 白话流畅,
