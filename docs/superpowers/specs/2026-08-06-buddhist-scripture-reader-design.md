@@ -1,7 +1,13 @@
 # 佛典白话阅读器 — WeChat Mini App (v1 Design)
 
 **Date:** 2026-08-06
-**Status:** Approved design, pending implementation plan
+**Status:** SUPERSEDED by `2026-08-07-android-reader-design.md`
+
+> The WeChat mini app was abandoned: the 类目 approval needed for religious content is
+> not obtainable by an individual, and the overseas-主体 workaround existed only to route
+> around that. The target is now an Android APK. The translation pipeline, the chunk-ID
+> contract, and the reader UX design in this document all carry over unchanged; the
+> mini-app architecture, CloudBase storage, and compliance sections do not.
 
 ## Summary
 
