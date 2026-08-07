@@ -18,7 +18,16 @@ const bundle = buildBundle({
 
 // Write the same bundle to two places: dist/ is rsynced to the server,
 // assets/seed/ ships inside the APK so a cold install works offline.
+const expectedSuffixes = new Map([
+  [distDir, "dist"],
+  [seedDir, join("assets", "seed")],
+]);
+
 for (const target of [distDir, seedDir]) {
+  const suffix = expectedSuffixes.get(target);
+  if (!target.endsWith(suffix)) {
+    throw new Error(`refusing to delete unexpected path (expected it to end with "${suffix}"): ${target}`);
+  }
   rmSync(target, { recursive: true, force: true });
   mkdirSync(join(target, "sutras"), { recursive: true });
   writeFileSync(join(target, "manifest.json"), JSON.stringify(bundle.manifest) + "\n");
