@@ -51,4 +51,37 @@ describe("flagTranslations", () => {
     });
     expect(flags).toEqual([]);
   });
+
+  it("does not flag a self-mapping glossary entry even when term appears verbatim", () => {
+    const selfMapGlossary = { 舍利子: "舍利子" };
+    const selfMapChunks = [{ _id: "x-0000", sutra_slug: "x", seq: 0, original: "舍利子。" }];
+    const flags = flagTranslations({
+      chunks: selfMapChunks,
+      glossary: selfMapGlossary,
+      translations: [t("literal", "舍利子"), t("plain", "舍利子"), t("gloss", "舍利子")],
+    });
+    expect(flags).toEqual([]);
+  });
+
+  it("flags all three empty variants as empty", () => {
+    const flags = flagTranslations({
+      chunks,
+      glossary,
+      translations: [t("literal", ""), t("plain", ""), t("gloss", "")],
+    });
+    expect(flags).toContainEqual({ chunk_id: "x-0000", style: "literal", reason: "empty" });
+    expect(flags).toContainEqual({ chunk_id: "x-0000", style: "plain", reason: "empty" });
+    expect(flags).toContainEqual({ chunk_id: "x-0000", style: "gloss", reason: "empty" });
+  });
+
+  it("flags only the empty variant when mixed with healthy ones", () => {
+    const flags = flagTranslations({
+      chunks,
+      glossary,
+      translations: [t("literal", ""), t("plain", "智慧呀"), t("gloss", "智慧啊")],
+    });
+    expect(flags).toContainEqual({ chunk_id: "x-0000", style: "literal", reason: "empty" });
+    expect(flags).not.toContainEqual({ chunk_id: "x-0000", style: "plain", reason: "empty" });
+    expect(flags).not.toContainEqual({ chunk_id: "x-0000", style: "gloss", reason: "empty" });
+  });
 });
