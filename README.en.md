@@ -47,7 +47,7 @@ The content is in `tools/pipeline/data/`: originals in `raw/`, translations in `
 1. Find the line in `translations.json`. IDs count from 0, so line 9 in the app is `xinjing-0008::plain`. Only IDs ending in `::plain` appear in the app.
 2. Change `text` and set `model` to `"human"`. Rerunning the machine translation never overwrites an existing line.
 3. Add 1 to that scripture's `content_version` in `sutras.json`, so installed apps pick up the change.
-4. Check it, build the app content, and open a pull request:
+4. Check it, build the app content, and open a pull request against the `dev` branch:
 
 ```bash
 npm install

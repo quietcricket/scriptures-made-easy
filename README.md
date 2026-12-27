@@ -64,7 +64,7 @@
 1. 在 `translations.json` 里找到那一句。编号从 0 开始，应用里的“第 9 句”就是 `xinjing-0008::plain`。只有以 `::plain` 结尾的会显示在应用里。
 2. 修改 `text`，把 `model` 改成 `"human"`。重新运行机器翻译不会覆盖已有的译文。
 3. 在 `sutras.json` 里把这部经的 `content_version` 加 1，已安装的应用才会更新。
-4. 运行检查并生成应用内容，然后提交 Pull Request：
+4. 运行检查并生成应用内容，然后向 `dev` 分支提交 Pull Request：
 
 ```bash
 npm install
