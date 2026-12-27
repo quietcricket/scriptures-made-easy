@@ -7,11 +7,11 @@ plugins {
 }
 
 android {
-    namespace = "com.fojing.reader"
+    namespace = "net.birme.fojing"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.fojing.reader"
+        applicationId = "net.birme.fojing"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
