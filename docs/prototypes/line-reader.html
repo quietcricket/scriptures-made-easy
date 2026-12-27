@@ -1,0 +1,147 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Line-by-line sutra reader</title>
+<meta name="claude:search" content="Clickable phone prototype of a Chinese scripture reading app showing the Heart Sutra line by line, classical text above modern Chinese. Tap a line for three levels of explanation, tap an underlined term for its reading and meaning, switch between paired, modern-only and original-only views, start from an opening screen that lists the scriptures, and read an about page. White page, black serif text, vermilion annotation marks.">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500&family=Noto+Serif+SC:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#161413,#ece9e6);--soft:light-dark(#5a5552,#a8a29d);--wash:light-dark(#f4f2f1,#1e1c1b);--line:light-dark(#dedad8,#353130);--red:light-dark(#c02a18,#ff7a62);--desk:light-dark(#e9e5e3,#080808);--field:light-dark(#b92817,#8c1f12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--desk);color:var(--ink);font:16px/1.55 "Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+main{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:clamp(32px,6vw,96px);max-width:1080px;margin:auto;padding:32px 24px;align-items:center;min-height:100vh}
+h1{font:600 clamp(32px,4.4vw,50px)/1.1 "Noto Serif SC",serif;margin:0 0 20px}
+.why p{max-width:46ch;margin:0 0 16px}.why b{font-weight:500;display:block}
+.why small{font-size:14px;display:block;max-width:52ch}
+#app{position:relative;display:flex;flex-direction:column;height:min(820px,calc(100vh - 64px));min-height:560px;background:var(--bg);color:var(--ink);border-radius:36px;overflow:hidden;box-shadow:0 0 0 9px #111,0 24px 50px #0005}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:start}
+button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+header{display:flex;justify-content:space-between;padding:10px 20px 4px}
+header button{min-height:44px}#where{color:var(--soft);font-size:14px;margin-inline-start:8px}#t{font-weight:500}
+#read{flex:1;overflow-y:auto;padding:0 24px 45%;scrollbar-width:none;position:relative}
+h2{font:500 14px/1.4 "Noto Sans SC",sans-serif;color:var(--red);margin:36px 0 4px}
+.ln{padding:16px 0;border-bottom:1px solid var(--line)}
+.o{font:500 calc(1.4*var(--fs))/1.65 "Noto Serif SC",serif;margin:0;cursor:pointer}
+.o button{font:inherit;display:inline;text-decoration:underline dotted var(--red) 2px;text-underline-offset:7px}
+.m{display:block;width:100%;font-size:var(--fs);line-height:1.75;color:var(--soft);padding:8px 0 0;min-height:44px}
+.hide{display:none}
+[data-v=p] .m{color:var(--ink);font-size:calc(1.12*var(--fs));padding:0}[data-v=p] .ln{border:0;padding:7px 0}[data-v=p] .open{padding:16px 0}
+.ways{margin-top:12px;background:var(--wash);border-radius:14px;padding:4px 14px}
+.ways button{display:grid;grid-template-columns:44px 1fr;gap:10px;width:100%;padding:12px 0;font-size:var(--fs);line-height:1.7}
+.ways button+button{border-top:1px solid var(--line)}
+.ways i{font-style:normal;font-size:14px;color:var(--soft);line-height:calc(1.7*var(--fs))}
+.ways [aria-pressed=true] i{color:var(--red);font-weight:500}
+nav{display:flex;border-top:1px solid var(--line);padding:4px 12px 10px}
+nav button{flex:1;text-align:center;min-height:48px;color:var(--soft)}nav [aria-pressed=true]{color:var(--red);font-weight:500}
+#card{position:absolute;z-index:2;inset:auto 0 0;background:var(--bg);border-radius:24px 24px 0 0;box-shadow:0 -6px 40px #0004;padding:22px 24px 26px;max-height:80%;overflow:auto}
+#card[hidden]{display:none}
+.bk{display:block;width:100%;padding:14px 0;border-bottom:1px solid var(--line)}
+.bk strong{font:600 22px/1.4 "Noto Serif SC",serif;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.bk em{font:400 14px/1.4 "Noto Sans SC",sans-serif;color:var(--soft)}.bk[aria-current=true] strong{color:var(--red)}.bk[aria-current=true] em{color:var(--red)}
+.bk span{display:block}.bk small{font-size:14px;color:var(--soft)}
+#card.full{top:0;max-height:none;border-radius:0;box-shadow:none}#card h4{font:500 14px/1.4 "Noto Sans SC",sans-serif;color:var(--soft);margin:28px 0 6px}
+#home{position:absolute;inset:0;z-index:1;background:var(--bg);overflow-y:auto;scrollbar-width:none;display:flex;flex-direction:column}#home[hidden]{display:none}
+.hero{background:var(--field);color:#fff;padding:22px 24px 28px}.hero h2{color:#fff;margin:0 0 44px;font:600 18px/1.4 "Noto Serif SC",serif}
+.hero blockquote{margin:0;font:600 32px/1.5 "Noto Serif SC",serif}.hero p{margin:14px 0 24px;line-height:1.75}
+.hero button{background:#fff;color:#a32112;font-weight:500;min-height:52px;padding:0 24px;border-radius:26px}.hero button:focus-visible{outline-color:#fff}
+.list{padding:8px 24px 0;flex:1}.about{align-self:center;min-height:48px;margin:12px 0 16px;padding:0 20px;color:var(--soft)}
+#back{color:var(--soft)}#card.full h4{color:var(--red);font-size:16px}#card.full p{line-height:1.8}
+.end{padding:36px 0 0;color:var(--soft)}.end .bk{color:var(--ink);border-top:1px solid var(--line);margin-top:12px}
+#card h3{font:600 28px/1.3 "Noto Serif SC",serif;margin:0}#card .py{color:var(--red);margin:2px 0 12px}
+#card p{margin:0 0 12px}.x{position:absolute;right:16px;top:12px;min-height:44px;padding:0 8px;color:var(--soft)}
+#card .go{display:flex;justify-content:space-between;gap:12px;width:100%;min-height:48px;align-items:center;border-top:1px solid var(--line)}
+.go span{color:var(--soft);font-size:14px}.sz{display:flex;gap:8px;margin-top:12px}.sz button{flex:1;text-align:center;min-height:52px;border-radius:12px;background:var(--wash)}.sz [aria-pressed=true]{background:var(--red);color:var(--bg)}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr);justify-items:center;padding:0 0 32px;gap:28px}#app{order:-1;width:100%;max-width:460px;height:92vh;border-radius:0;box-shadow:none}.why{padding:0 20px}}
+</style></head><body><main>
+<section class="why"><h1>Read a line, understand a line</h1>
+<p><b>Tap any line</b>Its three versions open right there: 字面, 白话 and 详解. Tap one to keep it for that line.</p>
+<p><b>Tap a dotted word</b>See how it is read, what it means and where else it appears.</p>
+<p><b>Switch at the bottom</b>对读 pairs both texts, 白话 is modern only, and 原文 is for reciting, with the meaning one tap away.</p>
+<p><b>Start from the opening screen</b>It offers one line to begin with, or the line where you stopped, then every scripture with its subject and length. 关于 is at the bottom.</p>
+<small>心经 is the app's own text, only cut into lines. The openings of 金刚经 and 坛经 are samples typed from memory with draft translations. Those, the section names, term notes and pinyin all need checking.</small></section>
+<div id="app" lang="zh-CN" data-v="b" style="--fs:16px"><div id="home"></div><header><button id="back" aria-label="返回首页">‹ 首页</button><button id="menu" aria-label="目录"><span id="t">心经</span><span id="where"></span></button><button id="aa" aria-label="字号">字号</button></header>
+<div id="read"></div>
+<nav id="nav"><button data-m="b">对读</button><button data-m="p">白话</button><button data-m="o">原文</button></nav>
+<div id="card" role="dialog" aria-label="说明" hidden></div></div>
+</main><script>{
+const HEART=[{"o": "观自在菩萨，行深般若波罗蜜多时，照见五蕴皆空，度一切苦厄。", "l": "观自在菩萨，修行甚深智慧到彼岸时，照见构成身心的五种要素全都是空的，度过一切苦难。", "p": "观自在菩萨深入修行般若智慧时，看透组成身心的五种要素都没有固定不变的本质，因此超越了一切痛苦与困厄。", "g": "观自在菩萨深入修行智慧到彼岸时，清楚照见构成身心的五种要素全都没有固定不变的自性（并非什么都没有），因此超越了一切痛苦和困厄。"}, {"o": "舍利子，色不异空，空不异色；色即是空，空即是色。", "l": "舍利子，物质现象不异于空，空不异于物质现象；物质现象就是空，空就是物质现象。", "p": "舍利子，物质现象并不离开空性，空性也不离开物质现象；物质现象就是空性，空性就是物质现象。", "g": "舍利子，物质现象与空性没有差别，空性与物质现象也没有差别；物质现象就是空性，空性就是物质现象。"}, {"o": "受、想、行、识，亦复如是。", "l": "感受、思想、意志、意识，也都是这样。", "p": "感受、认识、意志活动和意识，也都是如此。", "g": "感受、思想、意志、意识，也都是如此。"}, {"o": "舍利子，是诸法空相，不生不灭，不垢不净，不增不减，", "l": "舍利子，这一切现象的空相，不生不灭，不污垢不清净，不增加不减少，", "p": "舍利子，一切现象的本相都是空：不生不灭，不染不净，不增不减。", "g": "舍利子，一切现象的空性（无固定自性），本来不生不灭，不污不净，不增不减。"}, {"o": "是故空中无色，无受、想、行、识；", "l": "因此空中没有物质现象，没有感受、思想、意志、意识；", "p": "因此，空性中没有独立固定的物质，也没有感受、认识、意志和意识；", "g": "因此，在空性之中，并没有独立不变的物质现象，也没有独立不变的感受、思想、意志、意识；"}, {"o": "无眼、耳、鼻、舌、身、意；无色、声、香、味、触、法；", "l": "没有眼、耳、鼻、舌、身、意；没有物质现象、声音、气味、味道、触觉对象、意识对象；", "p": "没有眼、耳、鼻、舌、身、意；没有色、声、香、味、触、法；", "g": "没有独立不变的眼、耳、鼻、舌、身体和心意（六种感官）；没有独立不变的形色、声音、气味、滋味、触觉和心念对象（六种境界）；"}, {"o": "无眼界，乃至无意识界；", "l": "没有眼界，直到没有意识界；", "p": "没有眼的认知领域，一直到没有意识的认知领域。", "g": "没有独立不变的眼识领域，直至意识领域（十八界皆空）；"}, {"o": "无无明，亦无无明尽；乃至无老死，亦无老死尽。", "l": "没有无明，也没有无明的灭尽；直到没有衰老死亡，也没有衰老死亡的灭尽。", "p": "没有无明，也没有无明的尽头；一直到没有老与死，也没有老与死的尽头。", "g": "没有独立不变的无明（对真实的迷惑），也没有独立不变的无明灭尽；直至没有独立不变的衰老死亡，也没有独立不变的衰老死亡灭尽。"}, {"o": "无苦、集、灭、道，无智亦无得。", "l": "没有苦、苦的集起、苦的止灭、通向苦灭的道路，没有智慧，也没有所得。", "p": "没有苦、苦的成因、苦的止息和通往止息的道路；没有智慧，也没有可以获得的东西。", "g": "没有苦、苦的根源、苦的止息和灭苦之道（四圣谛），没有智慧，也没有任何所得。"}, {"o": "以无所得故，菩提萨埵，依般若波罗蜜多故，心无罣碍。", "l": "因为无所得，菩萨依靠智慧到彼岸，心中没有障碍。", "p": "正因为无所得，菩萨依靠般若智慧，内心没有障碍；", "g": "正因为无所得，菩萨依靠到彼岸的智慧，内心便没有障碍；"}, {"o": "无罣碍故，无有恐怖，远离颠倒梦想，究竟涅槃。", "l": "因为没有障碍，便没有恐惧，远离颠倒妄想，最终达到涅槃。", "p": "没有障碍，就没有恐惧，远离颠倒妄想，最终达到彻底安宁的解脱。", "g": "因为没有障碍，便没有恐惧，远离颠倒妄想（错误执着），最终达到涅槃。"}, {"o": "三世诸佛，依般若波罗蜜多故，得阿耨多罗三藐三菩提。", "l": "过去、现在、未来的一切佛，依靠智慧到彼岸，证得无上正等正觉。", "p": "过去、现在、未来的一切佛，都是依靠般若智慧，证得无上正等正觉。", "g": "过去、现在、未来的一切佛，都依靠到彼岸的智慧，证得无上正等正觉。"}, {"o": "故知般若波罗蜜多，是大神咒，是大明咒，是无上咒，是无等等咒，", "l": "所以应当知道，智慧到彼岸是大神咒，是大光明咒，是至高无上的咒，是无可比拟的咒，", "p": "所以应当知道，般若智慧是大神咒，是大明咒，是无上咒，是无与伦比的咒；", "g": "因此应当知道，到彼岸的智慧是威力巨大的咒，是光明破暗的咒，是至高无上的咒，是无可比拟的咒，"}, {"o": "能除一切苦，真实不虚。", "l": "能够消除一切苦，真实不虚。", "p": "它能消除一切苦，真实不虚。", "g": "能够消除一切苦难，真实不虚。"}, {"o": "故说般若波罗蜜多咒，即说咒曰：", "l": "所以宣说智慧到彼岸咒，也就是宣说咒语道：", "p": "因此宣说般若波罗蜜多咒：", "g": "所以宣说智慧到彼岸的咒语。咒语是："}, {"o": "“揭谛、揭谛，波罗揭谛，波罗僧揭谛，菩提萨婆诃。”", "l": "“揭谛、揭谛，波罗揭谛，波罗僧揭谛，菩提萨婆诃。”", "p": "“揭谛，揭谛，波罗揭谛，波罗僧揭谛，菩提萨婆诃。”", "g": "“去吧，去吧，去到彼岸吧，大家都去到彼岸吧，觉悟成就！”"}];
+const HEARTSEC={0:'照见五蕴皆空',3:'诸法空相',8:'无智亦无得',11:'诸佛所依',14:'般若咒'};
+const T={
+'阿耨多罗三藐三菩提':['ā nòu duō luó sān miǎo sān pú tí','无上正等正觉','梵语音译，指佛的圆满觉悟：至高无上、平等普遍、真实无误。'],
+'般若':['bō rě，不读 bān ruò','智慧','梵语音译。指看清事物真实样子的智慧，不是一般的聪明，所以保留音译。'],
+'波罗蜜多':['bō luó mì duō','到彼岸','从烦恼的这一边，到达解脱的那一边。'],
+'菩提萨埵':['pú tí sà duǒ','菩萨','“菩萨”的全称，意思是追求觉悟、也帮助众生觉悟的人。'],
+'五蕴':['wǔ yùn','构成身心的五种要素','色、受、想、行、识。色是物质，后四种是心理活动。'],
+'舍利子':['shè lì zǐ','人名','佛陀的弟子舍利弗，以智慧著称。这段话是对他说的，不是指遗骨舍利。'],
+'诸法':['zhū fǎ','一切现象','“法”在这里不是法律或方法，而是指一切事物和现象。'],
+'无明':['wú míng','对真实的迷惑','不明白事物的真相，被视为痛苦的起点。'],
+'罣碍':['guà ài','牵挂、障碍','心里被事情挂住、挡住。今天也写作“挂碍”。'],
+'涅槃':['niè pán','烦恼止息的安宁','烦恼完全熄灭后的解脱境界，不等于死亡。'],
+'揭谛':['jiē dì','去、到达','咒语传统上只念音、不翻译。“详解”一栏给出大意。'],
+'萨婆诃':['sà pó hē','咒语结尾用语','常见于咒语末尾，有成就、圆满之意。']};
+Object.assign(T,{
+'如是我闻':['rú shì wǒ wén','我听到佛是这样说的','佛经开头的固定用语。“我”指佛陀的弟子阿难，传统认为经文由他诵出。'],
+'比丘':['bǐ qiū','出家的男性修行者','梵语音译，以乞食维持生活、专心修行的人。'],
+'世尊':['shì zūn','对佛的尊称','意思是世间所尊敬的人。'],
+'善知识':['shàn zhī shí','各位善友','原指引导人向善的良师益友，这里是惠能对听众的敬称。'],
+'自性':['zì xìng','自己本来的心性','《坛经》的核心词，指人人本有的清净心性。'],
+'菩提':['pú tí','觉悟','梵语音译，指觉悟的智慧。']});
+const B=[
+{t:'心经',f:'般若波罗蜜多心经',d:'看透“空”，放下恐惧与执着',n:'260 字，几分钟读完',L:HEART,S:HEARTSEC},
+{t:'金刚经',f:'金刚般若波罗蜜经',d:'佛陀与须菩提的问答：怎样安住自己的心',n:'约 5000 字，分 32 段',S:{0:'法会因由分第一'},cut:1,L:[
+{o:'如是我闻：一时，佛在舍卫国祇树给孤独园，与大比丘众千二百五十人俱。',l:'我是这样听说的：一时，佛在舍卫国的祇树给孤独园，与大比丘众一千二百五十人在一起。',p:'我听佛这样说过：那时，佛住在舍卫国的祇树给孤独园，和一千二百五十位出家弟子在一起。',g:'我（阿难）听佛这样说过：那时，佛住在舍卫国的祇树给孤独园（佛常住说法的园林），和一千二百五十位出家弟子在一起。'},
+{o:'尔时，世尊食时，着衣持钵，入舍卫大城乞食。',l:'那时，世尊在吃饭的时候，穿上衣，拿着钵，进入舍卫大城乞食。',p:'到了吃饭的时候，佛穿好袈裟，拿着饭钵，走进舍卫城去乞食。',g:'到了吃饭的时候，佛穿好袈裟，拿着饭钵，走进舍卫城去乞食（佛与弟子一样以乞食为生）。'},
+{o:'于其城中，次第乞已，还至本处。',l:'在那城中，依次乞食完毕，回到原来的地方。',p:'他在城里挨家挨户乞食，然后回到住处。',g:'他在城里挨家挨户乞食（不挑贫富），然后回到住处。'},
+{o:'饭食讫，收衣钵，洗足已，敷座而坐。',l:'吃完饭，收起衣和钵，洗完脚，铺好座位坐下。',p:'吃完饭，佛收好袈裟和饭钵，洗了脚，铺好座位坐下来。',g:'吃完饭，佛收好袈裟和饭钵，洗了脚（当时赤足行走），铺好座位坐下来。'}]},
+{t:'坛经',f:'六祖大师法宝坛经',d:'惠能讲自己的经历：人人本有清净的心',n:'约 2 万字，分 10 品，故事较多',S:{0:'行由品第一'},cut:1,L:[
+{o:'大师告众曰：“善知识！菩提自性，本来清净；但用此心，直了成佛。”',l:'大师告诉众人说：“善知识！菩提自性，本来清净；只用这个心，直接了悟成佛。”',p:'大师对大家说：“各位善友！觉悟的本性原本就是清净的；只要用好这颗心，就能直接觉悟成佛。”',g:'大师（惠能）对大家说：“各位善友！觉悟的本性原本就是清净的（不必向外寻找）；只要用好这颗心，就能直接觉悟成佛。”'},
+{o:'“善知识！且听惠能行由得法事意。”',l:'“善知识！且听惠能的行由和得法的事情。”',p:'“各位善友！先听我讲讲自己的经历，以及我是怎样得法的。”',g:'“各位善友！先听我讲讲自己的经历，以及我是怎样得法（得到五祖传授）的。”'}]}];
+B.forEach(b=>{b.pos=null;b.pick={}});
+let c=0,L=B[0].L,SEC=B[0].S,pick=B[0].pick;
+const $=s=>document.querySelector(s),home=$('#home'),app=$('#app'),read=$('#read'),card=$('#card');
+const re=new RegExp(Object.keys(T).join('|'),'g'),names={l:'字面',p:'白话',g:'详解'};
+let v='b',open=0;
+const mark=s=>s.replace(re,w=>`<button data-w="${w}">${w}</button>`);
+function draw(){app.dataset.v=v;
+ read.innerHTML=L.map((x,i)=>{const k=pick[i]||'p',on=i===open;
+  return (SEC[i]?`<h2>${SEC[i]}</h2>`:'')+`<div class="ln ${on?'open':''}" data-i="${i}"><p class="o ${v==='p'&&!on?'hide':''}">${mark(x.o)}</p>`+
+  (on?`<div class="ways">${['l','p','g'].map(q=>`<button data-k="${q}" aria-pressed="${q===k}"><i>${names[q]}</i><span>${x[q]}</span></button>`).join('')}</div>`
+  :`<button class="m ${v==='o'?'hide':''}" aria-expanded="false">${x[k]}</button>`)+'</div>'}).join('')+tail();
+ document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===v));spot()}
+const row=(b,j)=>`<button class="bk" data-b="${j}"><strong>${b.t}<em>${b.pos===null?'未读':b.pos>=b.L.length-1&&!b.cut?'已读完':`读到第 ${b.pos+1} 句`}</em></strong><span>${b.d}</span><small>${b.n}</small></button>`;
+function tail(){const n=(c+1)%B.length;return `<div class="end">${B[c].cut?'原型只收录了开头几句。':`《${B[c].t}》读完了。`}接下来可以读：${row(B[n],n)}</div>`}
+// Leaving a scripture remembers the line, so coming back resumes there.
+let inside=false;
+function load(j){if(inside)B[c].pos=top();inside=true;home.hidden=true;c=j;({L,S:SEC,pick}=B[j]);$('#t').textContent=B[j].t;const at=B[j].pos;open=at===null?0:-1;hide();draw();read.scrollTop=at?read.querySelector(`[data-i="${at}"]`).offsetTop-50:0;spot()}
+function hide(){card.hidden=true;card.className=''}
+function top(){if(read.scrollTop>0&&read.scrollTop+read.clientHeight>=read.scrollHeight-4)return L.length-1;const y=read.scrollTop+90;let n=0;read.querySelectorAll('.ln').forEach(e=>{if(e.offsetTop<=y)n=+e.dataset.i});return n}
+function spot(){$('#where').textContent=`第 ${top()+1} / ${L.length} 句 ▾`}
+// Redraw without the tapped line moving under the finger.
+function keep(i,f){const at=()=>read.querySelector(`[data-i="${i}"]`).getBoundingClientRect().top,a=at();f();draw();read.scrollTop+=at()-a;spot()}
+function go(i){open=i;draw();read.scrollTop=read.querySelector(`[data-i="${i}"]`).offsetTop-50;hide();spot()}
+function show(h,cls=''){card.className=cls;card.innerHTML='<button class="x">关闭</button>'+h;card.hidden=false;card.scrollTop=0;card.querySelector('.x').focus()}
+read.addEventListener('scroll',spot);
+read.addEventListener('click',e=>{const w=e.target.closest('[data-w]'),k=e.target.closest('[data-k]'),ln=e.target.closest('.ln'),b=e.target.closest('[data-b]');hide();if(b)return load(+b.dataset.b);if(!ln)return;const i=+ln.dataset.i;
+ if(w){const n=w.dataset.w,[py,m,d]=T[n];const at=L.map((x,j)=>j).filter(j=>L[j].o.includes(n)&&j!==i);
+  return show(`<h3>${n}</h3><p class="py">${py}</p><p><b>${m}</b></p><p>${d}</p>`+at.slice(0,3).map(j=>`<button class="go" data-go="${j}">${L[j].o.slice(0,14)}…<span>第 ${j+1} 句</span></button>`).join(''))}
+ if(k)return keep(i,()=>{pick[i]=k.dataset.k;open=-1});
+ keep(i,()=>{open=open===i?-1:i})});
+card.addEventListener('click',e=>{const g=e.target.closest('[data-go]'),s=e.target.closest('[data-s]');const b=e.target.closest('[data-b]');if(e.target.closest('.x'))hide();if(b)+b.dataset.b===c?hide():load(+b.dataset.b);if(g)go(+g.dataset.go);if(s){keep(top(),()=>app.style.setProperty('--fs',s.dataset.s+'px'));sizes()}});
+$('#nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b){hide();keep(top(),()=>{v=b.dataset.m;open=-1})}});
+const sizes=()=>show('<h3>字号</h3><div class="sz">'+[['小',15],['中',16],['大',19],['特大',23]].map(([n,s])=>`<button data-s="${s}" aria-pressed="${parseInt(app.style.getPropertyValue('--fs'))===s}">${n}</button>`).join('')+'</div>');
+$('#aa').onclick=sizes;
+$('#menu').onclick=()=>show(`<h3>${B[c].t}</h3><p class="py">${B[c].f}</p>`+Object.entries(SEC).map(([i,n])=>`<button class="go" data-go="${i}">${n}<span>第 ${+i+1} 句</span></button>`).join(''));
+// First visit offers a famous line; later visits offer the line where the reader stopped.
+function goHome(){if(inside)B[c].pos=top();inside=false;hide();const b=B[c],first=b.pos===null,x=first?B[0].L[1]:b.L[b.pos];
+ home.innerHTML=`<div class="hero"><h2>佛典白话</h2><blockquote>${first?'色即是空，<br>空即是色。':x.o.length>26?x.o.slice(0,x.o.slice(0,26).search(/[，；：。][^，；：。]*$/)+1||26)+'…':x.o}</blockquote><p>${first?'听过很多遍，到底在说什么？一句一句读，每句都有白话。':`《${b.t}》第 ${b.pos+1} 句，上次读到这里`}</p><button data-b="${first?0:c}">${first?'从《心经》开始':'继续读'}</button></div><div class="list">${B.map(row).join('')}</div><button class="about">关于佛典白话</button>`;
+ home.hidden=false;home.scrollTop=0}
+const ABOUT=`<h3>关于佛典白话</h3>
+<h4>为什么做这个</h4><p>许多人会背《心经》，却说不清每一句在讲什么。这里把经文一句一句拆开，原文在上，白话在下，随时可以往深处看。</p>
+<h4>每句有三种读法</h4><p><b>字面</b>：紧贴原文，逐字对应。<br><b>白话</b>：用今天的话说出来。<br><b>详解</b>：在白话里加上简短说明。</p><p>点一下经文就能对照。点带虚线的词，可以看读音和意思。</p>
+<h4>译文是怎么来的</h4><p>白话译文由人工智能生成，可能有错漏，仅供理解经文时参考，不能代替法师讲解或正式译本。遇到疑问，请以原文为准。</p>
+<h4>经文来源</h4><p>原文依据 CBETA 电子佛典，标点与分句为方便阅读而调整。</p>
+<h4>您的阅读记录</h4><p>不需要注册。读到哪里、选了哪种读法，都只保存在这部手机里。</p>
+<p class="py">版本 0.1.0</p>`;
+home.addEventListener('click',e=>{const b=e.target.closest('[data-b]');if(b)load(+b.dataset.b);else if(e.target.closest('.about'))show(ABOUT,'full')});
+$('#back').onclick=goHome;
+addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+draw();goHome();
+}</script></body></html>

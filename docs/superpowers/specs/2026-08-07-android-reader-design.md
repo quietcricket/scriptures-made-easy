@@ -134,13 +134,30 @@ On every launch it fetches `manifest.json` in the background; for each sutra who
 in one transaction. A failed sync is silent — the reader keeps whatever it has. Content
 never disappears because the network is down.
 
-## Reader UX
+## Reader UX (current, 2026-12-26)
+
+Replaces the shelf, variant sheet and settings screens described in the next section.
+Clickable reference: `docs/prototypes/line-reader.html`.
+
+- **The unit is the line.** 心经 is 16 hand-cut lines, one per line of `data/raw/xinjing.txt`
+  (`"split": "line"` in `sutras.json`). IDs were re-cut before anything was published; they
+  freeze at first publication.
+- **Opening screen.** First visit: a famous line and one button. Later: the line last reached.
+  Below, every sutra with its subject, length and status. 关于 is at the bottom.
+- **Reader.** Original above, modern text below. Tapping a line unfolds 字面 / 白话 / 详解;
+  tapping one keeps it for that line. Dotted words open a note from `data/terms.json`.
+  The bottom bar switches 对读 / 白话 / 原文. The title opens the contents.
+- **About.** Purpose, how to read, AI-translation disclosure, source, privacy, and
+  清除阅读记录.
+- **Seed.** Bundled content newer than what is stored now replaces it on launch.
+
+## Reader UX (superseded 2026-12-26)
 
 Three screens: shelf → reader → settings.
 
-**Shelf.** A list of sutras, each with title, chunk count, a progress bar, and a
-`继续阅读` action that resumes at the saved chunk. Tapping the title starts from the
-beginning.
+**Shelf.** A list of sutras, each with title, reading status, and a progress bar once
+started. Tapping the card or `继续阅读` resumes at the saved chunk; `从头开始` is a separate,
+smaller action. (Revised 2026-12-26: tapping used to restart from the beginning.)
 
 **Reader.** Modern translation only, one `LazyColumn`. Each chunk carries a collapsed
 `⌄ 原文` control that expands the classical text inline, independent of which variant is
@@ -164,28 +181,29 @@ selected. A chunk whose style differs from the default gets a subtle start-edge 
 └─────────────────────────┘
 ```
 
-**Variant sheet.** Tapping a chunk opens a `ModalBottomSheet` showing the original plus
-the full text of all three translations, current one marked. Tapping one applies it and
-persists the choice for that chunk. Showing all three in full is the point — comparison
-is the feature. Voting controls and a 我来译 entry slot in here later with no layout
-rework.
+Long passages are broken into paragraphs at sentence ends for display only; chunk IDs and
+stored text are untouched. `Aa` opens type size and default style without leaving the page.
+Colours follow the system light/dark setting.
+
+**Variant sheet.** Tapping a chunk, or the visible `换个说法` button below it, opens a `ModalBottomSheet`
+with one tab per available translation, opening on the current one. Flipping tabs previews a
+rendering in place; `使用此译文` applies it and persists the choice for that chunk. The
+classical original sits below the translation. Comparison is the feature: flipping in place
+keeps the same sentence in view. (Revised 2026-12-26: all three used to be stacked in full,
+which meant screens of scrolling at real passage lengths.) Voting controls and a 我来译 entry
+can slot in beside the apply button later.
 
 ```
 ┌─────────────────────────┐
-│ 换个说法            ✕   │
-├─────────────────────────┤
+│ 选择译文                │
+│ 直译严谨 白话流畅 解释加注│
+│          ────────       │
+│ 观自在菩萨深入修行般若..│
+│                         │
 │ 原文                    │
-│ 观自在菩萨行深般若波罗蜜│
-│ 多时,照见五蕴皆空...   │
+│ 观自在菩萨,行深般若..   │
 ├─────────────────────────┤
-│ ● 直译严谨      (当前)  │
-│   观自在菩萨修行深般若..│
-├─────────────────────────┤
-│ ○ 白话流畅              │
-│   观世音菩萨在深入修行..│
-├─────────────────────────┤
-│ ○ 解释加注              │
-│   观自在菩萨(即观世音)..│
+│      [ 使用此译文 ]     │
 └─────────────────────────┘
 ```
 
