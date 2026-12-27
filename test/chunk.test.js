@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { chunkText } from "../tools/pipeline/src/chunk.js";
+import { chunkLines, chunkText } from "../tools/pipeline/src/chunk.js";
 
 // ~44 chars each, so three of them clear the 120-character threshold
 // while two do not — that is what the threshold test below depends on.
@@ -74,5 +74,15 @@ describe("chunkText", () => {
 
   it("returns an empty array for empty input", () => {
     expect(chunkText({ slug: "x", text: "" })).toEqual([]);
+  });
+});
+
+describe("chunkLines", () => {
+  it("makes one chunk per source line and keeps the text exactly", () => {
+    const chunks = chunkLines({ slug: "x", text: "甲，乙；\n\n丙。丁。\n" });
+    expect(chunks.map((c) => [c._id, c.seq, c.original])).toEqual([
+      ["x-0000", 0, "甲，乙；"],
+      ["x-0001", 1, "丙。丁。"],
+    ]);
   });
 });

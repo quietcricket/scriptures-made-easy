@@ -10,6 +10,7 @@ const seedDir = join(here, "..", "..", "..", "android", "app", "src", "main", "a
 
 const read = (name) => JSON.parse(readFileSync(join(dataDir, name), "utf8"));
 
+const terms = read("terms.json");
 const bundle = buildBundle({
   sutras: read("sutras.json"),
   chunks: read("chunks.json"),
@@ -31,6 +32,7 @@ for (const target of [distDir, seedDir]) {
   rmSync(target, { recursive: true, force: true });
   mkdirSync(join(target, "sutras"), { recursive: true });
   writeFileSync(join(target, "manifest.json"), JSON.stringify(bundle.manifest) + "\n");
+  writeFileSync(join(target, "terms.json"), JSON.stringify(terms) + "\n");
   for (const [slug, doc] of Object.entries(bundle.sutras)) {
     writeFileSync(join(target, "sutras", `${slug}.json`), JSON.stringify(doc) + "\n");
   }

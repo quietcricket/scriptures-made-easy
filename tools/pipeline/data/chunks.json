@@ -3,18 +3,1260 @@
     "_id": "xinjing-0000",
     "sutra_slug": "xinjing",
     "seq": 0,
-    "original": "观自在菩萨，行深般若波罗蜜多时，照见五蕴皆空，度一切苦厄。舍利子，色不异空，空不异色；色即是空，空即是色。受、想、行、识，亦复如是。舍利子，是诸法空相，不生不灭，不垢不净，不增不减，是故空中无色，无受、想、行、识；无眼、耳、鼻、舌、身、意；无色、声、香、味、触、法；无眼界，乃至无意识界；无无明，亦无无明尽；乃至无老死，亦无老死尽。"
+    "original": "观自在菩萨，行深般若波罗蜜多时，照见五蕴皆空，度一切苦厄。"
   },
   {
     "_id": "xinjing-0001",
     "sutra_slug": "xinjing",
     "seq": 1,
-    "original": "无苦、集、灭、道，无智亦无得。以无所得故，菩提萨埵，依般若波罗蜜多故，心无罣碍。无罣碍故，无有恐怖，远离颠倒梦想，究竟涅槃。三世诸佛，依般若波罗蜜多故，得阿耨多罗三藐三菩提。故知般若波罗蜜多，是大神咒，是大明咒，是无上咒，是无等等咒，能除一切苦，真实不虚。"
+    "original": "舍利子，色不异空，空不异色；色即是空，空即是色。"
   },
   {
     "_id": "xinjing-0002",
     "sutra_slug": "xinjing",
     "seq": 2,
-    "original": "故说般若波罗蜜多咒，即说咒曰：“揭谛、揭谛，波罗揭谛，波罗僧揭谛，菩提萨婆诃。”"
+    "original": "受、想、行、识，亦复如是。"
+  },
+  {
+    "_id": "xinjing-0003",
+    "sutra_slug": "xinjing",
+    "seq": 3,
+    "original": "舍利子，是诸法空相，不生不灭，不垢不净，不增不减，"
+  },
+  {
+    "_id": "xinjing-0004",
+    "sutra_slug": "xinjing",
+    "seq": 4,
+    "original": "是故空中无色，无受、想、行、识；"
+  },
+  {
+    "_id": "xinjing-0005",
+    "sutra_slug": "xinjing",
+    "seq": 5,
+    "original": "无眼、耳、鼻、舌、身、意；无色、声、香、味、触、法；"
+  },
+  {
+    "_id": "xinjing-0006",
+    "sutra_slug": "xinjing",
+    "seq": 6,
+    "original": "无眼界，乃至无意识界；"
+  },
+  {
+    "_id": "xinjing-0007",
+    "sutra_slug": "xinjing",
+    "seq": 7,
+    "original": "无无明，亦无无明尽；乃至无老死，亦无老死尽。"
+  },
+  {
+    "_id": "xinjing-0008",
+    "sutra_slug": "xinjing",
+    "seq": 8,
+    "original": "无苦、集、灭、道，无智亦无得。"
+  },
+  {
+    "_id": "xinjing-0009",
+    "sutra_slug": "xinjing",
+    "seq": 9,
+    "original": "以无所得故，菩提萨埵，依般若波罗蜜多故，心无罣碍。"
+  },
+  {
+    "_id": "xinjing-0010",
+    "sutra_slug": "xinjing",
+    "seq": 10,
+    "original": "无罣碍故，无有恐怖，远离颠倒梦想，究竟涅槃。"
+  },
+  {
+    "_id": "xinjing-0011",
+    "sutra_slug": "xinjing",
+    "seq": 11,
+    "original": "三世诸佛，依般若波罗蜜多故，得阿耨多罗三藐三菩提。"
+  },
+  {
+    "_id": "xinjing-0012",
+    "sutra_slug": "xinjing",
+    "seq": 12,
+    "original": "故知般若波罗蜜多，是大神咒，是大明咒，是无上咒，是无等等咒，"
+  },
+  {
+    "_id": "xinjing-0013",
+    "sutra_slug": "xinjing",
+    "seq": 13,
+    "original": "能除一切苦，真实不虚。"
+  },
+  {
+    "_id": "xinjing-0014",
+    "sutra_slug": "xinjing",
+    "seq": 14,
+    "original": "故说般若波罗蜜多咒，即说咒曰："
+  },
+  {
+    "_id": "xinjing-0015",
+    "sutra_slug": "xinjing",
+    "seq": 15,
+    "original": "“揭谛、揭谛，波罗揭谛，波罗僧揭谛，菩提萨婆诃。”"
+  },
+  {
+    "_id": "jingang-0000",
+    "sutra_slug": "jingang",
+    "seq": 0,
+    "original": "如是我闻：一时，佛在舍卫国祇树给孤独园，与大比丘众千二百五十人俱。"
+  },
+  {
+    "_id": "jingang-0001",
+    "sutra_slug": "jingang",
+    "seq": 1,
+    "original": "尔时，世尊食时，着衣持钵，入舍卫大城乞食。于其城中，次第乞已，还至本处。"
+  },
+  {
+    "_id": "jingang-0002",
+    "sutra_slug": "jingang",
+    "seq": 2,
+    "original": "饭食讫，收衣钵，洗足已，敷座而坐。"
+  },
+  {
+    "_id": "jingang-0003",
+    "sutra_slug": "jingang",
+    "seq": 3,
+    "original": "时，长老须菩提在大众中即从座起，偏袒右肩，右膝着地，合掌恭敬而白佛言："
+  },
+  {
+    "_id": "jingang-0004",
+    "sutra_slug": "jingang",
+    "seq": 4,
+    "original": "“希有世尊！如来善护念诸菩萨，善付嘱诸菩萨。”"
+  },
+  {
+    "_id": "jingang-0005",
+    "sutra_slug": "jingang",
+    "seq": 5,
+    "original": "“世尊！善男子、善女人，发阿耨多罗三藐三菩提心，应云何住？云何降伏其心？”"
+  },
+  {
+    "_id": "jingang-0006",
+    "sutra_slug": "jingang",
+    "seq": 6,
+    "original": "佛言：“善哉，善哉！须菩提！如汝所说：‘如来善护念诸菩萨，善付嘱诸菩萨。’”"
+  },
+  {
+    "_id": "jingang-0007",
+    "sutra_slug": "jingang",
+    "seq": 7,
+    "original": "“汝今谛听，当为汝说。善男子、善女人，发阿耨多罗三藐三菩提心，应如是住，如是降伏其心。”"
+  },
+  {
+    "_id": "jingang-0008",
+    "sutra_slug": "jingang",
+    "seq": 8,
+    "original": "“唯然。世尊！愿乐欲闻。”"
+  },
+  {
+    "_id": "jingang-0009",
+    "sutra_slug": "jingang",
+    "seq": 9,
+    "original": "佛告须菩提：“诸菩萨摩诃萨应如是降伏其心：‘所有一切众生之类，若卵生、若胎生、若湿生、若化生，’”"
+  },
+  {
+    "_id": "jingang-0010",
+    "sutra_slug": "jingang",
+    "seq": 10,
+    "original": "“‘若有色、若无色，若有想、若无想、若非有想非无想，我皆令入无余涅槃而灭度之。’”"
+  },
+  {
+    "_id": "jingang-0011",
+    "sutra_slug": "jingang",
+    "seq": 11,
+    "original": "“‘如是灭度无量、无数、无边众生，实无众生得灭度者。’”"
+  },
+  {
+    "_id": "jingang-0012",
+    "sutra_slug": "jingang",
+    "seq": 12,
+    "original": "“何以故？须菩提！若菩萨有我相、人相、众生相、寿者相，即非菩萨。”"
+  },
+  {
+    "_id": "jingang-0013",
+    "sutra_slug": "jingang",
+    "seq": 13,
+    "original": "“复次，须菩提！菩萨于法应无所住行于布施，所谓不住色布施，不住声、香、味、触、法布施。”"
+  },
+  {
+    "_id": "jingang-0014",
+    "sutra_slug": "jingang",
+    "seq": 14,
+    "original": "“须菩提！菩萨应如是布施，不住于相。何以故？若菩萨不住相布施，其福德不可思量。”"
+  },
+  {
+    "_id": "jingang-0015",
+    "sutra_slug": "jingang",
+    "seq": 15,
+    "original": "“须菩提！于意云何？东方虚空可思量不？”“不也，世尊！”"
+  },
+  {
+    "_id": "jingang-0016",
+    "sutra_slug": "jingang",
+    "seq": 16,
+    "original": "“须菩提！南、西、北方，四维、上、下虚空可思量不？”“不也，世尊！”"
+  },
+  {
+    "_id": "jingang-0017",
+    "sutra_slug": "jingang",
+    "seq": 17,
+    "original": "“须菩提！菩萨无住相布施，福德亦复如是不可思量。须菩提！菩萨但应如所教住。”"
+  },
+  {
+    "_id": "jingang-0018",
+    "sutra_slug": "jingang",
+    "seq": 18,
+    "original": "“须菩提！于意云何？可以身相见如来不？”“不也，世尊！不可以身相得见如来。”"
+  },
+  {
+    "_id": "jingang-0019",
+    "sutra_slug": "jingang",
+    "seq": 19,
+    "original": "“何以故？如来所说身相，即非身相。”"
+  },
+  {
+    "_id": "jingang-0020",
+    "sutra_slug": "jingang",
+    "seq": 20,
+    "original": "佛告须菩提：“凡所有相，皆是虚妄；若见诸相非相，则见如来。”"
+  },
+  {
+    "_id": "jingang-0021",
+    "sutra_slug": "jingang",
+    "seq": 21,
+    "original": "须菩提白佛言：“世尊！颇有众生，得闻如是言说章句，生实信不？”"
+  },
+  {
+    "_id": "jingang-0022",
+    "sutra_slug": "jingang",
+    "seq": 22,
+    "original": "佛告须菩提：“莫作是说。如来灭后后五百岁，有持戒修福者，于此章句能生信心，以此为实，”"
+  },
+  {
+    "_id": "jingang-0023",
+    "sutra_slug": "jingang",
+    "seq": 23,
+    "original": "“当知是人不于一佛二佛、三、四、五佛而种善根，已于无量千万佛所种诸善根。”"
+  },
+  {
+    "_id": "jingang-0024",
+    "sutra_slug": "jingang",
+    "seq": 24,
+    "original": "“闻是章句，乃至一念生净信者，须菩提！如来悉知悉见是诸众生得如是无量福德。”"
+  },
+  {
+    "_id": "jingang-0025",
+    "sutra_slug": "jingang",
+    "seq": 25,
+    "original": "“何以故？是诸众生无复我相、人相、众生相、寿者相。”"
+  },
+  {
+    "_id": "jingang-0026",
+    "sutra_slug": "jingang",
+    "seq": 26,
+    "original": "“无法相，亦无非法相。”"
+  },
+  {
+    "_id": "jingang-0027",
+    "sutra_slug": "jingang",
+    "seq": 27,
+    "original": "“何以故？是诸众生若心取相，则为着我、人、众生、寿者。”"
+  },
+  {
+    "_id": "jingang-0028",
+    "sutra_slug": "jingang",
+    "seq": 28,
+    "original": "“若取法相，即着我、人、众生、寿者。何以故？若取非法相，即着我、人、众生、寿者。”"
+  },
+  {
+    "_id": "jingang-0029",
+    "sutra_slug": "jingang",
+    "seq": 29,
+    "original": "“是故不应取法，不应取非法。”"
+  },
+  {
+    "_id": "jingang-0030",
+    "sutra_slug": "jingang",
+    "seq": 30,
+    "original": "“以是义故，如来常说：‘汝等比丘，知我说法，如筏喻者，法尚应舍，何况非法。’”"
+  },
+  {
+    "_id": "jingang-0031",
+    "sutra_slug": "jingang",
+    "seq": 31,
+    "original": "“须菩提！于意云何？如来得阿耨多罗三藐三菩提耶？如来有所说法耶？”"
+  },
+  {
+    "_id": "jingang-0032",
+    "sutra_slug": "jingang",
+    "seq": 32,
+    "original": "须菩提言：“如我解佛所说义，无有定法名阿耨多罗三藐三菩提，亦无有定法如来可说。”"
+  },
+  {
+    "_id": "jingang-0033",
+    "sutra_slug": "jingang",
+    "seq": 33,
+    "original": "“何以故？如来所说法，皆不可取、不可说、非法、非非法。所以者何？一切贤圣皆以无为法而有差别。”"
+  },
+  {
+    "_id": "jingang-0034",
+    "sutra_slug": "jingang",
+    "seq": 34,
+    "original": "“须菩提！于意云何？若人满三千大千世界七宝以用布施，是人所得福德，宁为多不？”"
+  },
+  {
+    "_id": "jingang-0035",
+    "sutra_slug": "jingang",
+    "seq": 35,
+    "original": "须菩提言：“甚多，世尊！何以故？是福德即非福德性，是故如来说福德多。”"
+  },
+  {
+    "_id": "jingang-0036",
+    "sutra_slug": "jingang",
+    "seq": 36,
+    "original": "“若复有人，于此经中受持乃至四句偈等，为他人说，其福胜彼。”"
+  },
+  {
+    "_id": "jingang-0037",
+    "sutra_slug": "jingang",
+    "seq": 37,
+    "original": "“何以故？须菩提！一切诸佛及诸佛阿耨多罗三藐三菩提法，皆从此经出。”"
+  },
+  {
+    "_id": "jingang-0038",
+    "sutra_slug": "jingang",
+    "seq": 38,
+    "original": "“须菩提！所谓佛法者，即非佛法。”"
+  },
+  {
+    "_id": "jingang-0039",
+    "sutra_slug": "jingang",
+    "seq": 39,
+    "original": "“须菩提！于意云何？须陀洹能作是念，‘我得须陀洹果’不？”"
+  },
+  {
+    "_id": "jingang-0040",
+    "sutra_slug": "jingang",
+    "seq": 40,
+    "original": "须菩提言：“不也，世尊！何以故？须陀洹名为入流，而无所入，不入色、声、香、味、触、法，是名须陀洹。”"
+  },
+  {
+    "_id": "jingang-0041",
+    "sutra_slug": "jingang",
+    "seq": 41,
+    "original": "“须菩提！于意云何？斯陀含能作是念，‘我得斯陀含果’不？”"
+  },
+  {
+    "_id": "jingang-0042",
+    "sutra_slug": "jingang",
+    "seq": 42,
+    "original": "须菩提言：“不也，世尊！何以故？斯陀含名一往来，而实无往来，是名斯陀含。”"
+  },
+  {
+    "_id": "jingang-0043",
+    "sutra_slug": "jingang",
+    "seq": 43,
+    "original": "“须菩提！于意云何？阿那含能作是念，‘我得阿那含果’不？”"
+  },
+  {
+    "_id": "jingang-0044",
+    "sutra_slug": "jingang",
+    "seq": 44,
+    "original": "须菩提言：“不也，世尊！何以故？阿那含名为不来，而实无来，是故名阿那含。”"
+  },
+  {
+    "_id": "jingang-0045",
+    "sutra_slug": "jingang",
+    "seq": 45,
+    "original": "“须菩提！于意云何？阿罗汉能作是念，‘我得阿罗汉道’不？”"
+  },
+  {
+    "_id": "jingang-0046",
+    "sutra_slug": "jingang",
+    "seq": 46,
+    "original": "须菩提言：“不也，世尊！何以故？实无有法名阿罗汉。”"
+  },
+  {
+    "_id": "jingang-0047",
+    "sutra_slug": "jingang",
+    "seq": 47,
+    "original": "“世尊！若阿罗汉作是念‘我得阿罗汉道’，即为着我、人、众生、寿者。”"
+  },
+  {
+    "_id": "jingang-0048",
+    "sutra_slug": "jingang",
+    "seq": 48,
+    "original": "“世尊！佛说我得无诤三昧人中最为第一，是第一离欲阿罗汉。我不作是念：‘我是离欲阿罗汉。’”"
+  },
+  {
+    "_id": "jingang-0049",
+    "sutra_slug": "jingang",
+    "seq": 49,
+    "original": "“世尊！我若作是念‘我得阿罗汉道’，世尊则不说须菩提是乐阿兰那行者。”"
+  },
+  {
+    "_id": "jingang-0050",
+    "sutra_slug": "jingang",
+    "seq": 50,
+    "original": "“以须菩提实无所行，而名须菩提是乐阿兰那行。”"
+  },
+  {
+    "_id": "jingang-0051",
+    "sutra_slug": "jingang",
+    "seq": 51,
+    "original": "佛告须菩提：“于意云何？如来昔在然灯佛所，于法有所得不？”"
+  },
+  {
+    "_id": "jingang-0052",
+    "sutra_slug": "jingang",
+    "seq": 52,
+    "original": "“世尊！如来在然灯佛所，于法实无所得。”"
+  },
+  {
+    "_id": "jingang-0053",
+    "sutra_slug": "jingang",
+    "seq": 53,
+    "original": "“须菩提！于意云何？菩萨庄严佛土不？”“不也，世尊！何以故？庄严佛土者，则非庄严，是名庄严。”"
+  },
+  {
+    "_id": "jingang-0054",
+    "sutra_slug": "jingang",
+    "seq": 54,
+    "original": "“是故须菩提，诸菩萨摩诃萨应如是生清净心，不应住色生心，不应住声、香、味、触、法生心，应无所住而生其心。”"
+  },
+  {
+    "_id": "jingang-0055",
+    "sutra_slug": "jingang",
+    "seq": 55,
+    "original": "“须菩提！譬如有人，身如须弥山王，于意云何？是身为大不？”"
+  },
+  {
+    "_id": "jingang-0056",
+    "sutra_slug": "jingang",
+    "seq": 56,
+    "original": "须菩提言：“甚大，世尊！何以故？佛说非身，是名大身。”"
+  },
+  {
+    "_id": "jingang-0057",
+    "sutra_slug": "jingang",
+    "seq": 57,
+    "original": "“须菩提！如恒河中所有沙数，如是沙等恒河，于意云何？是诸恒河沙宁为多不？”"
+  },
+  {
+    "_id": "jingang-0058",
+    "sutra_slug": "jingang",
+    "seq": 58,
+    "original": "须菩提言：“甚多，世尊！但诸恒河尚多无数，何况其沙。”"
+  },
+  {
+    "_id": "jingang-0059",
+    "sutra_slug": "jingang",
+    "seq": 59,
+    "original": "“须菩提！我今实言告汝，若有善男子、善女人，以七宝满尔所恒河沙数三千大千世界以用布施，得福多不？”须菩提言：“甚多，世尊！”"
+  },
+  {
+    "_id": "jingang-0060",
+    "sutra_slug": "jingang",
+    "seq": 60,
+    "original": "佛告须菩提：“若善男子、善女人于此经中，乃至受持四句偈等，为他人说，而此福德胜前福德。”"
+  },
+  {
+    "_id": "jingang-0061",
+    "sutra_slug": "jingang",
+    "seq": 61,
+    "original": "“复次，须菩提！随说是经，乃至四句偈等，当知此处，一切世间天、人、阿修罗皆应供养，如佛塔庙，何况有人尽能受持读诵？”"
+  },
+  {
+    "_id": "jingang-0062",
+    "sutra_slug": "jingang",
+    "seq": 62,
+    "original": "“须菩提！当知是人成就最上、第一、希有之法，若是经典所在之处，则为有佛，若尊重弟子。”"
+  },
+  {
+    "_id": "jingang-0063",
+    "sutra_slug": "jingang",
+    "seq": 63,
+    "original": "尔时，须菩提白佛言：“世尊！当何名此经？我等云何奉持？”"
+  },
+  {
+    "_id": "jingang-0064",
+    "sutra_slug": "jingang",
+    "seq": 64,
+    "original": "佛告须菩提：“是经名为‘金刚般若波罗蜜’。以是名字，汝当奉持。”"
+  },
+  {
+    "_id": "jingang-0065",
+    "sutra_slug": "jingang",
+    "seq": 65,
+    "original": "“所以者何？须菩提！佛说般若波罗蜜，则非般若波罗蜜。”"
+  },
+  {
+    "_id": "jingang-0066",
+    "sutra_slug": "jingang",
+    "seq": 66,
+    "original": "“须菩提！于意云何？如来有所说法不？”须菩提白佛言：“世尊！如来无所说。”"
+  },
+  {
+    "_id": "jingang-0067",
+    "sutra_slug": "jingang",
+    "seq": 67,
+    "original": "“须菩提！于意云何？三千大千世界所有微尘是为多不？”须菩提言：“甚多，世尊！”"
+  },
+  {
+    "_id": "jingang-0068",
+    "sutra_slug": "jingang",
+    "seq": 68,
+    "original": "“须菩提！诸微尘，如来说非微尘，是名微尘。如来说世界，非世界，是名世界。”"
+  },
+  {
+    "_id": "jingang-0069",
+    "sutra_slug": "jingang",
+    "seq": 69,
+    "original": "“须菩提！于意云何？可以三十二相见如来不？”“不也，世尊！不可以三十二相得见如来。”"
+  },
+  {
+    "_id": "jingang-0070",
+    "sutra_slug": "jingang",
+    "seq": 70,
+    "original": "“何以故？如来说三十二相，即是非相，是名三十二相。”"
+  },
+  {
+    "_id": "jingang-0071",
+    "sutra_slug": "jingang",
+    "seq": 71,
+    "original": "“须菩提！若有善男子、善女人，以恒河沙等身命布施；”"
+  },
+  {
+    "_id": "jingang-0072",
+    "sutra_slug": "jingang",
+    "seq": 72,
+    "original": "“若复有人，于此经中，乃至受持四句偈等，为他人说，其福甚多。”"
+  },
+  {
+    "_id": "jingang-0073",
+    "sutra_slug": "jingang",
+    "seq": 73,
+    "original": "尔时，须菩提闻说是经，深解义趣，涕泪悲泣，而白佛言：“希有世尊！”"
+  },
+  {
+    "_id": "jingang-0074",
+    "sutra_slug": "jingang",
+    "seq": 74,
+    "original": "“佛说如是甚深经典，我从昔来所得慧眼，未曾得闻如是之经。”"
+  },
+  {
+    "_id": "jingang-0075",
+    "sutra_slug": "jingang",
+    "seq": 75,
+    "original": "“世尊！若复有人得闻是经，信心清净，则生实相，当知是人，成就第一希有功德。”"
+  },
+  {
+    "_id": "jingang-0076",
+    "sutra_slug": "jingang",
+    "seq": 76,
+    "original": "“世尊！是实相者，则是非相，是故如来说名实相。”"
+  },
+  {
+    "_id": "jingang-0077",
+    "sutra_slug": "jingang",
+    "seq": 77,
+    "original": "“世尊！我今得闻如是经典，信解、受持不足为难，若当来世后五百岁，其有众生得闻是经，信解、受持，是人则为第一希有。”"
+  },
+  {
+    "_id": "jingang-0078",
+    "sutra_slug": "jingang",
+    "seq": 78,
+    "original": "“何以故？此人无我相、人相、众生相、寿者相。”"
+  },
+  {
+    "_id": "jingang-0079",
+    "sutra_slug": "jingang",
+    "seq": 79,
+    "original": "“所以者何？我相即是非相，人相、众生相、寿者相即是非相。”"
+  },
+  {
+    "_id": "jingang-0080",
+    "sutra_slug": "jingang",
+    "seq": 80,
+    "original": "“何以故？离一切诸相，则名诸佛。”"
+  },
+  {
+    "_id": "jingang-0081",
+    "sutra_slug": "jingang",
+    "seq": 81,
+    "original": "佛告须菩提：“如是，如是！若复有人得闻是经，不惊、不怖、不畏，当知是人甚为希有。”"
+  },
+  {
+    "_id": "jingang-0082",
+    "sutra_slug": "jingang",
+    "seq": 82,
+    "original": "“何以故？须菩提！如来说第一波罗蜜，非第一波罗蜜，是名第一波罗蜜。”"
+  },
+  {
+    "_id": "jingang-0083",
+    "sutra_slug": "jingang",
+    "seq": 83,
+    "original": "“须菩提！忍辱波罗蜜，如来说非忍辱波罗蜜。”"
+  },
+  {
+    "_id": "jingang-0084",
+    "sutra_slug": "jingang",
+    "seq": 84,
+    "original": "“何以故？须菩提！如我昔为歌利王割截身体，我于尔时，无我相、无人相、无众生相、无寿者相。”"
+  },
+  {
+    "_id": "jingang-0085",
+    "sutra_slug": "jingang",
+    "seq": 85,
+    "original": "“何以故？我于往昔节节支解时，若有我相、人相、众生相、寿者相，应生瞋恨。”"
+  },
+  {
+    "_id": "jingang-0086",
+    "sutra_slug": "jingang",
+    "seq": 86,
+    "original": "“须菩提！又念过去于五百世作忍辱仙人，于尔所世，无我相、无人相、无众生相、无寿者相。”"
+  },
+  {
+    "_id": "jingang-0087",
+    "sutra_slug": "jingang",
+    "seq": 87,
+    "original": "“是故，须菩提！菩萨应离一切相，发阿耨多罗三藐三菩提心，不应住色生心，不应住声、香、味、触、法生心，应生无所住心。”"
+  },
+  {
+    "_id": "jingang-0088",
+    "sutra_slug": "jingang",
+    "seq": 88,
+    "original": "“若心有住，则为非住。是故，佛说菩萨心不应住色布施。”"
+  },
+  {
+    "_id": "jingang-0089",
+    "sutra_slug": "jingang",
+    "seq": 89,
+    "original": "“须菩提！菩萨为利益一切众生，应如是布施。如来说：‘一切诸相，即是非相。’又说：‘一切众生，则非众生。’”"
+  },
+  {
+    "_id": "jingang-0090",
+    "sutra_slug": "jingang",
+    "seq": 90,
+    "original": "“须菩提！如来是真语者、实语者、如语者、不诳语者、不异语者。”"
+  },
+  {
+    "_id": "jingang-0091",
+    "sutra_slug": "jingang",
+    "seq": 91,
+    "original": "“须菩提！如来所得法，此法无实无虚。”"
+  },
+  {
+    "_id": "jingang-0092",
+    "sutra_slug": "jingang",
+    "seq": 92,
+    "original": "“须菩提！若菩萨心住于法而行布施，如人入暗，则无所见；”"
+  },
+  {
+    "_id": "jingang-0093",
+    "sutra_slug": "jingang",
+    "seq": 93,
+    "original": "“若菩萨心不住法而行布施，如人有目，日光明照，见种种色。”"
+  },
+  {
+    "_id": "jingang-0094",
+    "sutra_slug": "jingang",
+    "seq": 94,
+    "original": "“须菩提！当来之世，若有善男子、善女人，能于此经受持、读诵，则为如来以佛智慧悉知是人，悉见是人，皆得成就无量无边功德。”"
+  },
+  {
+    "_id": "jingang-0095",
+    "sutra_slug": "jingang",
+    "seq": 95,
+    "original": "“须菩提！若有善男子、善女人，初日分以恒河沙等身布施，”"
+  },
+  {
+    "_id": "jingang-0096",
+    "sutra_slug": "jingang",
+    "seq": 96,
+    "original": "“中日分复以恒河沙等身布施，后日分亦以恒河沙等身布施，如是无量百千万亿劫以身布施；”"
+  },
+  {
+    "_id": "jingang-0097",
+    "sutra_slug": "jingang",
+    "seq": 97,
+    "original": "“若复有人，闻此经典，信心不逆，其福胜彼，何况书写、受持、读诵、为人解说。”"
+  },
+  {
+    "_id": "jingang-0098",
+    "sutra_slug": "jingang",
+    "seq": 98,
+    "original": "“须菩提！以要言之，是经有不可思议、不可称量、无边功德。如来为发大乘者说，为发最上乘者说。”"
+  },
+  {
+    "_id": "jingang-0099",
+    "sutra_slug": "jingang",
+    "seq": 99,
+    "original": "“若有人能受持、读诵、广为人说，如来悉知是人，悉见是人，”"
+  },
+  {
+    "_id": "jingang-0100",
+    "sutra_slug": "jingang",
+    "seq": 100,
+    "original": "“皆得成就不可量、不可称、无有边、不可思议功德，如是人等，则为荷担如来阿耨多罗三藐三菩提。”"
+  },
+  {
+    "_id": "jingang-0101",
+    "sutra_slug": "jingang",
+    "seq": 101,
+    "original": "“何以故？须菩提！若乐小法者，着我见、人见、众生见、寿者见，则于此经，不能听受、读诵、为人解说。”"
+  },
+  {
+    "_id": "jingang-0102",
+    "sutra_slug": "jingang",
+    "seq": 102,
+    "original": "“须菩提！在在处处若有此经，一切世间天、人、阿修罗所应供养；”"
+  },
+  {
+    "_id": "jingang-0103",
+    "sutra_slug": "jingang",
+    "seq": 103,
+    "original": "“当知此处则为是塔，皆应恭敬、作礼、围绕，以诸华香而散其处。”"
+  },
+  {
+    "_id": "jingang-0104",
+    "sutra_slug": "jingang",
+    "seq": 104,
+    "original": "“复次，须菩提！善男子、善女人受持、读诵此经，若为人轻贱，”"
+  },
+  {
+    "_id": "jingang-0105",
+    "sutra_slug": "jingang",
+    "seq": 105,
+    "original": "“是人先世罪业应堕恶道，以今世人轻贱故，先世罪业则为消灭，当得阿耨多罗三藐三菩提。”"
+  },
+  {
+    "_id": "jingang-0106",
+    "sutra_slug": "jingang",
+    "seq": 106,
+    "original": "“须菩提！我念过去无量阿僧祇劫，于然灯佛前，得值八百四千万亿那由他诸佛，悉皆供养承事，无空过者；”"
+  },
+  {
+    "_id": "jingang-0107",
+    "sutra_slug": "jingang",
+    "seq": 107,
+    "original": "“若复有人，于后末世，能受持、读诵此经，所得功德，于我所供养诸佛功德，百分不及一，千万亿分乃至算数、譬喻所不能及。”"
+  },
+  {
+    "_id": "jingang-0108",
+    "sutra_slug": "jingang",
+    "seq": 108,
+    "original": "“须菩提！若善男子、善女人于后末世，有受持、读诵此经所得功德，我若具说者，或有人闻，心则狂乱，狐疑不信。”"
+  },
+  {
+    "_id": "jingang-0109",
+    "sutra_slug": "jingang",
+    "seq": 109,
+    "original": "“须菩提！当知是经义不可思议，果报亦不可思议。”"
+  },
+  {
+    "_id": "jingang-0110",
+    "sutra_slug": "jingang",
+    "seq": 110,
+    "original": "尔时，须菩提白佛言：“世尊！善男子、善女人发阿耨多罗三藐三菩提心，云何应住？云何降伏其心？”"
+  },
+  {
+    "_id": "jingang-0111",
+    "sutra_slug": "jingang",
+    "seq": 111,
+    "original": "佛告须菩提：“善男子、善女人发阿耨多罗三藐三菩提者，当生如是心：”"
+  },
+  {
+    "_id": "jingang-0112",
+    "sutra_slug": "jingang",
+    "seq": 112,
+    "original": "“‘我应灭度一切众生。灭度一切众生已，而无有一众生实灭度者。’”"
+  },
+  {
+    "_id": "jingang-0113",
+    "sutra_slug": "jingang",
+    "seq": 113,
+    "original": "“何以故？须菩提！若菩萨有我相、人相、众生相、寿者相，则非菩萨。”"
+  },
+  {
+    "_id": "jingang-0114",
+    "sutra_slug": "jingang",
+    "seq": 114,
+    "original": "“所以者何？须菩提！实无有法发阿耨多罗三藐三菩提者。”"
+  },
+  {
+    "_id": "jingang-0115",
+    "sutra_slug": "jingang",
+    "seq": 115,
+    "original": "“须菩提！于意云何？如来于然灯佛所，有法得阿耨多罗三藐三菩提不？”"
+  },
+  {
+    "_id": "jingang-0116",
+    "sutra_slug": "jingang",
+    "seq": 116,
+    "original": "“不也，世尊！如我解佛所说义，佛于然灯佛所，无有法得阿耨多罗三藐三菩提。”"
+  },
+  {
+    "_id": "jingang-0117",
+    "sutra_slug": "jingang",
+    "seq": 117,
+    "original": "佛言：“如是，如是！须菩提！实无有法，如来得阿耨多罗三藐三菩提。”"
+  },
+  {
+    "_id": "jingang-0118",
+    "sutra_slug": "jingang",
+    "seq": 118,
+    "original": "“须菩提！若有法，如来得阿耨多罗三藐三菩提者，然灯佛则不与我受记：‘汝于来世当得作佛，号释迦牟尼。’”"
+  },
+  {
+    "_id": "jingang-0119",
+    "sutra_slug": "jingang",
+    "seq": 119,
+    "original": "“以实无有法得阿耨多罗三藐三菩提，是故然灯佛与我受记，作是言：‘汝于来世当得作佛，号释迦牟尼。’”"
+  },
+  {
+    "_id": "jingang-0120",
+    "sutra_slug": "jingang",
+    "seq": 120,
+    "original": "“何以故？如来者，即诸法如义。”"
+  },
+  {
+    "_id": "jingang-0121",
+    "sutra_slug": "jingang",
+    "seq": 121,
+    "original": "“若有人言‘如来得阿耨多罗三藐三菩提’，须菩提！实无有法，佛得阿耨多罗三藐三菩提。”"
+  },
+  {
+    "_id": "jingang-0122",
+    "sutra_slug": "jingang",
+    "seq": 122,
+    "original": "“须菩提！如来所得阿耨多罗三藐三菩提，于是中无实无虚，是故如来说：‘一切法皆是佛法。’”"
+  },
+  {
+    "_id": "jingang-0123",
+    "sutra_slug": "jingang",
+    "seq": 123,
+    "original": "“须菩提！所言一切法者，即非一切法，是故名一切法。”"
+  },
+  {
+    "_id": "jingang-0124",
+    "sutra_slug": "jingang",
+    "seq": 124,
+    "original": "“须菩提！譬如人身长、大。”须菩提言：“世尊！如来说人身长、大，则为非大身，是名大身。”"
+  },
+  {
+    "_id": "jingang-0125",
+    "sutra_slug": "jingang",
+    "seq": 125,
+    "original": "“须菩提！菩萨亦如是，若作是言‘我当灭度无量众生’，则不名菩萨。”"
+  },
+  {
+    "_id": "jingang-0126",
+    "sutra_slug": "jingang",
+    "seq": 126,
+    "original": "“何以故？须菩提！实无有法名为菩萨。是故，佛说：‘一切法无我、无人、无众生、无寿者。’”"
+  },
+  {
+    "_id": "jingang-0127",
+    "sutra_slug": "jingang",
+    "seq": 127,
+    "original": "“须菩提！若菩萨作是言‘我当庄严佛土’，是不名菩萨。”"
+  },
+  {
+    "_id": "jingang-0128",
+    "sutra_slug": "jingang",
+    "seq": 128,
+    "original": "“何以故？如来说庄严佛土者，即非庄严，是名庄严。”"
+  },
+  {
+    "_id": "jingang-0129",
+    "sutra_slug": "jingang",
+    "seq": 129,
+    "original": "“须菩提！若菩萨通达无我、法者，如来说名真是菩萨。”"
+  },
+  {
+    "_id": "jingang-0130",
+    "sutra_slug": "jingang",
+    "seq": 130,
+    "original": "“须菩提！于意云何？如来有肉眼不？”“如是，世尊！如来有肉眼。”"
+  },
+  {
+    "_id": "jingang-0131",
+    "sutra_slug": "jingang",
+    "seq": 131,
+    "original": "“须菩提！于意云何？如来有天眼不？”“如是，世尊！如来有天眼。”"
+  },
+  {
+    "_id": "jingang-0132",
+    "sutra_slug": "jingang",
+    "seq": 132,
+    "original": "“须菩提！于意云何？如来有慧眼不？”“如是，世尊！如来有慧眼。”"
+  },
+  {
+    "_id": "jingang-0133",
+    "sutra_slug": "jingang",
+    "seq": 133,
+    "original": "“须菩提！于意云何？如来有法眼不？”“如是，世尊！如来有法眼。”"
+  },
+  {
+    "_id": "jingang-0134",
+    "sutra_slug": "jingang",
+    "seq": 134,
+    "original": "“须菩提！于意云何？如来有佛眼不？”“如是，世尊！如来有佛眼。”"
+  },
+  {
+    "_id": "jingang-0135",
+    "sutra_slug": "jingang",
+    "seq": 135,
+    "original": "“须菩提！于意云何？恒河中所有沙，佛说是沙不？”“如是，世尊！如来说是沙。”"
+  },
+  {
+    "_id": "jingang-0136",
+    "sutra_slug": "jingang",
+    "seq": 136,
+    "original": "“须菩提！于意云何？如一恒河中所有沙，有如是等恒河，是诸恒河所有沙数佛世界，如是宁为多不？”“甚多，世尊！”"
+  },
+  {
+    "_id": "jingang-0137",
+    "sutra_slug": "jingang",
+    "seq": 137,
+    "original": "佛告须菩提：“尔所国土中，所有众生若干种心，如来悉知。”"
+  },
+  {
+    "_id": "jingang-0138",
+    "sutra_slug": "jingang",
+    "seq": 138,
+    "original": "“何以故？如来说诸心，皆为非心，是名为心。”"
+  },
+  {
+    "_id": "jingang-0139",
+    "sutra_slug": "jingang",
+    "seq": 139,
+    "original": "“所以者何？须菩提！过去心不可得，现在心不可得，未来心不可得。”"
+  },
+  {
+    "_id": "jingang-0140",
+    "sutra_slug": "jingang",
+    "seq": 140,
+    "original": "“须菩提！于意云何？若有人满三千大千世界七宝以用布施，是人以是因缘得福多不？”"
+  },
+  {
+    "_id": "jingang-0141",
+    "sutra_slug": "jingang",
+    "seq": 141,
+    "original": "“如是，世尊！此人以是因缘得福甚多。”"
+  },
+  {
+    "_id": "jingang-0142",
+    "sutra_slug": "jingang",
+    "seq": 142,
+    "original": "“须菩提！若福德有实，如来不说得福德多；以福德无故，如来说得福德多。”"
+  },
+  {
+    "_id": "jingang-0143",
+    "sutra_slug": "jingang",
+    "seq": 143,
+    "original": "“须菩提！于意云何？佛可以具足色身见不？”“不也，世尊！如来不应以具足色身见。”"
+  },
+  {
+    "_id": "jingang-0144",
+    "sutra_slug": "jingang",
+    "seq": 144,
+    "original": "“何以故？如来说具足色身，即非具足色身，是名具足色身。”"
+  },
+  {
+    "_id": "jingang-0145",
+    "sutra_slug": "jingang",
+    "seq": 145,
+    "original": "“须菩提！于意云何？如来可以具足诸相见不？”“不也，世尊！如来不应以具足诸相见。”"
+  },
+  {
+    "_id": "jingang-0146",
+    "sutra_slug": "jingang",
+    "seq": 146,
+    "original": "“何以故？如来说诸相具足，即非具足，是名诸相具足。”"
+  },
+  {
+    "_id": "jingang-0147",
+    "sutra_slug": "jingang",
+    "seq": 147,
+    "original": "“须菩提！汝勿谓如来作是念，‘我当有所说法’。莫作是念，”"
+  },
+  {
+    "_id": "jingang-0148",
+    "sutra_slug": "jingang",
+    "seq": 148,
+    "original": "“何以故？若人言‘如来有所说法’，即为谤佛，不能解我所说故。”"
+  },
+  {
+    "_id": "jingang-0149",
+    "sutra_slug": "jingang",
+    "seq": 149,
+    "original": "“须菩提！说法者，无法可说，是名说法。”"
+  },
+  {
+    "_id": "jingang-0150",
+    "sutra_slug": "jingang",
+    "seq": 150,
+    "original": "尔时，慧命须菩提白佛言：“世尊！颇有众生于未来世，闻说是法生信心不？”"
+  },
+  {
+    "_id": "jingang-0151",
+    "sutra_slug": "jingang",
+    "seq": 151,
+    "original": "佛言：“须菩提！彼非众生，非不众生。何以故？须菩提！众生、众生者，如来说非众生，是名众生。”"
+  },
+  {
+    "_id": "jingang-0152",
+    "sutra_slug": "jingang",
+    "seq": 152,
+    "original": "须菩提白佛言：“世尊！佛得阿耨多罗三藐三菩提，为无所得耶？”"
+  },
+  {
+    "_id": "jingang-0153",
+    "sutra_slug": "jingang",
+    "seq": 153,
+    "original": "“如是，如是！须菩提！我于阿耨多罗三藐三菩提乃至无有少法可得，是名阿耨多罗三藐三菩提。”"
+  },
+  {
+    "_id": "jingang-0154",
+    "sutra_slug": "jingang",
+    "seq": 154,
+    "original": "“复次，须菩提！是法平等，无有高下，是名阿耨多罗三藐三菩提；”"
+  },
+  {
+    "_id": "jingang-0155",
+    "sutra_slug": "jingang",
+    "seq": 155,
+    "original": "“以无我、无人、无众生、无寿者，修一切善法，则得阿耨多罗三藐三菩提。”"
+  },
+  {
+    "_id": "jingang-0156",
+    "sutra_slug": "jingang",
+    "seq": 156,
+    "original": "“须菩提！所言善法者，如来说非善法，是名善法。”"
+  },
+  {
+    "_id": "jingang-0157",
+    "sutra_slug": "jingang",
+    "seq": 157,
+    "original": "“须菩提！若三千大千世界中所有诸须弥山王，如是等七宝聚，有人持用布施；”"
+  },
+  {
+    "_id": "jingang-0158",
+    "sutra_slug": "jingang",
+    "seq": 158,
+    "original": "“若人以此《般若波罗蜜经》，乃至四句偈等，受持、读诵、为他人说，于前福德百分不及一，百千万亿分，乃至算数、譬喻所不能及。”"
+  },
+  {
+    "_id": "jingang-0159",
+    "sutra_slug": "jingang",
+    "seq": 159,
+    "original": "“须菩提！于意云何？汝等勿谓如来作是念：‘我当度众生。’须菩提！莫作是念。”"
+  },
+  {
+    "_id": "jingang-0160",
+    "sutra_slug": "jingang",
+    "seq": 160,
+    "original": "“何以故？实无有众生如来度者，若有众生如来度者，如来则有我、人、众生、寿者。”"
+  },
+  {
+    "_id": "jingang-0161",
+    "sutra_slug": "jingang",
+    "seq": 161,
+    "original": "“须菩提！如来说有我者，则非有我，而凡夫之人以为有我。”"
+  },
+  {
+    "_id": "jingang-0162",
+    "sutra_slug": "jingang",
+    "seq": 162,
+    "original": "“须菩提！凡夫者，如来说则非凡夫。”"
+  },
+  {
+    "_id": "jingang-0163",
+    "sutra_slug": "jingang",
+    "seq": 163,
+    "original": "“须菩提！于意云何？可以三十二相观如来不？”须菩提言：“如是，如是！以三十二相观如来。”"
+  },
+  {
+    "_id": "jingang-0164",
+    "sutra_slug": "jingang",
+    "seq": 164,
+    "original": "佛言：“须菩提！若以三十二相观如来者，转轮圣王则是如来。”"
+  },
+  {
+    "_id": "jingang-0165",
+    "sutra_slug": "jingang",
+    "seq": 165,
+    "original": "须菩提白佛言：“世尊！如我解佛所说义，不应以三十二相观如来。”"
+  },
+  {
+    "_id": "jingang-0166",
+    "sutra_slug": "jingang",
+    "seq": 166,
+    "original": "尔时，世尊而说偈言："
+  },
+  {
+    "_id": "jingang-0167",
+    "sutra_slug": "jingang",
+    "seq": 167,
+    "original": "“若以色见我，以音声求我，是人行邪道，不能见如来。”"
+  },
+  {
+    "_id": "jingang-0168",
+    "sutra_slug": "jingang",
+    "seq": 168,
+    "original": "“须菩提！汝若作是念：‘如来不以具足相故，得阿耨多罗三藐三菩提。’”"
+  },
+  {
+    "_id": "jingang-0169",
+    "sutra_slug": "jingang",
+    "seq": 169,
+    "original": "“须菩提！莫作是念：‘如来不以具足相故，得阿耨多罗三藐三菩提。’”"
+  },
+  {
+    "_id": "jingang-0170",
+    "sutra_slug": "jingang",
+    "seq": 170,
+    "original": "“须菩提！汝若作是念：‘发阿耨多罗三藐三菩提者，说诸法断灭相。’莫作是念。”"
+  },
+  {
+    "_id": "jingang-0171",
+    "sutra_slug": "jingang",
+    "seq": 171,
+    "original": "“何以故？发阿耨多罗三藐三菩提心者，于法不说断灭相。”"
+  },
+  {
+    "_id": "jingang-0172",
+    "sutra_slug": "jingang",
+    "seq": 172,
+    "original": "“须菩提！若菩萨以满恒河沙等世界七宝布施；”"
+  },
+  {
+    "_id": "jingang-0173",
+    "sutra_slug": "jingang",
+    "seq": 173,
+    "original": "“若复有人知一切法无我，得成于忍，此菩萨胜前菩萨所得功德。”"
+  },
+  {
+    "_id": "jingang-0174",
+    "sutra_slug": "jingang",
+    "seq": 174,
+    "original": "“须菩提！以诸菩萨不受福德故。”须菩提白佛言：“世尊！云何菩萨不受福德？”"
+  },
+  {
+    "_id": "jingang-0175",
+    "sutra_slug": "jingang",
+    "seq": 175,
+    "original": "“须菩提！菩萨所作福德，不应贪着，是故说不受福德。”"
+  },
+  {
+    "_id": "jingang-0176",
+    "sutra_slug": "jingang",
+    "seq": 176,
+    "original": "“须菩提！若有人言‘如来若来若去、若坐若卧’，是人不解我所说义。”"
+  },
+  {
+    "_id": "jingang-0177",
+    "sutra_slug": "jingang",
+    "seq": 177,
+    "original": "“何以故？如来者，无所从来，亦无所去，故名如来。”"
+  },
+  {
+    "_id": "jingang-0178",
+    "sutra_slug": "jingang",
+    "seq": 178,
+    "original": "“须菩提！若善男子、善女人以三千大千世界碎为微尘，于意云何？是微尘众宁为多不？”“甚多，世尊！”"
+  },
+  {
+    "_id": "jingang-0179",
+    "sutra_slug": "jingang",
+    "seq": 179,
+    "original": "“何以故？若是微尘众实有者，佛则不说是微尘众。”"
+  },
+  {
+    "_id": "jingang-0180",
+    "sutra_slug": "jingang",
+    "seq": 180,
+    "original": "“所以者何？佛说微尘众，则非微尘众，是名微尘众。”"
+  },
+  {
+    "_id": "jingang-0181",
+    "sutra_slug": "jingang",
+    "seq": 181,
+    "original": "“世尊！如来所说三千大千世界，则非世界，是名世界。”"
+  },
+  {
+    "_id": "jingang-0182",
+    "sutra_slug": "jingang",
+    "seq": 182,
+    "original": "“何以故？若世界实有者，则是一合相。如来说一合相，则非一合相，是名一合相。”"
+  },
+  {
+    "_id": "jingang-0183",
+    "sutra_slug": "jingang",
+    "seq": 183,
+    "original": "“须菩提！一合相者，则是不可说，但凡夫之人贪着其事。”"
+  },
+  {
+    "_id": "jingang-0184",
+    "sutra_slug": "jingang",
+    "seq": 184,
+    "original": "“须菩提！若人言‘佛说我见、人见、众生见、寿者见’，须菩提！于意云何？是人解我所说义不？”"
+  },
+  {
+    "_id": "jingang-0185",
+    "sutra_slug": "jingang",
+    "seq": 185,
+    "original": "“世尊！是人不解如来所说义。”"
+  },
+  {
+    "_id": "jingang-0186",
+    "sutra_slug": "jingang",
+    "seq": 186,
+    "original": "“何以故？世尊说我见、人见、众生见、寿者见，即非我见、人见、众生见、寿者见，是名我见、人见、众生见、寿者见。”"
+  },
+  {
+    "_id": "jingang-0187",
+    "sutra_slug": "jingang",
+    "seq": 187,
+    "original": "“须菩提！发阿耨多罗三藐三菩提心者，于一切法，应如是知，如是见，如是信解，不生法相。”"
+  },
+  {
+    "_id": "jingang-0188",
+    "sutra_slug": "jingang",
+    "seq": 188,
+    "original": "“须菩提！所言法相者，如来说即非法相，是名法相。”"
+  },
+  {
+    "_id": "jingang-0189",
+    "sutra_slug": "jingang",
+    "seq": 189,
+    "original": "“须菩提！若有人以满无量阿僧祇世界七宝持用布施，若有善男子、善女人发菩萨心者，”"
+  },
+  {
+    "_id": "jingang-0190",
+    "sutra_slug": "jingang",
+    "seq": 190,
+    "original": "“持于此经乃至四句偈等，受持、读诵、为人演说，其福胜彼。”"
+  },
+  {
+    "_id": "jingang-0191",
+    "sutra_slug": "jingang",
+    "seq": 191,
+    "original": "“云何为人演说？不取于相，如如不动。何以故？”"
+  },
+  {
+    "_id": "jingang-0192",
+    "sutra_slug": "jingang",
+    "seq": 192,
+    "original": "“一切有为法，如梦、幻、泡、影，如露亦如电，应作如是观。”"
+  },
+  {
+    "_id": "jingang-0193",
+    "sutra_slug": "jingang",
+    "seq": 193,
+    "original": "佛说是经已，长老须菩提及诸比丘、比丘尼、优婆塞、优婆夷，一切世间天、人、阿修罗，闻佛所说，皆大欢喜，信受奉行。"
   }
 ]

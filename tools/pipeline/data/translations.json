@@ -1,9 +1,5247 @@
 [
   {
+    "_id": "jingang-0000::gloss",
+    "chunk_id": "jingang-0000",
+    "style": "gloss",
+    "text": "我亲自听佛这样说：有一次，佛住在舍卫国的祇树给孤独园（佛陀说法的精舍），与一千二百五十位大比丘（受具足戒的僧人）在一起。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:10.009Z"
+  },
+  {
+    "_id": "jingang-0000::literal",
+    "chunk_id": "jingang-0000",
+    "style": "literal",
+    "text": "我是这样听说的：有一次，佛在舍卫国的祇树给孤独园，与一千二百五十名大比丘在一起。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:26.852Z"
+  },
+  {
+    "_id": "jingang-0000::plain",
+    "chunk_id": "jingang-0000",
+    "style": "plain",
+    "text": "我亲自听到过这样的教诲：有一次，佛住在舍卫国的祇树给孤独园，与一千二百五十位大比丘在一起。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:13.192Z"
+  },
+  {
+    "_id": "jingang-0001::gloss",
+    "chunk_id": "jingang-0001",
+    "style": "gloss",
+    "text": "这时，到了用饭的时候，世尊穿好袈裟，手持食钵，进入舍卫大城乞食（逐户化缘）。他在城中依次乞食完毕，便回到原来的住处。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:11.103Z"
+  },
+  {
+    "_id": "jingang-0001::literal",
+    "chunk_id": "jingang-0001",
+    "style": "literal",
+    "text": "这时，到了吃饭的时候，世尊穿上衣服，拿着钵，进入舍卫大城乞食。在城中依次乞食完毕，返回原来的住处。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:27.469Z"
+  },
+  {
+    "_id": "jingang-0001::plain",
+    "chunk_id": "jingang-0001",
+    "style": "plain",
+    "text": "这时，到了吃饭的时间，世尊穿好衣服，拿着钵，进入舍卫大城乞食。他在城中依次乞食后，便回到原来的住处。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:14.090Z"
+  },
+  {
+    "_id": "jingang-0002::gloss",
+    "chunk_id": "jingang-0002",
+    "style": "gloss",
+    "text": "吃完饭后，世尊收好袈裟和食钵，洗净双足，铺好座位坐下。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:10.600Z"
+  },
+  {
+    "_id": "jingang-0002::literal",
+    "chunk_id": "jingang-0002",
+    "style": "literal",
+    "text": "吃完饭，收好衣钵，洗过脚，铺好座位坐下。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:25.996Z"
+  },
+  {
+    "_id": "jingang-0002::plain",
+    "chunk_id": "jingang-0002",
+    "style": "plain",
+    "text": "用完饭后，世尊收好袈裟和钵，洗净双脚，铺好座位坐下。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:15.005Z"
+  },
+  {
+    "_id": "jingang-0003::gloss",
+    "chunk_id": "jingang-0003",
+    "style": "gloss",
+    "text": "这时，长老须菩提（德高年长的弟子）在大众中从座位起身，露出右肩（古印度礼仪），右膝跪地，双手合掌，恭敬地对佛说道：",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:11.370Z"
+  },
+  {
+    "_id": "jingang-0003::literal",
+    "chunk_id": "jingang-0003",
+    "style": "literal",
+    "text": "这时，长老须菩提在大众中立即从座位上起身，袒露右肩，右膝着地，双手合掌，恭敬地对佛说道：",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:26.314Z"
+  },
+  {
+    "_id": "jingang-0003::plain",
+    "chunk_id": "jingang-0003",
+    "style": "plain",
+    "text": "这时，长老须菩提在大众中从座位上起身，露出右肩，右膝跪地，恭敬地合掌对佛说：",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:14.883Z"
+  },
+  {
+    "_id": "jingang-0004::gloss",
+    "chunk_id": "jingang-0004",
+    "style": "gloss",
+    "text": "“稀有啊，世尊！如来善于护持、关怀各位菩萨（求觉悟的修行者），也善于嘱托、教导各位菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:11.095Z"
+  },
+  {
+    "_id": "jingang-0004::literal",
+    "chunk_id": "jingang-0004",
+    "style": "literal",
+    "text": "“稀有啊，世尊！如来善于护念各位菩萨，善于嘱托各位菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:26.467Z"
+  },
+  {
+    "_id": "jingang-0004::plain",
+    "chunk_id": "jingang-0004",
+    "style": "plain",
+    "text": "“世尊，真是稀有难得！如来善于护念各位菩萨，也善于嘱托各位菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:16.550Z"
+  },
+  {
+    "_id": "jingang-0005::gloss",
+    "chunk_id": "jingang-0005",
+    "style": "gloss",
+    "text": "“世尊！善男子、善女人，发起追求无上正等正觉的心（立志成佛），应当如何安住此心？又该如何降伏心中的妄念？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:13.108Z"
+  },
+  {
+    "_id": "jingang-0005::literal",
+    "chunk_id": "jingang-0005",
+    "style": "literal",
+    "text": "“世尊！善男子、善女人，发起无上正等正觉之心，应当怎样安住？怎样降伏他们的心？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:26.653Z"
+  },
+  {
+    "_id": "jingang-0005::plain",
+    "chunk_id": "jingang-0005",
+    "style": "plain",
+    "text": "“世尊！善男子、善女人发愿求得无上正等正觉，应当怎样安住自己的心？又该怎样降伏妄念？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:17.844Z"
+  },
+  {
+    "_id": "jingang-0006::gloss",
+    "chunk_id": "jingang-0006",
+    "style": "gloss",
+    "text": "佛说：“说得好，说得好！须菩提！正如你所说：‘如来善于护持、关怀各位菩萨（求觉悟的修行者），也善于嘱托、教导各位菩萨。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:13.992Z"
+  },
+  {
+    "_id": "jingang-0006::literal",
+    "chunk_id": "jingang-0006",
+    "style": "literal",
+    "text": "佛说：“很好，很好！须菩提！正如你所说：‘如来善于护念各位菩萨，善于嘱托各位菩萨。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:30.988Z"
+  },
+  {
+    "_id": "jingang-0006::plain",
+    "chunk_id": "jingang-0006",
+    "style": "plain",
+    "text": "佛说：“问得好，问得好！须菩提！正如你所说：‘如来善于护念各位菩萨，也善于嘱托各位菩萨。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:18.003Z"
+  },
+  {
+    "_id": "jingang-0007::gloss",
+    "chunk_id": "jingang-0007",
+    "style": "gloss",
+    "text": "“你现在仔细听，我来为你讲说。善男子、善女人，发起求取无上正等正觉的心（立志成佛），应当这样安住此心，也应当这样降伏妄念（制伏散乱执着）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:15.238Z"
+  },
+  {
+    "_id": "jingang-0007::literal",
+    "chunk_id": "jingang-0007",
+    "style": "literal",
+    "text": "“你现在仔细听，我将为你解说。善男子、善女人，发起求无上正等正觉之心，应当这样安住，这样降伏自己的心。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:30.733Z"
+  },
+  {
+    "_id": "jingang-0007::plain",
+    "chunk_id": "jingang-0007",
+    "style": "plain",
+    "text": "“你现在仔细听，我来为你解说。善男子、善女人，立志求取无上正等正觉，应当这样安住自己的心，这样降伏自己的心。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:18.739Z"
+  },
+  {
+    "_id": "jingang-0008::gloss",
+    "chunk_id": "jingang-0008",
+    "style": "gloss",
+    "text": "“是的，世尊！我很愿意听您开示。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:14.672Z"
+  },
+  {
+    "_id": "jingang-0008::literal",
+    "chunk_id": "jingang-0008",
+    "style": "literal",
+    "text": "“是的，世尊！我愿意并乐于听闻。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:30.565Z"
+  },
+  {
+    "_id": "jingang-0008::plain",
+    "chunk_id": "jingang-0008",
+    "style": "plain",
+    "text": "“是的，世尊！我非常愿意听您讲说。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:19.114Z"
+  },
+  {
+    "_id": "jingang-0009::gloss",
+    "chunk_id": "jingang-0009",
+    "style": "gloss",
+    "text": "佛告诉须菩提：“一切大菩萨（发大乘心的修行者）应当这样降伏自己的妄心：‘所有一切种类的众生，无论卵生、胎生、湿生（依湿气而生），还是化生（自然变化而生），’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:15.395Z"
+  },
+  {
+    "_id": "jingang-0009::literal",
+    "chunk_id": "jingang-0009",
+    "style": "literal",
+    "text": "佛告诉须菩提：“各位菩萨摩诃萨应当像这样降伏自己的心：‘所有一切种类的众生，无论是卵生的、胎生的、湿生的，还是化生的，’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:31.726Z"
+  },
+  {
+    "_id": "jingang-0009::plain",
+    "chunk_id": "jingang-0009",
+    "style": "plain",
+    "text": "佛告诉须菩提：“所有大菩萨，都应当这样降伏自己的心：‘世间所有众生，无论是卵生的、胎生的、湿生的，还是变化而生的，’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:19.738Z"
+  },
+  {
+    "_id": "jingang-0010::gloss",
+    "chunk_id": "jingang-0010",
+    "style": "gloss",
+    "text": "“无论有形体的、没有形体的，有思想的、没有思想的，或既非有思想也非无思想的，我都要使他们进入无余涅槃（烦恼与生死尽灭），得到彻底解脱。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:15.628Z"
+  },
+  {
+    "_id": "jingang-0010::literal",
+    "chunk_id": "jingang-0010",
+    "style": "literal",
+    "text": "“‘无论有物质现象的、没有物质现象的，有思想的、没有思想的，既非有思想又非无思想的，我都使他们进入无余涅槃而得到灭度。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:31.734Z"
+  },
+  {
+    "_id": "jingang-0010::plain",
+    "chunk_id": "jingang-0010",
+    "style": "plain",
+    "text": "“无论有形体的、没有形体的，有思想的、没有思想的，还是既不能说有思想、也不能说没有思想的，我都要使他们进入彻底的涅槃，得到解脱。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:21.153Z"
+  },
+  {
+    "_id": "jingang-0011::gloss",
+    "chunk_id": "jingang-0011",
+    "style": "gloss",
+    "text": "“‘像这样使无量、无数、无边的众生得到解脱，实际上并没有任何众生被我度入涅槃（超越生死烦恼）。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:16.987Z"
+  },
+  {
+    "_id": "jingang-0011::literal",
+    "chunk_id": "jingang-0011",
+    "style": "literal",
+    "text": "“‘像这样使无量、无数、无边的众生得到灭度，实际上并没有众生得到灭度。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:31.735Z"
+  },
+  {
+    "_id": "jingang-0011::plain",
+    "chunk_id": "jingang-0011",
+    "style": "plain",
+    "text": "“像这样使无量、无数、无边的众生得到度脱，实际上却没有一个众生是被度脱的。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:21.936Z"
+  },
+  {
+    "_id": "jingang-0012::gloss",
+    "chunk_id": "jingang-0012",
+    "style": "gloss",
+    "text": "“为什么呢？须菩提！如果菩萨执着于我相、人相、众生相、寿者相（四种虚妄分别），那就不是真正的菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:17.714Z"
+  },
+  {
+    "_id": "jingang-0012::literal",
+    "chunk_id": "jingang-0012",
+    "style": "literal",
+    "text": "“为什么呢？须菩提！如果菩萨有我相、人相、众生相、寿者相，就不是菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:35.207Z"
+  },
+  {
+    "_id": "jingang-0012::plain",
+    "chunk_id": "jingang-0012",
+    "style": "plain",
+    "text": "“为什么呢？须菩提！如果菩萨心中还有我相、人相、众生相、寿者相，那就不是真正的菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:22.308Z"
+  },
+  {
+    "_id": "jingang-0013::gloss",
+    "chunk_id": "jingang-0013",
+    "style": "gloss",
+    "text": "“再者，须菩提！菩萨对于一切事物，都不应执着，而应行布施。也就是说，布施时不执着于物质现象，也不执着于声音、香气、味道、触觉和心念对象（合称六尘）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:19.707Z"
+  },
+  {
+    "_id": "jingang-0013::literal",
+    "chunk_id": "jingang-0013",
+    "style": "literal",
+    "text": "“再者，须菩提！菩萨对于一切法，应当无所执着地行布施，也就是不执着于物质现象而布施，不执着于声音、香气、味道、触觉、法而布施。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:35.564Z"
+  },
+  {
+    "_id": "jingang-0013::plain",
+    "chunk_id": "jingang-0013",
+    "style": "plain",
+    "text": "“再者，须菩提！菩萨在一切事物上都不应有所执着，而应当行布施。也就是说，布施时不执着于物质现象，也不执着于声音、气味、滋味、触觉和意识所认识的一切事物。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:24.063Z"
+  },
+  {
+    "_id": "jingang-0014::gloss",
+    "chunk_id": "jingang-0014",
+    "style": "gloss",
+    "text": "“须菩提！菩萨应当这样布施，不执着任何表相（包括施者、受者等）。为什么呢？如果菩萨能不执着表相而行布施，所得福德便无法想象和衡量。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:19.535Z"
+  },
+  {
+    "_id": "jingang-0014::literal",
+    "chunk_id": "jingang-0014",
+    "style": "literal",
+    "text": "“须菩提！菩萨应当这样布施，不执着于相。为什么呢？如果菩萨不执着于相而布施，他的福德不可思量。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:35.354Z"
+  },
+  {
+    "_id": "jingang-0014::plain",
+    "chunk_id": "jingang-0014",
+    "style": "plain",
+    "text": "“须菩提！菩萨应当这样布施，不执着于任何表象。为什么呢？如果菩萨布施时不执着于表象，他所获得的福德就无法估量。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:23.951Z"
+  },
+  {
+    "_id": "jingang-0015::gloss",
+    "chunk_id": "jingang-0015",
+    "style": "gloss",
+    "text": "“须菩提！你认为如何？东方的虚空可以测量吗？”“不可以，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:19.491Z"
+  },
+  {
+    "_id": "jingang-0015::literal",
+    "chunk_id": "jingang-0015",
+    "style": "literal",
+    "text": "“须菩提！你的意思怎样？东方的虚空可以衡量吗？”“不可以，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:37.201Z"
+  },
+  {
+    "_id": "jingang-0015::plain",
+    "chunk_id": "jingang-0015",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？东方的虚空可以衡量吗？”“不可以，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:23.996Z"
+  },
+  {
+    "_id": "jingang-0016::gloss",
+    "chunk_id": "jingang-0016",
+    "style": "gloss",
+    "text": "“须菩提！南方、西方、北方，以及东南、西南、东北、西北（四维）、上方、下方的虚空，可以衡量吗？”“不可以，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:19.337Z"
+  },
+  {
+    "_id": "jingang-0016::literal",
+    "chunk_id": "jingang-0016",
+    "style": "literal",
+    "text": "“须菩提！南方、西方、北方，东南、西南、东北、西北四个方位，以及上方、下方的虚空，可以思量吗？”“不可以，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:36.400Z"
+  },
+  {
+    "_id": "jingang-0016::plain",
+    "chunk_id": "jingang-0016",
+    "style": "plain",
+    "text": "“须菩提！南方、西方、北方，东南、西南、东北、西北，以及上方、下方的虚空，可以估量吗？”“不可以，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:25.522Z"
+  },
+  {
+    "_id": "jingang-0017::gloss",
+    "chunk_id": "jingang-0017",
+    "style": "gloss",
+    "text": "“须菩提！菩萨不执着任何外相而行布施，所得福德也同样不可衡量。须菩提！菩萨只应当依照我所教导的方式安住其心（保持不执着）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:21.050Z"
+  },
+  {
+    "_id": "jingang-0017::literal",
+    "chunk_id": "jingang-0017",
+    "style": "literal",
+    "text": "“须菩提！菩萨不执着于相而行布施，福德也像这样不可思量。须菩提！菩萨只应当按照所教导的安住。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:36.283Z"
+  },
+  {
+    "_id": "jingang-0017::plain",
+    "chunk_id": "jingang-0017",
+    "style": "plain",
+    "text": "“须菩提！菩萨布施时不执着于任何相，所得福德也是这样不可思量。须菩提！菩萨只应当依照我所教导的去安住。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:26.948Z"
+  },
+  {
+    "_id": "jingang-0018::gloss",
+    "chunk_id": "jingang-0018",
+    "style": "gloss",
+    "text": "“须菩提！你认为怎么样？能凭外在的身体相貌见到如来吗？”“不能，世尊！不能凭外在的身体相貌见到如来（如来不等同于形相）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:21.749Z"
+  },
+  {
+    "_id": "jingang-0018::literal",
+    "chunk_id": "jingang-0018",
+    "style": "literal",
+    "text": "“须菩提！你的意思怎样？可以凭身体外相见到如来吗？”“不可以，世尊！不可以凭身体外相得见如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:40.355Z"
+  },
+  {
+    "_id": "jingang-0018::plain",
+    "chunk_id": "jingang-0018",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？能凭外在的形体相貌见到如来吗？”“不能，世尊！不能凭外在的形体相貌见到如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:26.657Z"
+  },
+  {
+    "_id": "jingang-0019::gloss",
+    "chunk_id": "jingang-0019",
+    "style": "gloss",
+    "text": "“为什么呢？因为如来所说的身相（外在形貌），其实并非真实不变的身相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:23.501Z"
+  },
+  {
+    "_id": "jingang-0019::literal",
+    "chunk_id": "jingang-0019",
+    "style": "literal",
+    "text": "“为什么呢？如来所说的身相，也就是并非身相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:39.750Z"
+  },
+  {
+    "_id": "jingang-0019::plain",
+    "chunk_id": "jingang-0019",
+    "style": "plain",
+    "text": "“为什么呢？因为如来所说的身相，并不是真实不变的身相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:28.055Z"
+  },
+  {
+    "_id": "jingang-0020::gloss",
+    "chunk_id": "jingang-0020",
+    "style": "gloss",
+    "text": "佛陀告诉须菩提：“凡是世间一切形相，都是虚妄不实的；如果能看见一切形相都没有固定真实的本质（不执着于表相），就能见到如来（领悟真实法性）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:24.240Z"
+  },
+  {
+    "_id": "jingang-0020::literal",
+    "chunk_id": "jingang-0020",
+    "style": "literal",
+    "text": "佛告诉须菩提：“凡是所有的相，都是虚妄；如果见到一切相都不是实相，就是见到如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:40.491Z"
+  },
+  {
+    "_id": "jingang-0020::plain",
+    "chunk_id": "jingang-0020",
+    "style": "plain",
+    "text": "佛告诉须菩提：“凡是有形有相的，都是虚妄不实的；如果能看出一切形相都不是真实的形相，就能见到如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:28.585Z"
+  },
+  {
+    "_id": "jingang-0021::gloss",
+    "chunk_id": "jingang-0021",
+    "style": "gloss",
+    "text": "须菩提对佛说：“世尊！会有众生听到这样的言说和经文，生起真实的信心吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:23.174Z"
+  },
+  {
+    "_id": "jingang-0021::literal",
+    "chunk_id": "jingang-0021",
+    "style": "literal",
+    "text": "须菩提对佛说：“世尊！是否有众生，听到这样的言说章句，能生起真实的信心呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:40.762Z"
+  },
+  {
+    "_id": "jingang-0021::plain",
+    "chunk_id": "jingang-0021",
+    "style": "plain",
+    "text": "须菩提对佛说：“世尊！会有众生听到这样的言论和句子，生起真实的信心吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:28.290Z"
+  },
+  {
+    "_id": "jingang-0022::gloss",
+    "chunk_id": "jingang-0022",
+    "style": "gloss",
+    "text": "佛告诉须菩提：“不要这样说。如来灭度以后（离世之后），到了后五百年（佛法渐衰时期），仍会有持守戒律、修习福德的人，对这些经文生起信心，认为其中所说真实不虚。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:23.913Z"
+  },
+  {
+    "_id": "jingang-0022::literal",
+    "chunk_id": "jingang-0022",
+    "style": "literal",
+    "text": "佛告诉须菩提：“不要这样说。如来灭度后的后五百年，有持守戒律、修习福德的人，对于这些章句能够生起信心，认为这些是真实的。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:40.876Z"
+  },
+  {
+    "_id": "jingang-0022::plain",
+    "chunk_id": "jingang-0022",
+    "style": "plain",
+    "text": "佛告诉须菩提：“不要这样说。如来灭度以后，在后五百年中，会有持守戒律、修习福德的人，听到这些话便能生起信心，认为这是真实的。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:30.950Z"
+  },
+  {
+    "_id": "jingang-0023::gloss",
+    "chunk_id": "jingang-0023",
+    "style": "gloss",
+    "text": "“应当知道，这个人不只是在一尊佛、两尊佛，乃至三尊、四尊、五尊佛那里种下善根（积累善因），而是已经在无量千万尊佛那里种下了各种善根。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:26.248Z"
+  },
+  {
+    "_id": "jingang-0023::literal",
+    "chunk_id": "jingang-0023",
+    "style": "literal",
+    "text": "“应当知道，这人不是只在一位佛、两位佛、三位、四位、五位佛那里种下善根，而是已经在无量千万位佛那里种下种种善根。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:42.022Z"
+  },
+  {
+    "_id": "jingang-0023::plain",
+    "chunk_id": "jingang-0023",
+    "style": "plain",
+    "text": "“应当知道，这个人并不是只曾在一位、两位、三位、四位或五位佛那里种下善根，而是已经在无量千万位佛那里种下了各种善根。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:31.082Z"
+  },
+  {
+    "_id": "jingang-0024::gloss",
+    "chunk_id": "jingang-0024",
+    "style": "gloss",
+    "text": "“听到这一章句（这一段经文），哪怕只在一念之间生起清净信心，须菩提！如来都完全知道、完全看见这些众生获得了如此无量的福德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:26.250Z"
+  },
+  {
+    "_id": "jingang-0024::literal",
+    "chunk_id": "jingang-0024",
+    "style": "literal",
+    "text": "“听到这些章句，乃至在一念之间生起清净信心的人，须菩提！如来全都知道、全都看见这些众生获得这样无量的福德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:45.022Z"
+  },
+  {
+    "_id": "jingang-0024::plain",
+    "chunk_id": "jingang-0024",
+    "style": "plain",
+    "text": "“听到这段经文，哪怕只在一念之间生起清净信心的人，须菩提！如来全都知道，也全都看见，这些众生获得了如此无量的福德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:31.467Z"
+  },
+  {
+    "_id": "jingang-0025::gloss",
+    "chunk_id": "jingang-0025",
+    "style": "gloss",
+    "text": "“为什么呢？因为这些众生心中已不再有我相、人相、众生相、寿者相（对自我等的执着）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:27.126Z"
+  },
+  {
+    "_id": "jingang-0025::literal",
+    "chunk_id": "jingang-0025",
+    "style": "literal",
+    "text": "“为什么呢？这些众生不再有我相、人相、众生相、寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:44.615Z"
+  },
+  {
+    "_id": "jingang-0025::plain",
+    "chunk_id": "jingang-0025",
+    "style": "plain",
+    "text": "“为什么呢？因为这些众生已经不再有我相、人相、众生相和寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:32.268Z"
+  },
+  {
+    "_id": "jingang-0026::gloss",
+    "chunk_id": "jingang-0026",
+    "style": "gloss",
+    "text": "“既不执着一切法的表相（法相），也不执着‘一切法皆空’的观念（非法相）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:27.070Z"
+  },
+  {
+    "_id": "jingang-0026::literal",
+    "chunk_id": "jingang-0026",
+    "style": "literal",
+    "text": "“没有法相，也没有非法相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:44.455Z"
+  },
+  {
+    "_id": "jingang-0026::plain",
+    "chunk_id": "jingang-0026",
+    "style": "plain",
+    "text": "“既不执着于法相，也不执着于非法相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:32.113Z"
+  },
+  {
+    "_id": "jingang-0027::gloss",
+    "chunk_id": "jingang-0027",
+    "style": "gloss",
+    "text": "“为什么呢？这些众生如果心里执取各种相（把表象当真实），就会执着于我相、人相、众生相、寿者相（四种虚妄分别）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:28.202Z"
+  },
+  {
+    "_id": "jingang-0027::literal",
+    "chunk_id": "jingang-0027",
+    "style": "literal",
+    "text": "“为什么呢？这些众生如果心中执取相，就是执着于我相、人相、众生相、寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:44.892Z"
+  },
+  {
+    "_id": "jingang-0027::plain",
+    "chunk_id": "jingang-0027",
+    "style": "plain",
+    "text": "“为什么呢？因为这些众生如果心里执着于各种相，就会执着于我相、人相、众生相、寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:32.705Z"
+  },
+  {
+    "_id": "jingang-0028::gloss",
+    "chunk_id": "jingang-0028",
+    "style": "gloss",
+    "text": "“如果执着于佛法的表相，就会执着于我相、人相、众生相、寿者相。为什么呢？如果执着于非佛法的表相，也同样会执着于我相、人相、众生相、寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:29.513Z"
+  },
+  {
+    "_id": "jingang-0028::literal",
+    "chunk_id": "jingang-0028",
+    "style": "literal",
+    "text": "“如果执取法相，就是执着于我、人、众生、寿者。为什么呢？如果执取非法相，也是执着于我、人、众生、寿者。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:45.471Z"
+  },
+  {
+    "_id": "jingang-0028::plain",
+    "chunk_id": "jingang-0028",
+    "style": "plain",
+    "text": "“如果执着于法相，就会执着于我相、人相、众生相、寿者相。为什么呢？如果执着于非法相，也同样会执着于我相、人相、众生相、寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:35.370Z"
+  },
+  {
+    "_id": "jingang-0029::gloss",
+    "chunk_id": "jingang-0029",
+    "style": "gloss",
+    "text": "“所以，不应执着于佛法，也不应执着于非佛法（否定佛法的观念）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:32.115Z"
+  },
+  {
+    "_id": "jingang-0029::literal",
+    "chunk_id": "jingang-0029",
+    "style": "literal",
+    "text": "“所以，不应执取法，也不应执取非法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:46.645Z"
+  },
+  {
+    "_id": "jingang-0029::plain",
+    "chunk_id": "jingang-0029",
+    "style": "plain",
+    "text": "“所以，既不应执着于佛法，也不应执着于非佛法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:34.845Z"
+  },
+  {
+    "_id": "jingang-0030::gloss",
+    "chunk_id": "jingang-0030",
+    "style": "gloss",
+    "text": "“正因为这个道理，如来常说：‘你们这些比丘（出家修行者）要知道，我所说的法，如同渡河的筏子（到岸便应放下）；连佛法尚且应该舍弃（不可执着），何况不合佛法的事物。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:30.759Z"
+  },
+  {
+    "_id": "jingang-0030::literal",
+    "chunk_id": "jingang-0030",
+    "style": "literal",
+    "text": "“因为这个道理，如来常说：‘你们这些比丘，要知道我所说的法，如同以筏为譬喻；法尚且应当舍弃，何况非法。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:49.127Z"
+  },
+  {
+    "_id": "jingang-0030::plain",
+    "chunk_id": "jingang-0030",
+    "style": "plain",
+    "text": "“正因为这个道理，如来常说：‘你们这些比丘，应当知道，我所说的法就像渡河的筏子；连法尚且应该舍弃，更何况非法。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:36.842Z"
+  },
+  {
+    "_id": "jingang-0031::gloss",
+    "chunk_id": "jingang-0031",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？如来真的证得了无上正等正觉吗？如来真的说过某种固定的法（教法）吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:30.978Z"
+  },
+  {
+    "_id": "jingang-0031::literal",
+    "chunk_id": "jingang-0031",
+    "style": "literal",
+    "text": "“须菩提！你的意思怎样？如来得到了无上正等正觉吗？如来有所说的法吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:49.041Z"
+  },
+  {
+    "_id": "jingang-0031::plain",
+    "chunk_id": "jingang-0031",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？如来真的得到了无上正等正觉吗？如来真的说过某种确定的法吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:36.346Z"
+  },
+  {
+    "_id": "jingang-0032::gloss",
+    "chunk_id": "jingang-0032",
+    "style": "gloss",
+    "text": "须菩提说：“依我对佛所说义理的理解，并没有一种固定不变的法，可以称为无上正等正觉；也没有一种固定不变的法，是如来可以宣说的。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:31.210Z"
+  },
+  {
+    "_id": "jingang-0032::literal",
+    "chunk_id": "jingang-0032",
+    "style": "literal",
+    "text": "须菩提说：“按照我对佛所说义理的理解，没有固定之法名为无上正等正觉，也没有固定之法可由如来宣说。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:49.458Z"
+  },
+  {
+    "_id": "jingang-0032::plain",
+    "chunk_id": "jingang-0032",
+    "style": "plain",
+    "text": "须菩提说：“按照我对佛所说义理的理解，并没有一种固定不变的法叫作无上正等正觉，也没有一种固定不变的法可由如来宣说。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:36.645Z"
+  },
+  {
+    "_id": "jingang-0033::gloss",
+    "chunk_id": "jingang-0033",
+    "style": "gloss",
+    "text": "“为什么呢？如来所说的法，都不可执取（不可固执为实有），也不可用言语完全表达；它既不是固定的法，也并非全然没有法。为什么这样说呢？一切贤圣（证悟的修行者），都是依无为法（不生不灭的真理）而证悟，只因境界深浅不同，才有差别。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:33.155Z"
+  },
+  {
+    "_id": "jingang-0033::literal",
+    "chunk_id": "jingang-0033",
+    "style": "literal",
+    "text": "“为什么呢？如来所说的法，都不可执取、不可言说，既不是法，也不是非法。为什么这样说呢？一切贤圣都是依无为法而有差别。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:49.814Z"
+  },
+  {
+    "_id": "jingang-0033::plain",
+    "chunk_id": "jingang-0033",
+    "style": "plain",
+    "text": "“为什么呢？因为如来所说的法，都不应执取，也无法用语言说尽；它既不是固定不变的法，也不是完全没有法。为什么这样说呢？一切圣贤，都是依无为法而显出不同的境界。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:38.592Z"
+  },
+  {
+    "_id": "jingang-0034::gloss",
+    "chunk_id": "jingang-0034",
+    "style": "gloss",
+    "text": "“须菩提！你认为怎么样？如果有人用装满三千大千世界（极广大世界）的七宝（七种珍宝）来作布施，这个人所得的福德，算不算多呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:33.515Z"
+  },
+  {
+    "_id": "jingang-0034::literal",
+    "chunk_id": "jingang-0034",
+    "style": "literal",
+    "text": "“须菩提！你认为怎么样？如果有人用装满三千大千世界的七宝来作布施，这个人所得的福德，是不是很多？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:50.104Z"
+  },
+  {
+    "_id": "jingang-0034::plain",
+    "chunk_id": "jingang-0034",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？如果有人拿装满三千大千世界的七宝来布施，他得到的福德多不多？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:39.212Z"
+  },
+  {
+    "_id": "jingang-0035::gloss",
+    "chunk_id": "jingang-0035",
+    "style": "gloss",
+    "text": "须菩提回答说：“非常多，世尊！为什么呢？因为这种福德并没有固定不变的本性（缘起而成），所以如来说福德很多。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:34.490Z"
+  },
+  {
+    "_id": "jingang-0035::literal",
+    "chunk_id": "jingang-0035",
+    "style": "literal",
+    "text": "须菩提说：“非常多，世尊！为什么呢？这种福德并非福德的本性，所以如来说福德多。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:50.662Z"
+  },
+  {
+    "_id": "jingang-0035::plain",
+    "chunk_id": "jingang-0035",
+    "style": "plain",
+    "text": "须菩提回答：“非常多，世尊！为什么呢？因为这种福德并没有固定不变的福德本性，所以如来说他的福德很多。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:40.369Z"
+  },
+  {
+    "_id": "jingang-0036::gloss",
+    "chunk_id": "jingang-0036",
+    "style": "gloss",
+    "text": "“如果另有人，领受并奉行这部经（牢记并照做），哪怕只是其中的四句偈（简短偈颂），又为他人讲说，那么他所得的福德，胜过前面所说的福德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:36.111Z"
+  },
+  {
+    "_id": "jingang-0036::literal",
+    "chunk_id": "jingang-0036",
+    "style": "literal",
+    "text": "“如果又有人，对这部经能够领受、持守，乃至领受、持守其中的四句偈等，并为他人讲说，他所得的福德胜过前者。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:54.125Z"
+  },
+  {
+    "_id": "jingang-0036::plain",
+    "chunk_id": "jingang-0036",
+    "style": "plain",
+    "text": "“如果又有人能领受、持守这部经，哪怕只是其中的四句偈，并为别人讲说，那么他所得的福德，胜过前面所说的福德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:40.816Z"
+  },
+  {
+    "_id": "jingang-0037::gloss",
+    "chunk_id": "jingang-0037",
+    "style": "gloss",
+    "text": "“为什么呢？须菩提！一切诸佛，以及诸佛证得无上正等正觉的方法（成佛之道），都是从这部经中产生的。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:35.421Z"
+  },
+  {
+    "_id": "jingang-0037::literal",
+    "chunk_id": "jingang-0037",
+    "style": "literal",
+    "text": "“为什么呢？须菩提！一切诸佛，以及诸佛的无上正等正觉之法，都是从这部经中产生的。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:54.156Z"
+  },
+  {
+    "_id": "jingang-0037::plain",
+    "chunk_id": "jingang-0037",
+    "style": "plain",
+    "text": "“为什么呢？须菩提！一切诸佛，以及诸佛成就无上正等正觉的方法，都是从这部经中产生的。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:41.267Z"
+  },
+  {
+    "_id": "jingang-0038::gloss",
+    "chunk_id": "jingang-0038",
+    "style": "gloss",
+    "text": "“须菩提！所谓佛法，其实并不是可以执着为实有的佛法（不可拘泥名相）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:35.915Z"
+  },
+  {
+    "_id": "jingang-0038::literal",
+    "chunk_id": "jingang-0038",
+    "style": "literal",
+    "text": "“须菩提！所谓佛法，也就是非佛法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:54.290Z"
+  },
+  {
+    "_id": "jingang-0038::plain",
+    "chunk_id": "jingang-0038",
+    "style": "plain",
+    "text": "“须菩提！所谓佛法，其实并不是固定不变的佛法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:40.516Z"
+  },
+  {
+    "_id": "jingang-0039::gloss",
+    "chunk_id": "jingang-0039",
+    "style": "gloss",
+    "text": "“须菩提！你认为怎样？须陀洹（初果圣者）能不能这样想：‘我已经证得须陀洹果（声闻初果）’呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:37.124Z"
+  },
+  {
+    "_id": "jingang-0039::literal",
+    "chunk_id": "jingang-0039",
+    "style": "literal",
+    "text": "“须菩提！你的意思怎样？须陀洹能生起这样的念头：‘我证得了须陀洹果’吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:54.088Z"
+  },
+  {
+    "_id": "jingang-0039::plain",
+    "chunk_id": "jingang-0039",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？须陀洹会不会这样想：‘我已经证得须陀洹果了’？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:42.973Z"
+  },
+  {
+    "_id": "jingang-0040::gloss",
+    "chunk_id": "jingang-0040",
+    "style": "gloss",
+    "text": "须菩提回答：“不能，世尊！为什么呢？须陀洹虽称为‘入流’（进入圣者之流），其实并没有什么可进入；不执着于物质现象、声音、香气、味道、触觉和心念对象（合称六尘），这才称为须陀洹。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:38.027Z"
+  },
+  {
+    "_id": "jingang-0040::literal",
+    "chunk_id": "jingang-0040",
+    "style": "literal",
+    "text": "须菩提说：“不能，世尊！为什么呢？须陀洹称为入流，却没有所入，不进入物质现象、声音、香气、味道、触觉、法，这就称为须陀洹。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:55.377Z"
+  },
+  {
+    "_id": "jingang-0040::plain",
+    "chunk_id": "jingang-0040",
+    "style": "plain",
+    "text": "须菩提回答：“不会，世尊！为什么呢？须陀洹虽名为‘入流’，其实并没有什么可进入的；不进入物质现象、声音、气味、滋味、触觉和心中所想的事物，所以称为须陀洹。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:52.831Z"
+  },
+  {
+    "_id": "jingang-0041::gloss",
+    "chunk_id": "jingang-0041",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？斯陀含（只再来人间一次）会不会这样想：‘我已经证得斯陀含果（修行的第二果位）’？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:38.284Z"
+  },
+  {
+    "_id": "jingang-0041::literal",
+    "chunk_id": "jingang-0041",
+    "style": "literal",
+    "text": "“须菩提！你怎么看？斯陀含能产生这样的念头：‘我证得了斯陀含果’吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:55.161Z"
+  },
+  {
+    "_id": "jingang-0041::plain",
+    "chunk_id": "jingang-0041",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？斯陀含会不会这样想：‘我已经证得斯陀含果了’？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:54.020Z"
+  },
+  {
+    "_id": "jingang-0042::gloss",
+    "chunk_id": "jingang-0042",
+    "style": "gloss",
+    "text": "须菩提说：“不能，世尊！为什么呢？斯陀含虽名为‘一往来’（仅再往返人天一次），实际上却没有来去的执着（不认为实有往来），所以才称为斯陀含。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:39.645Z"
+  },
+  {
+    "_id": "jingang-0042::literal",
+    "chunk_id": "jingang-0042",
+    "style": "literal",
+    "text": "须菩提说：“不能，世尊！为什么呢？斯陀含名为一往来，而实际上并没有往来，因此名为斯陀含。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:59.305Z"
+  },
+  {
+    "_id": "jingang-0042::plain",
+    "chunk_id": "jingang-0042",
+    "style": "plain",
+    "text": "须菩提回答：“不能，世尊！为什么呢？斯陀含虽名为‘一往来’，实际上并没有往来，所以才称为斯陀含。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:53.139Z"
+  },
+  {
+    "_id": "jingang-0043::gloss",
+    "chunk_id": "jingang-0043",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？阿那含（不还果的圣者）会不会这样想：‘我已经证得阿那含果（不还果）’呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:47.852Z"
+  },
+  {
+    "_id": "jingang-0043::literal",
+    "chunk_id": "jingang-0043",
+    "style": "literal",
+    "text": "“须菩提！你认为怎么样？阿那含能产生这样的念头：‘我证得了阿那含果’吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:58.155Z"
+  },
+  {
+    "_id": "jingang-0043::plain",
+    "chunk_id": "jingang-0043",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？阿那含会不会这样想：‘我已经证得阿那含果了’？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:53.084Z"
+  },
+  {
+    "_id": "jingang-0044::gloss",
+    "chunk_id": "jingang-0044",
+    "style": "gloss",
+    "text": "须菩提回答：“不能，世尊！为什么呢？阿那含（不还果的圣者）名为‘不来’（不再生于欲界），其实并没有一个真实的‘来’，所以才称为阿那含。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:40.758Z"
+  },
+  {
+    "_id": "jingang-0044::literal",
+    "chunk_id": "jingang-0044",
+    "style": "literal",
+    "text": "须菩提说：“不能，世尊！为什么呢？阿那含称为‘不来’，而实际上并没有来，所以称为阿那含。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:58.592Z"
+  },
+  {
+    "_id": "jingang-0044::plain",
+    "chunk_id": "jingang-0044",
+    "style": "plain",
+    "text": "须菩提回答：“不能，世尊！为什么呢？阿那含的意思是‘不再回来’，其实并没有什么不回来，所以才称为阿那含。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:53.841Z"
+  },
+  {
+    "_id": "jingang-0045::gloss",
+    "chunk_id": "jingang-0045",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？阿罗汉（已断烦恼的圣者）会不会生起这样的念头：‘我已经证得阿罗汉道’呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:48.102Z"
+  },
+  {
+    "_id": "jingang-0045::literal",
+    "chunk_id": "jingang-0045",
+    "style": "literal",
+    "text": "“须菩提！你的意思怎样？阿罗汉能生起这样的念头：‘我证得了阿罗汉道’吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:58.490Z"
+  },
+  {
+    "_id": "jingang-0045::plain",
+    "chunk_id": "jingang-0045",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？阿罗汉会不会生起这样的念头：‘我已经证得阿罗汉道了’？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:54.954Z"
+  },
+  {
+    "_id": "jingang-0046::gloss",
+    "chunk_id": "jingang-0046",
+    "style": "gloss",
+    "text": "须菩提说：“不能，世尊！为什么呢？因为实际上并没有一种固定不变的法（独立实体）叫作阿罗汉（断尽烦恼的圣者）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:49.319Z"
+  },
+  {
+    "_id": "jingang-0046::literal",
+    "chunk_id": "jingang-0046",
+    "style": "literal",
+    "text": "须菩提说：“不能，世尊！为什么呢？实在没有一种法名为阿罗汉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:57:59.372Z"
+  },
+  {
+    "_id": "jingang-0046::plain",
+    "chunk_id": "jingang-0046",
+    "style": "plain",
+    "text": "须菩提回答：“不能，世尊！为什么呢？因为实际上并没有一种法叫作阿罗汉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:59.768Z"
+  },
+  {
+    "_id": "jingang-0047::gloss",
+    "chunk_id": "jingang-0047",
+    "style": "gloss",
+    "text": "“世尊！如果阿罗汉生起这样的念头：‘我已证得阿罗汉道（断尽烦恼的果位）’，那就是执着于我相、人相、众生相、寿者相（四种虚妄分别）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:49.669Z"
+  },
+  {
+    "_id": "jingang-0047::literal",
+    "chunk_id": "jingang-0047",
+    "style": "literal",
+    "text": "“世尊！如果阿罗汉生起这样的念头：‘我证得了阿罗汉道’，就是执着于我相、人相、众生相、寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:00.019Z"
+  },
+  {
+    "_id": "jingang-0047::plain",
+    "chunk_id": "jingang-0047",
+    "style": "plain",
+    "text": "“世尊！如果阿罗汉心想：‘我已经证得阿罗汉道’，那就是执着于我相、人相、众生相和寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:00.566Z"
+  },
+  {
+    "_id": "jingang-0048::gloss",
+    "chunk_id": "jingang-0048",
+    "style": "gloss",
+    "text": "“世尊！佛说我在证得无诤三昧（安住无争的禅定）的人中最为第一，是最殊胜的离欲阿罗汉（断除欲望的圣者）。但我从不这样想：‘我是离欲阿罗汉。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:51.640Z"
+  },
+  {
+    "_id": "jingang-0048::literal",
+    "chunk_id": "jingang-0048",
+    "style": "literal",
+    "text": "“世尊！佛说我在证得无诤三昧的人中最为第一，是第一离欲的阿罗汉。我不生起这样的念头：‘我是离欲的阿罗汉。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:02.650Z"
+  },
+  {
+    "_id": "jingang-0048::plain",
+    "chunk_id": "jingang-0048",
+    "style": "plain",
+    "text": "“世尊！佛说我在证得无诤三昧的人中最为第一，是离欲阿罗汉中的第一人。但我从不这样想：‘我是离欲阿罗汉。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:01.060Z"
+  },
+  {
+    "_id": "jingang-0049::gloss",
+    "chunk_id": "jingang-0049",
+    "style": "gloss",
+    "text": "“世尊！我如果生起这样的念头：‘我已经证得阿罗汉果（断尽烦恼的圣果）’，世尊就不会说须菩提是乐于寂静修行的人（阿兰那，指远离争扰）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:51.783Z"
+  },
+  {
+    "_id": "jingang-0049::literal",
+    "chunk_id": "jingang-0049",
+    "style": "literal",
+    "text": "“世尊！我如果生起这样的念头：‘我证得了阿罗汉道’，世尊就不会说须菩提是喜爱寂静修行的人。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:04.410Z"
+  },
+  {
+    "_id": "jingang-0049::plain",
+    "chunk_id": "jingang-0049",
+    "style": "plain",
+    "text": "“世尊！如果我心里想：‘我已经证得阿罗汉道。’世尊就不会说须菩提是喜爱寂静修行的人。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:59.685Z"
+  },
+  {
+    "_id": "jingang-0050::gloss",
+    "chunk_id": "jingang-0050",
+    "style": "gloss",
+    "text": "“因为须菩提实际上并不执着自己修了什么行，所以才称须菩提是乐于寂静修行的人（阿兰那行：远离烦恼的清净行）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:59.004Z"
+  },
+  {
+    "_id": "jingang-0050::literal",
+    "chunk_id": "jingang-0050",
+    "style": "literal",
+    "text": "“因为须菩提实际上并无所行，所以称须菩提是乐于寂静修行的人。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:02.697Z"
+  },
+  {
+    "_id": "jingang-0050::plain",
+    "chunk_id": "jingang-0050",
+    "style": "plain",
+    "text": "“因为须菩提实际上并没有执着于某种修行，所以才称须菩提是乐于寂静修行的人。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:00.074Z"
+  },
+  {
+    "_id": "jingang-0051::gloss",
+    "chunk_id": "jingang-0051",
+    "style": "gloss",
+    "text": "佛告诉须菩提：“你认为怎样？如来从前在燃灯佛那里，对于佛法有所证得吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:59.139Z"
+  },
+  {
+    "_id": "jingang-0051::literal",
+    "chunk_id": "jingang-0051",
+    "style": "literal",
+    "text": "佛告诉须菩提：“你认为怎么样？如来从前在燃灯佛那里，对于佛法有所获得吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:03.710Z"
+  },
+  {
+    "_id": "jingang-0051::plain",
+    "chunk_id": "jingang-0051",
+    "style": "plain",
+    "text": "佛告诉须菩提：“你认为怎么样？如来过去在燃灯佛那里，在佛法上有所获得吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:00.568Z"
+  },
+  {
+    "_id": "jingang-0052::gloss",
+    "chunk_id": "jingang-0052",
+    "style": "gloss",
+    "text": "“世尊！如来从前在燃灯佛那里，对于佛法其实并没有所得（无所得亦不执着）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:00.334Z"
+  },
+  {
+    "_id": "jingang-0052::literal",
+    "chunk_id": "jingang-0052",
+    "style": "literal",
+    "text": "“世尊！如来在燃灯佛那里，对于佛法实在没有所得。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:03.709Z"
+  },
+  {
+    "_id": "jingang-0052::plain",
+    "chunk_id": "jingang-0052",
+    "style": "plain",
+    "text": "“世尊！如来当年在燃灯佛那里，实际上并没有得到任何佛法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:03.742Z"
+  },
+  {
+    "_id": "jingang-0053::gloss",
+    "chunk_id": "jingang-0053",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？菩萨真的庄严佛土（建设清净佛国）了吗？”“没有，世尊！为什么呢？所谓庄严佛土，并非执着于实有的庄严，只是假名为‘庄严’（随世俗而立名）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:01.276Z"
+  },
+  {
+    "_id": "jingang-0053::literal",
+    "chunk_id": "jingang-0053",
+    "style": "literal",
+    "text": "“须菩提！你意下如何？菩萨庄严佛土吗？”“不，世尊！为什么呢？所谓庄严佛土，并非庄严，只是名为庄严。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:04.581Z"
+  },
+  {
+    "_id": "jingang-0053::plain",
+    "chunk_id": "jingang-0053",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？菩萨真的庄严了佛土吗？”“没有，世尊！为什么呢？所谓庄严佛土，其实并没有一个实在的庄严，只是称为庄严。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:04.380Z"
+  },
+  {
+    "_id": "jingang-0054::gloss",
+    "chunk_id": "jingang-0054",
+    "style": "gloss",
+    "text": "“所以，须菩提，诸位大菩萨（已发大愿的修行者）应当这样生起清净心：不应执着物质现象而生心，也不应执着声音、气味、滋味、触觉和心中对象而生心；应当不执着任何事物，而生起清净心。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:00.440Z"
+  },
+  {
+    "_id": "jingang-0054::literal",
+    "chunk_id": "jingang-0054",
+    "style": "literal",
+    "text": "“所以，须菩提，诸位大菩萨应当这样生起清净心：不应执着物质现象而生心，不应执着声音、香气、味道、触觉、心念对象而生心；应当无所执着而生起其心。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:07.483Z"
+  },
+  {
+    "_id": "jingang-0054::plain",
+    "chunk_id": "jingang-0054",
+    "style": "plain",
+    "text": "“所以，须菩提，各位大菩萨应当这样生起清净心：不应执着于物质现象而生心，也不应执着于声音、气味、滋味、触觉和心中的对象而生心；应当不执着于任何事物而生起心。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:05.210Z"
+  },
+  {
+    "_id": "jingang-0055::gloss",
+    "chunk_id": "jingang-0055",
+    "style": "gloss",
+    "text": "“须菩提！譬如有一个人，身体像须弥山王（佛教所说的最高山）那么巨大。你认为怎样？这个身体算不算大呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:59.748Z"
+  },
+  {
+    "_id": "jingang-0055::literal",
+    "chunk_id": "jingang-0055",
+    "style": "literal",
+    "text": "“须菩提！譬如有人，身体如须弥山王，你认为怎样？这个身体大不大？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:07.134Z"
+  },
+  {
+    "_id": "jingang-0055::plain",
+    "chunk_id": "jingang-0055",
+    "style": "plain",
+    "text": "“须菩提！譬如有一个人，他的身体像须弥山王那么高大。你认为怎样？他的身体算不算大呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:04.996Z"
+  },
+  {
+    "_id": "jingang-0056::gloss",
+    "chunk_id": "jingang-0056",
+    "style": "gloss",
+    "text": "须菩提回答说：“非常高大，世尊！为什么呢？佛所说的身，并非真实不变的身（只是因缘和合），所以才称为‘大身’。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:03.857Z"
+  },
+  {
+    "_id": "jingang-0056::literal",
+    "chunk_id": "jingang-0056",
+    "style": "literal",
+    "text": "须菩提说：“非常大，世尊！为什么呢？佛说不是真实的身，只是名为大身。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:07.731Z"
+  },
+  {
+    "_id": "jingang-0056::plain",
+    "chunk_id": "jingang-0056",
+    "style": "plain",
+    "text": "须菩提回答：“非常高大，世尊！为什么呢？佛说它并非真实不变的身体，只是称为‘大身’。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:05.063Z"
+  },
+  {
+    "_id": "jingang-0057::gloss",
+    "chunk_id": "jingang-0057",
+    "style": "gloss",
+    "text": "“须菩提！假如恒河中有多少粒沙，就有多少条恒河，你认为如何？这些恒河中的沙，难道还不算多吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:02.913Z"
+  },
+  {
+    "_id": "jingang-0057::literal",
+    "chunk_id": "jingang-0057",
+    "style": "literal",
+    "text": "“须菩提！如恒河中所有沙子的数量，有像这些沙子一样多的恒河，你认为怎么样？这些恒河中的沙子，是不是很多？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:08.862Z"
+  },
+  {
+    "_id": "jingang-0057::plain",
+    "chunk_id": "jingang-0057",
+    "style": "plain",
+    "text": "“须菩提！假如恒河里有多少粒沙，就有多少条恒河。你怎么看？这些恒河里的沙多不多？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:05.362Z"
+  },
+  {
+    "_id": "jingang-0058::gloss",
+    "chunk_id": "jingang-0058",
+    "style": "gloss",
+    "text": "须菩提回答说：“多得无法计算，世尊！仅仅那些恒河（数量如恒河沙）就已经多得数不清了，何况每条河里的沙子呢！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:04.214Z"
+  },
+  {
+    "_id": "jingang-0058::literal",
+    "chunk_id": "jingang-0058",
+    "style": "literal",
+    "text": "须菩提说：“非常多，世尊！只是这些恒河，尚且多得无法计数，何况河中的沙。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:08.864Z"
+  },
+  {
+    "_id": "jingang-0058::plain",
+    "chunk_id": "jingang-0058",
+    "style": "plain",
+    "text": "须菩提回答：“非常多，世尊！单是这些恒河就已经多得数不清了，更何况河里的沙子呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:08.206Z"
+  },
+  {
+    "_id": "jingang-0059::gloss",
+    "chunk_id": "jingang-0059",
+    "style": "gloss",
+    "text": "“须菩提！我现在如实告诉你：如果有善男子、善女人，用装满像恒河沙数那样多的三千大千世界的七宝来布施，所得的福德多不多？”须菩提回答：“非常多，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:04.809Z"
+  },
+  {
+    "_id": "jingang-0059::literal",
+    "chunk_id": "jingang-0059",
+    "style": "literal",
+    "text": "“须菩提！我现在以真实的话告诉你：如果有善男子、善女人，用充满像那些恒河沙数一样多的三千大千世界的七宝来作布施，所得的福德多不多？”须菩提说：“非常多，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:09.460Z"
+  },
+  {
+    "_id": "jingang-0059::plain",
+    "chunk_id": "jingang-0059",
+    "style": "plain",
+    "text": "“须菩提！我现在如实告诉你：如果有善男子、善女人，用七宝装满像恒河沙数那么多的三千大千世界，拿来布施，所得的福德多不多？”须菩提回答：“非常多，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:09.309Z"
+  },
+  {
+    "_id": "jingang-0060::gloss",
+    "chunk_id": "jingang-0060",
+    "style": "gloss",
+    "text": "佛告诉须菩提：“如果有善男子、善女人，从这部经中哪怕只领受、持守四句偈（简短的经文），并为他人讲说，那么他所得的福德，也胜过前面所说的福德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:04.497Z"
+  },
+  {
+    "_id": "jingang-0060::literal",
+    "chunk_id": "jingang-0060",
+    "style": "literal",
+    "text": "佛告诉须菩提：“如果善男子、善女人在这部经中，哪怕只是领受并持守四句偈等，为他人解说，那么这种福德胜过前面的福德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:11.857Z"
+  },
+  {
+    "_id": "jingang-0060::plain",
+    "chunk_id": "jingang-0060",
+    "style": "plain",
+    "text": "佛告诉须菩提：“如果有善男子、善女人，从这部经中哪怕只领受、奉行四句偈，并为他人讲说，那么他所得的福德，也胜过前面所说的福德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:09.871Z"
+  },
+  {
+    "_id": "jingang-0061::gloss",
+    "chunk_id": "jingang-0061",
+    "style": "gloss",
+    "text": "“再者，须菩提！无论在哪里讲说这部经，哪怕只讲一首四句偈，都应当知道：这个地方，一切世间的天众、人类和阿修罗（好斗的神类），都应像供养佛塔、寺庙一样前来供养，更何况有人能够完整地领受、奉行、阅读和诵念这部经呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:06.173Z"
+  },
+  {
+    "_id": "jingang-0061::literal",
+    "chunk_id": "jingang-0061",
+    "style": "literal",
+    "text": "“再者，须菩提！无论在何处讲说这部经，乃至四句偈等，应当知道，此处是一切世间的天、人、阿修罗都应当供养的地方，如同佛的塔庙，何况有人能够全部受持、读诵呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:13.455Z"
+  },
+  {
+    "_id": "jingang-0061::plain",
+    "chunk_id": "jingang-0061",
+    "style": "plain",
+    "text": "“再者，须菩提！无论在哪里讲说这部经，哪怕只讲四句偈，也应当知道，一切世间的天人、人和阿修罗，都应当像供养佛塔、佛寺一样供养这个地方。更何况有人能够完整地领受、持守、阅读和诵念这部经呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:10.500Z"
+  },
+  {
+    "_id": "jingang-0062::gloss",
+    "chunk_id": "jingang-0062",
+    "style": "gloss",
+    "text": "“须菩提！应当知道，这个人已经成就了至高无上、首屈一指、极其稀有的佛法。凡是这部经典所在之处，就如同有佛在那里，或有值得尊重的佛弟子在那里。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:07.127Z"
+  },
+  {
+    "_id": "jingang-0062::literal",
+    "chunk_id": "jingang-0062",
+    "style": "literal",
+    "text": "“须菩提！应当知道，这个人成就了最上、第一、稀有之法。这部经典所在之处，就是有佛，或者有受尊重的弟子。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:12.490Z"
+  },
+  {
+    "_id": "jingang-0062::plain",
+    "chunk_id": "jingang-0062",
+    "style": "plain",
+    "text": "“须菩提！你应当知道，这个人已经成就了至高无上、世间第一、极其稀有的法。凡是这部经典所在的地方，就如同有佛在那里，或有佛所尊重的弟子在那里。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:10.877Z"
+  },
+  {
+    "_id": "jingang-0063::gloss",
+    "chunk_id": "jingang-0063",
+    "style": "gloss",
+    "text": "这时，须菩提对佛说：“世尊！这部经应当叫什么名字？我们应该怎样依教奉行、受持不忘？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:07.394Z"
+  },
+  {
+    "_id": "jingang-0063::literal",
+    "chunk_id": "jingang-0063",
+    "style": "literal",
+    "text": "这时，须菩提对佛说：“世尊！应当怎样称呼这部经？我们应当怎样奉行受持？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:13.619Z"
+  },
+  {
+    "_id": "jingang-0063::plain",
+    "chunk_id": "jingang-0063",
+    "style": "plain",
+    "text": "这时，须菩提对佛说：“世尊！这部经应当叫什么名字？我们应当怎样信受奉行？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:11.557Z"
+  },
+  {
+    "_id": "jingang-0064::gloss",
+    "chunk_id": "jingang-0064",
+    "style": "gloss",
+    "text": "佛告诉须菩提：“这部经名为《金刚智慧到彼岸经》（以金刚比喻智慧坚利）。你应当依照这一经名，信受奉行。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:08.505Z"
+  },
+  {
+    "_id": "jingang-0064::literal",
+    "chunk_id": "jingang-0064",
+    "style": "literal",
+    "text": "佛告诉须菩提：“这部经名为《金刚智慧到彼岸》。依照这个名字，你应当奉行受持。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:13.610Z"
+  },
+  {
+    "_id": "jingang-0064::plain",
+    "chunk_id": "jingang-0064",
+    "style": "plain",
+    "text": "佛告诉须菩提：“这部经名叫《金刚智慧到彼岸经》。你应当依照这个经名来奉行受持。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:12.592Z"
+  },
+  {
+    "_id": "jingang-0065::gloss",
+    "chunk_id": "jingang-0065",
+    "style": "gloss",
+    "text": "“为什么呢？须菩提！佛所说的‘智慧到彼岸’，其实并非实有不变的‘智慧到彼岸’（不可执着名相）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:08.420Z"
+  },
+  {
+    "_id": "jingang-0065::literal",
+    "chunk_id": "jingang-0065",
+    "style": "literal",
+    "text": "“为什么呢？须菩提！佛所说的智慧到彼岸，就不是智慧到彼岸。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:13.592Z"
+  },
+  {
+    "_id": "jingang-0065::plain",
+    "chunk_id": "jingang-0065",
+    "style": "plain",
+    "text": "“为什么呢？须菩提！佛所说的智慧到彼岸，并不是一个固定不变的‘智慧到彼岸’。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:14.688Z"
+  },
+  {
+    "_id": "jingang-0066::gloss",
+    "chunk_id": "jingang-0066",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？如来真的说过某种固定的法吗（可执取的教法）？”须菩提回答佛说：“世尊！如来并没有说过任何固定的法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:08.782Z"
+  },
+  {
+    "_id": "jingang-0066::literal",
+    "chunk_id": "jingang-0066",
+    "style": "literal",
+    "text": "“须菩提！你认为怎样？如来有所说的法吗？”须菩提对佛说：“世尊！如来没有什么可说。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:16.634Z"
+  },
+  {
+    "_id": "jingang-0066::plain",
+    "chunk_id": "jingang-0066",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？如来有没有说过什么法？”须菩提回答佛说：“世尊！如来其实没有说过什么法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:14.817Z"
+  },
+  {
+    "_id": "jingang-0067::gloss",
+    "chunk_id": "jingang-0067",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？三千大千世界（佛教所说的广大宇宙）中的所有微尘，算不算多呢？”须菩提回答：“非常多，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:10.317Z"
+  },
+  {
+    "_id": "jingang-0067::literal",
+    "chunk_id": "jingang-0067",
+    "style": "literal",
+    "text": "“须菩提！你认为如何？三千大千世界中所有的微尘，算多吗？”须菩提说：“非常多，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:17.179Z"
+  },
+  {
+    "_id": "jingang-0067::plain",
+    "chunk_id": "jingang-0067",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？三千大千世界中所有的微尘多不多？”须菩提回答：“非常多，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:14.746Z"
+  },
+  {
+    "_id": "jingang-0068::gloss",
+    "chunk_id": "jingang-0068",
+    "style": "gloss",
+    "text": "“须菩提！所谓种种微尘，如来说它们并非实有不变的微尘，只是暂且称为微尘（依因缘而有）。如来所说的世界，也并非实有不变的世界，只是暂且称为世界（假名安立）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:11.449Z"
+  },
+  {
+    "_id": "jingang-0068::literal",
+    "chunk_id": "jingang-0068",
+    "style": "literal",
+    "text": "“须菩提！一切微尘，如来说并非微尘，只是名为微尘。如来所说的世界，并非世界，只是名为世界。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:19.537Z"
+  },
+  {
+    "_id": "jingang-0068::plain",
+    "chunk_id": "jingang-0068",
+    "style": "plain",
+    "text": "“须菩提！所谓一切微尘，如来说它们并非实有不变的微尘，只是称为微尘；如来所说的世界，也并非实有不变的世界，只是称为世界。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:15.525Z"
+  },
+  {
+    "_id": "jingang-0069::gloss",
+    "chunk_id": "jingang-0069",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？能凭三十二种庄严相貌（佛的外在特征）见到如来吗？”“不能，世尊！不能凭三十二种庄严相貌见到如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:11.349Z"
+  },
+  {
+    "_id": "jingang-0069::literal",
+    "chunk_id": "jingang-0069",
+    "style": "literal",
+    "text": "“须菩提！你的意思怎样？可以凭三十二种相貌见到如来吗？”“不可以，世尊！不可以凭三十二种相貌得以见到如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:17.602Z"
+  },
+  {
+    "_id": "jingang-0069::plain",
+    "chunk_id": "jingang-0069",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？可以凭三十二种相貌特征来认识如来吗？”“不可以，世尊！不能凭三十二种相貌特征认识如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:16.941Z"
+  },
+  {
+    "_id": "jingang-0070::gloss",
+    "chunk_id": "jingang-0070",
+    "style": "gloss",
+    "text": "“为什么呢？如来所说的三十二相（佛身的庄严特征），其实并非真实不变的相，只是假名为三十二相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:12.298Z"
+  },
+  {
+    "_id": "jingang-0070::literal",
+    "chunk_id": "jingang-0070",
+    "style": "literal",
+    "text": "“为什么呢？如来所说的三十二相，就不是相，只是名为三十二相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:18.369Z"
+  },
+  {
+    "_id": "jingang-0070::plain",
+    "chunk_id": "jingang-0070",
+    "style": "plain",
+    "text": "“为什么呢？如来所说的三十二相，并不是真实不变的相，只是称为三十二相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:17.392Z"
+  },
+  {
+    "_id": "jingang-0071::gloss",
+    "chunk_id": "jingang-0071",
+    "style": "gloss",
+    "text": "“须菩提！如果有善男子、善女人，用恒河沙数那么多的身躯和生命来布施；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:12.619Z"
+  },
+  {
+    "_id": "jingang-0071::literal",
+    "chunk_id": "jingang-0071",
+    "style": "literal",
+    "text": "“须菩提！如果有善男子、善女人，用恒河沙数那么多的身命来布施；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:17.942Z"
+  },
+  {
+    "_id": "jingang-0071::plain",
+    "chunk_id": "jingang-0071",
+    "style": "plain",
+    "text": "“须菩提！如果有善男子、善女人，用恒河沙数那么多的身命来布施；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:19.203Z"
+  },
+  {
+    "_id": "jingang-0072::gloss",
+    "chunk_id": "jingang-0072",
+    "style": "gloss",
+    "text": "“如果另有人，从这部经中，哪怕只领受奉持四句偈等（简短的佛法偈颂），并为他人解说，他所得的福德也要多得多。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:13.525Z"
+  },
+  {
+    "_id": "jingang-0072::literal",
+    "chunk_id": "jingang-0072",
+    "style": "literal",
+    "text": "“如果又有人，在这部经中，哪怕只是领受、持守四句偈等，并为他人讲说，他的福德非常多。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:20.978Z"
+  },
+  {
+    "_id": "jingang-0072::plain",
+    "chunk_id": "jingang-0072",
+    "style": "plain",
+    "text": "“如果另有人从这部经中，哪怕只领受、持守四句偈，并为他人讲说，他所得的福德也要多得多。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:19.589Z"
+  },
+  {
+    "_id": "jingang-0073::gloss",
+    "chunk_id": "jingang-0073",
+    "style": "gloss",
+    "text": "这时，须菩提听到佛讲说这部经，深刻领悟了其中的义理和旨趣，感动得流泪悲泣，便对佛说：“世尊，实在太稀有了！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:15.685Z"
+  },
+  {
+    "_id": "jingang-0073::literal",
+    "chunk_id": "jingang-0073",
+    "style": "literal",
+    "text": "这时，须菩提听闻讲说这部经，深刻理解了其中的义理旨趣，流泪悲泣，便对佛说道：“稀有啊，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:21.854Z"
+  },
+  {
+    "_id": "jingang-0073::plain",
+    "chunk_id": "jingang-0073",
+    "style": "plain",
+    "text": "这时，须菩提听佛讲说这部经，深刻领会了其中的义理和旨趣，感动得流泪哭泣，对佛说道：“世尊，真是稀有难得！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:20.458Z"
+  },
+  {
+    "_id": "jingang-0074::gloss",
+    "chunk_id": "jingang-0074",
+    "style": "gloss",
+    "text": "“佛陀宣说这样义理极深的经典，我自从往昔获得慧眼（洞察真理的智慧）以来，从未听闻过这样的经典。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:15.390Z"
+  },
+  {
+    "_id": "jingang-0074::literal",
+    "chunk_id": "jingang-0074",
+    "style": "literal",
+    "text": "“佛陀宣说这样极其深奥的经典，我从往昔以来所得的智慧之眼，未曾听闻过这样的经典。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:22.467Z"
+  },
+  {
+    "_id": "jingang-0074::plain",
+    "chunk_id": "jingang-0074",
+    "style": "plain",
+    "text": "“佛陀所说的这部经典如此深奥。我从前虽已获得慧眼，却从未听闻过这样的经典。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:19.708Z"
+  },
+  {
+    "_id": "jingang-0075::gloss",
+    "chunk_id": "jingang-0075",
+    "style": "gloss",
+    "text": "“世尊！如果有人能够听闻这部经典，生起清净无染的信心，就会显现真实之相（诸法真实本性）。应当知道，此人成就了最为稀有的功德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:15.650Z"
+  },
+  {
+    "_id": "jingang-0075::literal",
+    "chunk_id": "jingang-0075",
+    "style": "literal",
+    "text": "“世尊！如果又有人能够听闻这部经，信心清净，就会生起实相，应当知道这个人成就了第一稀有的功德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:22.545Z"
+  },
+  {
+    "_id": "jingang-0075::plain",
+    "chunk_id": "jingang-0075",
+    "style": "plain",
+    "text": "“世尊！如果有人听到这部经，生起清净的信心，就能显现真实之相。应当知道，这个人成就了最为稀有的功德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:21.912Z"
+  },
+  {
+    "_id": "jingang-0076::gloss",
+    "chunk_id": "jingang-0076",
+    "style": "gloss",
+    "text": "“世尊！所谓真实之相，其实并非可以执着的固定形相（不落一切分别），所以如来才称它为‘真实之相’。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:16.086Z"
+  },
+  {
+    "_id": "jingang-0076::literal",
+    "chunk_id": "jingang-0076",
+    "style": "literal",
+    "text": "“世尊！这所谓实相，就是非相，所以如来称它为实相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:22.361Z"
+  },
+  {
+    "_id": "jingang-0076::plain",
+    "chunk_id": "jingang-0076",
+    "style": "plain",
+    "text": "“世尊！所谓真实之相，其实并不是一种固定的相，所以如来称它为真实之相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:21.484Z"
+  },
+  {
+    "_id": "jingang-0077::gloss",
+    "chunk_id": "jingang-0077",
+    "style": "gloss",
+    "text": "“世尊！我现在能够听到这样的经典，并且相信、理解、领受奉行（牢记并实践），还不算困难；如果在未来末法时代（佛灭度后的后五百年），有众生听到这部经，能够相信、理解、领受奉行，这个人就是极为稀有难得的。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:16.795Z"
+  },
+  {
+    "_id": "jingang-0077::literal",
+    "chunk_id": "jingang-0077",
+    "style": "literal",
+    "text": "“世尊！我如今能够听到这样的经典，信受理解、接受持守，并不算困难；如果未来世的后五百年，有众生能够听到这部经，信受理解、接受持守，这个人就是最为稀有的。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:24.449Z"
+  },
+  {
+    "_id": "jingang-0077::plain",
+    "chunk_id": "jingang-0077",
+    "style": "plain",
+    "text": "“世尊！我现在能够听到这样的经典，并且相信、理解、接受、奉行，还不算困难。如果在未来后五百年，有众生听到这部经后，能够相信、理解、接受、奉行，那么这个人就是极为稀有难得的。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:23.756Z"
+  },
+  {
+    "_id": "jingang-0078::gloss",
+    "chunk_id": "jingang-0078",
+    "style": "gloss",
+    "text": "“为什么呢？因为此人心中没有我相、人相、众生相、寿者相（四种执着分别）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:17.106Z"
+  },
+  {
+    "_id": "jingang-0078::literal",
+    "chunk_id": "jingang-0078",
+    "style": "literal",
+    "text": "“为什么呢？这个人没有我相、人相、众生相、寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:25.716Z"
+  },
+  {
+    "_id": "jingang-0078::plain",
+    "chunk_id": "jingang-0078",
+    "style": "plain",
+    "text": "“为什么呢？因为这个人没有我相、人相、众生相、寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:24.475Z"
+  },
+  {
+    "_id": "jingang-0079::gloss",
+    "chunk_id": "jingang-0079",
+    "style": "gloss",
+    "text": "“为什么呢？因为我相本来就不是真实不变的相（皆因缘而生），人相、众生相、寿者相也同样不是真实不变的相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:19.032Z"
+  },
+  {
+    "_id": "jingang-0079::literal",
+    "chunk_id": "jingang-0079",
+    "style": "literal",
+    "text": "“为什么呢？我相就是非相，人相、众生相、寿者相就是非相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:27.645Z"
+  },
+  {
+    "_id": "jingang-0079::plain",
+    "chunk_id": "jingang-0079",
+    "style": "plain",
+    "text": "“为什么呢？因为我相其实并非真实之相，人相、众生相、寿者相也都并非真实之相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:23.615Z"
+  },
+  {
+    "_id": "jingang-0080::gloss",
+    "chunk_id": "jingang-0080",
+    "style": "gloss",
+    "text": "“为什么呢？因为远离一切分别执着的形相（不执着任何相），就称为诸佛。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:20.479Z"
+  },
+  {
+    "_id": "jingang-0080::literal",
+    "chunk_id": "jingang-0080",
+    "style": "literal",
+    "text": "“为什么呢？远离一切种种相，就名为诸佛。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:26.536Z"
+  },
+  {
+    "_id": "jingang-0080::plain",
+    "chunk_id": "jingang-0080",
+    "style": "plain",
+    "text": "“为什么呢？因为远离一切相，才称为佛。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:24.519Z"
+  },
+  {
+    "_id": "jingang-0081::gloss",
+    "chunk_id": "jingang-0081",
+    "style": "gloss",
+    "text": "佛告诉须菩提：“正是这样，正是这样！如果有人听到这部经，不惊慌、不恐惧、不畏缩，应当知道，这个人是非常难得的。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:20.244Z"
+  },
+  {
+    "_id": "jingang-0081::literal",
+    "chunk_id": "jingang-0081",
+    "style": "literal",
+    "text": "佛告诉须菩提：“正是这样，正是这样！如果又有人能够听到这部经，不惊慌、不恐怖、不畏惧，应当知道，这个人非常稀有。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:27.032Z"
+  },
+  {
+    "_id": "jingang-0081::plain",
+    "chunk_id": "jingang-0081",
+    "style": "plain",
+    "text": "佛告诉须菩提：“正是这样，正是这样！如果有人听到这部经后，不惊讶、不恐慌、不畏惧，就应当知道，这个人非常难得。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:26.203Z"
+  },
+  {
+    "_id": "jingang-0082::gloss",
+    "chunk_id": "jingang-0082",
+    "style": "gloss",
+    "text": "“为什么呢？须菩提！如来所说的第一到彼岸（最高的解脱法门），并非实有一个第一到彼岸，只是假名为第一到彼岸（不可执着名相）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:21.515Z"
+  },
+  {
+    "_id": "jingang-0082::literal",
+    "chunk_id": "jingang-0082",
+    "style": "literal",
+    "text": "“为什么呢？须菩提！如来所说的第一到彼岸，并非第一到彼岸，只是名为第一到彼岸。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:27.334Z"
+  },
+  {
+    "_id": "jingang-0082::plain",
+    "chunk_id": "jingang-0082",
+    "style": "plain",
+    "text": "“为什么呢？须菩提！如来所说的第一到彼岸，并非实有一个第一到彼岸，只是称为第一到彼岸。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:26.478Z"
+  },
+  {
+    "_id": "jingang-0083::gloss",
+    "chunk_id": "jingang-0083",
+    "style": "gloss",
+    "text": "“须菩提！所谓忍辱到彼岸（安忍受辱而达觉悟），如来说，并非固定实有的忍辱到彼岸。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:20.663Z"
+  },
+  {
+    "_id": "jingang-0083::literal",
+    "chunk_id": "jingang-0083",
+    "style": "literal",
+    "text": "“须菩提！忍辱到彼岸，如来说并非忍辱到彼岸。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:28.570Z"
+  },
+  {
+    "_id": "jingang-0083::plain",
+    "chunk_id": "jingang-0083",
+    "style": "plain",
+    "text": "“须菩提！所谓忍辱到彼岸，如来说，并不是忍辱到彼岸。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:27.892Z"
+  },
+  {
+    "_id": "jingang-0084::gloss",
+    "chunk_id": "jingang-0084",
+    "style": "gloss",
+    "text": "“为什么呢？须菩提！比如我过去被歌利王（古代暴虐之王）割裂身体时，我在那一刻，没有我相、没有人相、没有众生相、没有寿者相（对自他生命的执着）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:21.289Z"
+  },
+  {
+    "_id": "jingang-0084::literal",
+    "chunk_id": "jingang-0084",
+    "style": "literal",
+    "text": "“为什么呢？须菩提！如同我从前被歌利王割截身体，我在那时，没有我相、没有人相、没有众生相、没有寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:30.588Z"
+  },
+  {
+    "_id": "jingang-0084::plain",
+    "chunk_id": "jingang-0084",
+    "style": "plain",
+    "text": "“为什么呢？须菩提！从前歌利王割裂我的身体时，我没有我相、人相、众生相、寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:28.252Z"
+  },
+  {
+    "_id": "jingang-0085::gloss",
+    "chunk_id": "jingang-0085",
+    "style": "gloss",
+    "text": "“为什么呢？从前我的身体被一节一节肢解时，如果心中还有我相、人相、众生相、寿者相（四种执着），就必定会生起愤怒和怨恨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:23.885Z"
+  },
+  {
+    "_id": "jingang-0085::literal",
+    "chunk_id": "jingang-0085",
+    "style": "literal",
+    "text": "“为什么呢？我在往昔被一节一节肢解时，如果有我相、人相、众生相、寿者相，就应当生起愤怒和怨恨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:31.511Z"
+  },
+  {
+    "_id": "jingang-0085::plain",
+    "chunk_id": "jingang-0085",
+    "style": "plain",
+    "text": "“为什么呢？当年我的身体被一节一节肢解时，如果心中还有我相、人相、众生相、寿者相，就会生起怨恨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:28.979Z"
+  },
+  {
+    "_id": "jingang-0086::gloss",
+    "chunk_id": "jingang-0086",
+    "style": "gloss",
+    "text": "“须菩提！我又回想过去五百世中，曾做修忍辱行的仙人（修行忍耐而不瞋恨者）。在那些世中，我没有我相、人相、众生相、寿者相（四种执着分别）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:24.694Z"
+  },
+  {
+    "_id": "jingang-0086::literal",
+    "chunk_id": "jingang-0086",
+    "style": "literal",
+    "text": "“须菩提！又回想过去五百世中做忍辱仙人，在那些世中，没有我相，没有人相，没有众生相，没有寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:31.581Z"
+  },
+  {
+    "_id": "jingang-0086::plain",
+    "chunk_id": "jingang-0086",
+    "style": "plain",
+    "text": "“须菩提！我又回想起，过去曾有五百世做忍辱仙人。在那些世中，我没有我相、人相、众生相、寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:29.258Z"
+  },
+  {
+    "_id": "jingang-0087::gloss",
+    "chunk_id": "jingang-0087",
+    "style": "gloss",
+    "text": "“所以，须菩提！菩萨应当远离一切表相，发起追求无上正等正觉的心，不应执着物质现象而起心念，也不应执着声音、气味、滋味、触觉和心中观念（合称六尘）而起心念；应当生起不执着于任何事物的心。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:25.306Z"
+  },
+  {
+    "_id": "jingang-0087::literal",
+    "chunk_id": "jingang-0087",
+    "style": "literal",
+    "text": "“所以，须菩提！菩萨应当远离一切相，发起无上正等正觉之心，不应执着物质现象而生心，不应执着声音、香气、味道、接触、法而生心，应当生起无所执着之心。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:32.367Z"
+  },
+  {
+    "_id": "jingang-0087::plain",
+    "chunk_id": "jingang-0087",
+    "style": "plain",
+    "text": "“所以，须菩提！菩萨应当远离一切相，发求无上正等正觉的心；不应执着物质现象而生起心念，也不应执着声音、气味、滋味、触觉和各种观念而生起心念，应当生起无所执着的心。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:31.601Z"
+  },
+  {
+    "_id": "jingang-0088::gloss",
+    "chunk_id": "jingang-0088",
+    "style": "gloss",
+    "text": "“如果心有所执着，就不是真正的安住（安住于清净无执）。所以，佛说菩萨布施时，心不应执着于物质现象。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:24.544Z"
+  },
+  {
+    "_id": "jingang-0088::literal",
+    "chunk_id": "jingang-0088",
+    "style": "literal",
+    "text": "“如果心有所执着，那就是没有安住。因此，佛说菩萨的心不应执着于物质现象而布施。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:32.369Z"
+  },
+  {
+    "_id": "jingang-0088::plain",
+    "chunk_id": "jingang-0088",
+    "style": "plain",
+    "text": "“如果心有所执着，就不是真正的安住。因此，佛说菩萨布施时，心不应执着于物质现象。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:30.691Z"
+  },
+  {
+    "_id": "jingang-0089::gloss",
+    "chunk_id": "jingang-0089",
+    "style": "gloss",
+    "text": "“须菩提！菩萨为了利益一切众生，应当这样布施。如来说：‘一切外在形相（因缘形成），其实都没有固定不变的实体。’又说：‘所谓一切众生，也并非真实不变的众生（只是假名安立）。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:25.702Z"
+  },
+  {
+    "_id": "jingang-0089::literal",
+    "chunk_id": "jingang-0089",
+    "style": "literal",
+    "text": "“须菩提！菩萨为了利益一切众生，应当这样布施。如来说：‘一切各种相，就是非相。’又说：‘一切众生，就不是众生。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:33.159Z"
+  },
+  {
+    "_id": "jingang-0089::plain",
+    "chunk_id": "jingang-0089",
+    "style": "plain",
+    "text": "“须菩提！菩萨为了利益一切众生，应当这样布施。如来说：‘一切形相，其实都不是真实不变的形相。’又说：‘一切众生，其实也不是真实不变的众生。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:32.822Z"
+  },
+  {
+    "_id": "jingang-0090::gloss",
+    "chunk_id": "jingang-0090",
+    "style": "gloss",
+    "text": "“须菩提！如来是说真话的人、说实话的人、如实而说的人、不欺骗的人、所说始终不变的人。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:25.416Z"
+  },
+  {
+    "_id": "jingang-0090::literal",
+    "chunk_id": "jingang-0090",
+    "style": "literal",
+    "text": "“须菩提！如来是说真话的人、说实话的人、如实说话的人、不说欺骗话的人、不说不同话的人。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:34.905Z"
+  },
+  {
+    "_id": "jingang-0090::plain",
+    "chunk_id": "jingang-0090",
+    "style": "plain",
+    "text": "“须菩提！如来所说的都是真话、实话、如实之言；如来不说欺骗的话，也不说前后不一的话。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:32.650Z"
+  },
+  {
+    "_id": "jingang-0091::gloss",
+    "chunk_id": "jingang-0091",
+    "style": "gloss",
+    "text": "“须菩提！如来所证得的法，既不能执为实有，也不能说是虚无（超越有无分别）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:28.112Z"
+  },
+  {
+    "_id": "jingang-0091::literal",
+    "chunk_id": "jingang-0091",
+    "style": "literal",
+    "text": "“须菩提！如来所得的法，这法既不是实有，也不是虚无。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:35.928Z"
+  },
+  {
+    "_id": "jingang-0091::plain",
+    "chunk_id": "jingang-0091",
+    "style": "plain",
+    "text": "“须菩提！如来所证得的法，既不能说是实有，也不能说是虚无。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:33.235Z"
+  },
+  {
+    "_id": "jingang-0092::gloss",
+    "chunk_id": "jingang-0092",
+    "style": "gloss",
+    "text": "“须菩提！如果菩萨的心执着于一切现象而行布施，就像人走进黑暗之中，什么也看不见（不能明辨实相）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:28.793Z"
+  },
+  {
+    "_id": "jingang-0092::literal",
+    "chunk_id": "jingang-0092",
+    "style": "literal",
+    "text": "“须菩提！如果菩萨的心执着于法而行布施，就如同人进入黑暗之中，什么也看不见；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:37.079Z"
+  },
+  {
+    "_id": "jingang-0092::plain",
+    "chunk_id": "jingang-0092",
+    "style": "plain",
+    "text": "“须菩提！如果菩萨心里执着于各种观念而行布施，就像人走进黑暗之中，什么也看不见。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:34.118Z"
+  },
+  {
+    "_id": "jingang-0093::gloss",
+    "chunk_id": "jingang-0093",
+    "style": "gloss",
+    "text": "“如果菩萨不执着任何事物而行布施，就像有眼睛的人，在明亮日光照耀下，能看清种种物质现象。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:28.821Z"
+  },
+  {
+    "_id": "jingang-0093::literal",
+    "chunk_id": "jingang-0093",
+    "style": "literal",
+    "text": "“如果菩萨的心不执着于一切法而行布施，就像人有眼睛，在明亮日光的照耀下，看见种种物质现象。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:36.946Z"
+  },
+  {
+    "_id": "jingang-0093::plain",
+    "chunk_id": "jingang-0093",
+    "style": "plain",
+    "text": "“如果菩萨不执着于任何事物而行布施，就像有眼睛的人在明亮的阳光下，能看清各种景象。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:35.092Z"
+  },
+  {
+    "_id": "jingang-0094::gloss",
+    "chunk_id": "jingang-0094",
+    "style": "gloss",
+    "text": "“须菩提！未来世中，如果有善男子、善女人，能够信受、奉持、阅读、诵念这部经，那么如来以佛的智慧，完全知道这些人，完全看见这些人；他们都能成就无量无边的功德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:29.479Z"
+  },
+  {
+    "_id": "jingang-0094::literal",
+    "chunk_id": "jingang-0094",
+    "style": "literal",
+    "text": "“须菩提！未来世中，如果有善男子、善女人，能够接受、持守、读诵这部经，那么如来以佛的智慧，完全知道这些人，完全看见这些人；他们都能成就无量无边的功德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:37.192Z"
+  },
+  {
+    "_id": "jingang-0094::plain",
+    "chunk_id": "jingang-0094",
+    "style": "plain",
+    "text": "“须菩提！未来世中，如果有善男子、善女人，能够领受、奉持、读诵这部经，如来就会以佛的智慧，完全知道、完全看见这些人；他们都将成就无量无边的功德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:36.186Z"
+  },
+  {
+    "_id": "jingang-0095::gloss",
+    "chunk_id": "jingang-0095",
+    "style": "gloss",
+    "text": "“须菩提！如果有善男子、善女人，在早晨用恒河沙数那么多的身体来布施（舍弃自身利益），”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:29.617Z"
+  },
+  {
+    "_id": "jingang-0095::literal",
+    "chunk_id": "jingang-0095",
+    "style": "literal",
+    "text": "“须菩提！如果有善男子、善女人，在一天的早晨，以恒河沙数那么多的身体来布施，”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:37.689Z"
+  },
+  {
+    "_id": "jingang-0095::plain",
+    "chunk_id": "jingang-0095",
+    "style": "plain",
+    "text": "“须菩提！如果有善男子、善女人，在一天的早晨，用像恒河沙数那样多的身体来布施，”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:37.976Z"
+  },
+  {
+    "_id": "jingang-0096::gloss",
+    "chunk_id": "jingang-0096",
+    "style": "gloss",
+    "text": "“中午又用恒河沙数那么多的身体来布施，傍晚也用恒河沙数那么多的身体来布施，就这样经过无量百千万亿劫（极漫长的时间），不断以身布施；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:29.870Z"
+  },
+  {
+    "_id": "jingang-0096::literal",
+    "chunk_id": "jingang-0096",
+    "style": "literal",
+    "text": "“中午时分又以恒河沙数那么多的身体来布施，傍晚时分也以恒河沙数那么多的身体来布施，像这样在无量百千万亿劫中以身体布施；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:40.007Z"
+  },
+  {
+    "_id": "jingang-0096::plain",
+    "chunk_id": "jingang-0096",
+    "style": "plain",
+    "text": "“到了中午，又以恒河沙数那么多的身体来布施；到了傍晚，也以恒河沙数那么多的身体来布施。就这样，在无量百千万亿劫中不断以身体布施；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:37.447Z"
+  },
+  {
+    "_id": "jingang-0097::gloss",
+    "chunk_id": "jingang-0097",
+    "style": "gloss",
+    "text": "“如果又有人听到这部经典，心生信受，毫不违逆（不怀疑、不排斥），他所得的福德就胜过前者；更何况亲自书写、领受奉行、阅读诵念，并为别人讲解。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:32.758Z"
+  },
+  {
+    "_id": "jingang-0097::literal",
+    "chunk_id": "jingang-0097",
+    "style": "literal",
+    "text": "“如果又有人听到这部经典，信心不违逆，他的福德胜过前者，何况书写、领受奉持、阅读诵念、为他人解说。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:40.683Z"
+  },
+  {
+    "_id": "jingang-0097::plain",
+    "chunk_id": "jingang-0097",
+    "style": "plain",
+    "text": "“如果另有人听到这部经典，能够信受而不违背，他所得的福德就胜过前面那人，更何况亲自书写、领受奉行、阅读诵念，并为别人讲解。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:37.666Z"
+  },
+  {
+    "_id": "jingang-0098::gloss",
+    "chunk_id": "jingang-0098",
+    "style": "gloss",
+    "text": "“须菩提！简要地说，这部经具有不可思议、无法衡量、无边无际的功德。如来是为立志修行大乘的人（以成佛度众生为志）而说，也是为立志修行最上乘的人（追求最高佛道）而说。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:33.312Z"
+  },
+  {
+    "_id": "jingang-0098::literal",
+    "chunk_id": "jingang-0098",
+    "style": "literal",
+    "text": "“须菩提！概括地说，这部经有不可思议、不可衡量、无边的功德。如来为立志修行大乘的人宣说，为立志修行最上乘的人宣说。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:41.890Z"
+  },
+  {
+    "_id": "jingang-0098::plain",
+    "chunk_id": "jingang-0098",
+    "style": "plain",
+    "text": "“须菩提！简要地说，这部经具有不可思议、无法衡量、无边无际的功德。如来是为立志修习大乘的人而说，也是为立志修习最高乘的人而说。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:39.015Z"
+  },
+  {
+    "_id": "jingang-0099::gloss",
+    "chunk_id": "jingang-0099",
+    "style": "gloss",
+    "text": "“如果有人能够领受奉行、读诵此经，并广泛为他人讲说，如来全都知道这个人，也完全明见这个人，”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:32.657Z"
+  },
+  {
+    "_id": "jingang-0099::literal",
+    "chunk_id": "jingang-0099",
+    "style": "literal",
+    "text": "“如果有人能够领受持守、阅读诵念，并广泛地为他人讲说，如来全都知道此人，全都看见此人，”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:41.740Z"
+  },
+  {
+    "_id": "jingang-0099::plain",
+    "chunk_id": "jingang-0099",
+    "style": "plain",
+    "text": "“如果有人能够领受奉行、读诵这部经，并广泛地为他人讲说，如来完全知道这个人，也完全了解这个人。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:39.468Z"
+  },
+  {
+    "_id": "jingang-0100::gloss",
+    "chunk_id": "jingang-0100",
+    "style": "gloss",
+    "text": "“都能成就无法衡量、无法称说、无边无际、不可思议的功德。这样的人，就是在肩负如来无上正等正觉（成佛的最高觉悟）的重任。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:33.773Z"
+  },
+  {
+    "_id": "jingang-0100::literal",
+    "chunk_id": "jingang-0100",
+    "style": "literal",
+    "text": "“都能成就不可衡量、不可称量、没有边际、不可思议的功德。像这样的人，就是担当起如来的无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:43.116Z"
+  },
+  {
+    "_id": "jingang-0100::plain",
+    "chunk_id": "jingang-0100",
+    "style": "plain",
+    "text": "“都能成就无法衡量、无法称说、无边无际、不可思议的功德。这样的人，就是在承担如来无上正等正觉的重任。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:40.779Z"
+  },
+  {
+    "_id": "jingang-0101::gloss",
+    "chunk_id": "jingang-0101",
+    "style": "gloss",
+    "text": "“为什么呢？须菩提！如果有人偏爱小乘法（只求个人解脱），执着于我见、人见、众生见、寿者见（把种种分别当真），就不能听闻、领受、读诵这部经，也不能为别人讲解。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:34.049Z"
+  },
+  {
+    "_id": "jingang-0101::literal",
+    "chunk_id": "jingang-0101",
+    "style": "literal",
+    "text": "“为什么呢？须菩提！如果是喜爱小法的人，执着于我见、人见、众生见、寿者见，那么对于这部经，就不能听闻、领受、读诵，也不能为别人解说。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:43.747Z"
+  },
+  {
+    "_id": "jingang-0101::plain",
+    "chunk_id": "jingang-0101",
+    "style": "plain",
+    "text": "“为什么呢？须菩提！如果有人只喜欢小乘之法，执着于我见、人见、众生见、寿者见，那么他就不能听闻、领受、读诵这部经，也不能为别人解说。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:42.099Z"
+  },
+  {
+    "_id": "jingang-0102::gloss",
+    "chunk_id": "jingang-0102",
+    "style": "gloss",
+    "text": "“须菩提！无论什么地方，只要有这部经，一切世间的天人、人类和阿修罗（好斗的天界众生）都应当供养。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:34.152Z"
+  },
+  {
+    "_id": "jingang-0102::literal",
+    "chunk_id": "jingang-0102",
+    "style": "literal",
+    "text": "“须菩提！无论什么地方，若有这部经，一切世间的天人、人和阿修罗都应当供养；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:44.779Z"
+  },
+  {
+    "_id": "jingang-0102::plain",
+    "chunk_id": "jingang-0102",
+    "style": "plain",
+    "text": "“须菩提！无论什么地方，只要有这部经，一切世间的天人、人和阿修罗都应当供养。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:41.838Z"
+  },
+  {
+    "_id": "jingang-0103::gloss",
+    "chunk_id": "jingang-0103",
+    "style": "gloss",
+    "text": "“应当知道，这个地方就是佛塔（象征佛的所在），人人都应恭敬、礼拜、围绕，并把各种鲜花和香料撒在这里供养。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:36.409Z"
+  },
+  {
+    "_id": "jingang-0103::literal",
+    "chunk_id": "jingang-0103",
+    "style": "literal",
+    "text": "“应当知道，此处就是塔，一切众生都应当恭敬、礼拜、围绕，用各种花香散布在此处。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:54.034Z"
+  },
+  {
+    "_id": "jingang-0103::plain",
+    "chunk_id": "jingang-0103",
+    "style": "plain",
+    "text": "“应当知道，这个地方就是一座佛塔，大家都应当恭敬礼拜，环绕致敬，并把各种鲜花和香料撒在这里。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:42.156Z"
+  },
+  {
+    "_id": "jingang-0104::gloss",
+    "chunk_id": "jingang-0104",
+    "style": "gloss",
+    "text": "“还有，须菩提！如果善男子、善女人信受奉持、阅读诵念这部经，却受到他人轻视、侮辱，”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:37.011Z"
+  },
+  {
+    "_id": "jingang-0104::literal",
+    "chunk_id": "jingang-0104",
+    "style": "literal",
+    "text": "“再者，须菩提！善男子、善女人受持、读诵这部经，如果被人轻视、鄙贱，”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:54.943Z"
+  },
+  {
+    "_id": "jingang-0104::plain",
+    "chunk_id": "jingang-0104",
+    "style": "plain",
+    "text": "“还有，须菩提！如果善男子、善女人接受、奉行、读诵这部经，却受到别人的轻视和侮辱，”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:43.154Z"
+  },
+  {
+    "_id": "jingang-0105::gloss",
+    "chunk_id": "jingang-0105",
+    "style": "gloss",
+    "text": "“这个人前世造下的罪业，本应使他堕入恶道（痛苦的轮回境界），却因今生受到他人的轻视侮辱，前世罪业便得以消除，将来必能证得无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:37.533Z"
+  },
+  {
+    "_id": "jingang-0105::literal",
+    "chunk_id": "jingang-0105",
+    "style": "literal",
+    "text": "“这个人前世的罪业本应使他堕入恶道，因为今世被人轻贱的缘故，前世的罪业就得以消灭，将会证得无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:55.137Z"
+  },
+  {
+    "_id": "jingang-0105::plain",
+    "chunk_id": "jingang-0105",
+    "style": "plain",
+    "text": "“这个人前世所造的罪业，本来应当使他堕入恶道；但因为今生受到他人的轻视和侮辱，前世的罪业便得以消灭，将来必定能证得无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:44.225Z"
+  },
+  {
+    "_id": "jingang-0106::gloss",
+    "chunk_id": "jingang-0106",
+    "style": "gloss",
+    "text": "“须菩提！我回想过去无量阿僧祇劫（不可计数的漫长岁月），在燃灯佛以前，曾遇到八百四千万亿那由他位佛（极大的数量单位），我全都一一供养、侍奉，没有错过任何一位。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:38.563Z"
+  },
+  {
+    "_id": "jingang-0106::literal",
+    "chunk_id": "jingang-0106",
+    "style": "literal",
+    "text": "“须菩提！我回想过去无量阿僧祇劫，在燃灯佛以前，曾遇到八百四千万亿那由他诸佛，全都供养、侍奉，没有一位空过；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:56.915Z"
+  },
+  {
+    "_id": "jingang-0106::plain",
+    "chunk_id": "jingang-0106",
+    "style": "plain",
+    "text": "“须菩提！我回想过去无量无数劫，在燃灯佛以前，曾遇到八百四千万亿那由他位佛，我全都供养、侍奉，没有错过任何一位。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:53.348Z"
+  },
+  {
+    "_id": "jingang-0107::gloss",
+    "chunk_id": "jingang-0107",
+    "style": "gloss",
+    "text": "“如果又有人在后来的末法时代（佛法衰微时期），能够领受奉持、阅读诵念这部经，他所得的功德，相比我供养诸佛所得的功德，后者连他的百分之一也不到，乃至千万亿分之一也不到，甚至无法用数字计算、用譬喻形容。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:38.854Z"
+  },
+  {
+    "_id": "jingang-0107::literal",
+    "chunk_id": "jingang-0107",
+    "style": "literal",
+    "text": "“如果又有人，在后来的末法时代，能够接受、持守、读诵这部经，他所得的功德，与我供养诸佛的功德相比，我的功德百分不及他的功德之一，千万亿分之一，乃至用计算、譬喻都不能相比。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:57.234Z"
+  },
+  {
+    "_id": "jingang-0107::plain",
+    "chunk_id": "jingang-0107",
+    "style": "plain",
+    "text": "“如果还有人在未来的末法时代，能够领受、奉行、读诵这部经，他所获得的功德，相比之下，我供养诸佛的功德连百分之一都不到，甚至千万亿分之一也不到；无论用数字计算，还是用譬喻说明，都无法相比。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:54.977Z"
+  },
+  {
+    "_id": "jingang-0108::gloss",
+    "chunk_id": "jingang-0108",
+    "style": "gloss",
+    "text": "“须菩提！如果有善男子、善女人，在未来佛法衰微的时代，能够领受奉行、阅读背诵这部经，他们所得的功德，我若完整说出，或许有人听后，内心就会狂乱，疑惑不定，难以相信。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:38.429Z"
+  },
+  {
+    "_id": "jingang-0108::literal",
+    "chunk_id": "jingang-0108",
+    "style": "literal",
+    "text": "“须菩提！如果善男子、善女人在后来的末法时代，有人受持、读诵这部经，他们所得的功德，我如果详细说出来，或许有人听了，心就会狂乱，疑惑不信。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:58.401Z"
+  },
+  {
+    "_id": "jingang-0108::plain",
+    "chunk_id": "jingang-0108",
+    "style": "plain",
+    "text": "“须菩提！在未来末法时代，如果有善男子、善女人接受、奉行并读诵这部经，他们所得的功德，我若完整地说出来，或许有人听了，心里就会狂乱，疑惑不信。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:54.257Z"
+  },
+  {
+    "_id": "jingang-0109::gloss",
+    "chunk_id": "jingang-0109",
+    "style": "gloss",
+    "text": "“须菩提！你应当知道，这部经的义理不可思议（超越思量），所得的果报也不可思议。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:39.968Z"
+  },
+  {
+    "_id": "jingang-0109::literal",
+    "chunk_id": "jingang-0109",
+    "style": "literal",
+    "text": "“须菩提！应当知道，这部经的义理不可思议，果报也不可思议。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:58.876Z"
+  },
+  {
+    "_id": "jingang-0109::plain",
+    "chunk_id": "jingang-0109",
+    "style": "plain",
+    "text": "“须菩提！你应当知道，这部经的义理不可思议，由此所得的果报也不可思议。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:55.194Z"
+  },
+  {
+    "_id": "jingang-0110::gloss",
+    "chunk_id": "jingang-0110",
+    "style": "gloss",
+    "text": "这时，须菩提对佛说：“世尊！善男子、善女人发起追求无上正等正觉的心（立志成佛），应当怎样安住此心？又该怎样降伏心中的妄念？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:42.174Z"
+  },
+  {
+    "_id": "jingang-0110::literal",
+    "chunk_id": "jingang-0110",
+    "style": "literal",
+    "text": "这时，须菩提对佛说：“世尊！善男子、善女人发起无上正等正觉之心，应当怎样安住？怎样降伏自己的心？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:59.559Z"
+  },
+  {
+    "_id": "jingang-0110::plain",
+    "chunk_id": "jingang-0110",
+    "style": "plain",
+    "text": "这时，须菩提对佛说：“世尊！善男子、善女人发心求无上正等正觉，应当怎样安住自己的心？又该怎样降伏妄念？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:55.723Z"
+  },
+  {
+    "_id": "jingang-0111::gloss",
+    "chunk_id": "jingang-0111",
+    "style": "gloss",
+    "text": "佛告诉须菩提：“善男子、善女人发愿求取无上正等正觉（最高圆满觉悟），应当生起这样的心：”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:48.342Z"
+  },
+  {
+    "_id": "jingang-0111::literal",
+    "chunk_id": "jingang-0111",
+    "style": "literal",
+    "text": "佛告诉须菩提：“发起无上正等正觉之心的善男子、善女人，应当生起这样的心：”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:58:59.496Z"
+  },
+  {
+    "_id": "jingang-0111::plain",
+    "chunk_id": "jingang-0111",
+    "style": "plain",
+    "text": "佛告诉须菩提：“立志求取无上正等正觉的善男子、善女人，应当生起这样的心：”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:56.319Z"
+  },
+  {
+    "_id": "jingang-0112::gloss",
+    "chunk_id": "jingang-0112",
+    "style": "gloss",
+    "text": "“我应当使一切众生得到解脱（脱离生死烦恼）。即使使一切众生都得到解脱，也不认为实有一个众生被我度脱。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:49.746Z"
+  },
+  {
+    "_id": "jingang-0112::literal",
+    "chunk_id": "jingang-0112",
+    "style": "literal",
+    "text": "“‘我应当使一切众生灭度。使一切众生灭度以后，却没有一个众生实际上被灭度。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:01.414Z"
+  },
+  {
+    "_id": "jingang-0112::plain",
+    "chunk_id": "jingang-0112",
+    "style": "plain",
+    "text": "“我应当使一切众生得到解脱。使一切众生得到解脱以后，其实并没有一个众生真正得到解脱。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:00.302Z"
+  },
+  {
+    "_id": "jingang-0113::gloss",
+    "chunk_id": "jingang-0113",
+    "style": "gloss",
+    "text": "“为什么呢？须菩提！如果菩萨执着于我相、人相、众生相、寿者相（都指对自他的执着），那就不是真正的菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:49.888Z"
+  },
+  {
+    "_id": "jingang-0113::literal",
+    "chunk_id": "jingang-0113",
+    "style": "literal",
+    "text": "“为什么呢？须菩提！如果菩萨有我相、人相、众生相、寿者相，就不是菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:01.183Z"
+  },
+  {
+    "_id": "jingang-0113::plain",
+    "chunk_id": "jingang-0113",
+    "style": "plain",
+    "text": "“为什么呢？须菩提！如果菩萨执着于我相、人相、众生相、寿者相，那就不是真正的菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:00.318Z"
+  },
+  {
+    "_id": "jingang-0114::gloss",
+    "chunk_id": "jingang-0114",
+    "style": "gloss",
+    "text": "“为什么呢？须菩提！实际上，并没有一个固定不变的主体，能够发起追求无上正等正觉的心（即成佛之心）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:49.966Z"
+  },
+  {
+    "_id": "jingang-0114::literal",
+    "chunk_id": "jingang-0114",
+    "style": "literal",
+    "text": "“为什么呢？须菩提！实在没有一种法，能够发起无上正等正觉之心。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:02.667Z"
+  },
+  {
+    "_id": "jingang-0114::plain",
+    "chunk_id": "jingang-0114",
+    "style": "plain",
+    "text": "“为什么呢？须菩提！实际上，并没有一个真实存在的主体能够发起求取无上正等正觉的心。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:00.169Z"
+  },
+  {
+    "_id": "jingang-0115::gloss",
+    "chunk_id": "jingang-0115",
+    "style": "gloss",
+    "text": "“须菩提！你怎么认为？如来在燃灯佛那里，是否得到过一种叫作无上正等正觉的法（固定不变的法）呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:51.339Z"
+  },
+  {
+    "_id": "jingang-0115::literal",
+    "chunk_id": "jingang-0115",
+    "style": "literal",
+    "text": "“须菩提！你的意思怎样？如来在燃灯佛那里，有某种法可以证得无上正等正觉吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:03.093Z"
+  },
+  {
+    "_id": "jingang-0115::plain",
+    "chunk_id": "jingang-0115",
+    "style": "plain",
+    "text": "“须菩提！你怎么想？如来在燃灯佛那里，是否得到过某种可以成就无上正等正觉的法？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:01:59.919Z"
+  },
+  {
+    "_id": "jingang-0116::gloss",
+    "chunk_id": "jingang-0116",
+    "style": "gloss",
+    "text": "“不是的，世尊！依我对佛所说义理的理解，佛在燃灯佛那里，并没有凭借某种固定之法而证得无上正等正觉（最高的觉悟）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:53.921Z"
+  },
+  {
+    "_id": "jingang-0116::literal",
+    "chunk_id": "jingang-0116",
+    "style": "literal",
+    "text": "“不是的，世尊！依我对佛所说义理的理解，佛在燃灯佛那里，并没有某种法可以得到无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:04.923Z"
+  },
+  {
+    "_id": "jingang-0116::plain",
+    "chunk_id": "jingang-0116",
+    "style": "plain",
+    "text": "“没有，世尊！依我对佛所说之意的理解，佛在燃灯佛那里，并没有得到任何可以成就无上正等正觉的法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:00.376Z"
+  },
+  {
+    "_id": "jingang-0117::gloss",
+    "chunk_id": "jingang-0117",
+    "style": "gloss",
+    "text": "佛说：“正是这样，正是这样！须菩提！实在没有一种固定不变的法（可执取的实体），能让如来证得无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:59.253Z"
+  },
+  {
+    "_id": "jingang-0117::literal",
+    "chunk_id": "jingang-0117",
+    "style": "literal",
+    "text": "佛说：“是这样，是这样！须菩提！实在没有任何法，使如来得到无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:04.235Z"
+  },
+  {
+    "_id": "jingang-0117::plain",
+    "chunk_id": "jingang-0117",
+    "style": "plain",
+    "text": "佛说：“正是这样，正是这样！须菩提！实际上，并没有一种固定的法，能使如来证得无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:00.542Z"
+  },
+  {
+    "_id": "jingang-0118::gloss",
+    "chunk_id": "jingang-0118",
+    "style": "gloss",
+    "text": "“须菩提！如果真有某种固定之法，能使如来证得无上正等正觉，那么燃灯佛就不会为我授记（预言将来成佛）说：‘你来世将会成佛，名号为释迦牟尼。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:01.922Z"
+  },
+  {
+    "_id": "jingang-0118::literal",
+    "chunk_id": "jingang-0118",
+    "style": "literal",
+    "text": "“须菩提！如果有一种法，如来依此证得无上正等正觉，那么燃灯佛就不会给我授记：‘你在来世将得以成佛，名号为释迦牟尼。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:05.940Z"
+  },
+  {
+    "_id": "jingang-0118::plain",
+    "chunk_id": "jingang-0118",
+    "style": "plain",
+    "text": "“须菩提！如果真有一种法，能使如来证得无上正等正觉，那么燃灯佛就不会为我授记说：‘你来世将会成佛，名号为释迦牟尼。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:04.482Z"
+  },
+  {
+    "_id": "jingang-0119::gloss",
+    "chunk_id": "jingang-0119",
+    "style": "gloss",
+    "text": "“正因为实际上并没有一个固定之法，可以证得无上正等正觉，所以燃灯佛才为我授记（预言将来成佛），这样说道：‘你来世将会成佛，名号叫释迦牟尼。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:02.211Z"
+  },
+  {
+    "_id": "jingang-0119::literal",
+    "chunk_id": "jingang-0119",
+    "style": "literal",
+    "text": "“因为实际上没有任何法可以证得无上正等正觉，所以燃灯佛给我授记，这样说道：‘你在来世应当成佛，名号为释迦牟尼。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:06.202Z"
+  },
+  {
+    "_id": "jingang-0119::plain",
+    "chunk_id": "jingang-0119",
+    "style": "plain",
+    "text": "“正因为实际上并没有一种法可以使人证得无上正等正觉，所以燃灯佛才为我授记，说：‘你来世将会成佛，名号叫释迦牟尼。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:05.330Z"
+  },
+  {
+    "_id": "jingang-0120::gloss",
+    "chunk_id": "jingang-0120",
+    "style": "gloss",
+    "text": "“为什么呢？所谓如来，就是一切事物的真实本性（本来如此之义）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:01.247Z"
+  },
+  {
+    "_id": "jingang-0120::literal",
+    "chunk_id": "jingang-0120",
+    "style": "literal",
+    "text": "“为什么呢？所谓如来，就是一切法如实的含义。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:07.670Z"
+  },
+  {
+    "_id": "jingang-0120::plain",
+    "chunk_id": "jingang-0120",
+    "style": "plain",
+    "text": "“为什么呢？所谓如来，就是一切事物真实本来的样子。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:04.660Z"
+  },
+  {
+    "_id": "jingang-0121::gloss",
+    "chunk_id": "jingang-0121",
+    "style": "gloss",
+    "text": "“如果有人说：‘如来证得了无上正等正觉’，须菩提！其实并没有某种固定实法（真实不变之法），可说是佛所证得的无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:03.046Z"
+  },
+  {
+    "_id": "jingang-0121::literal",
+    "chunk_id": "jingang-0121",
+    "style": "literal",
+    "text": "“如果有人说‘如来证得无上正等正觉’，须菩提！实在没有一种法，是佛所证得的无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:07.631Z"
+  },
+  {
+    "_id": "jingang-0121::plain",
+    "chunk_id": "jingang-0121",
+    "style": "plain",
+    "text": "“如果有人说‘如来证得了无上正等正觉’，须菩提！其实并没有某种法，可以让佛证得无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:04.858Z"
+  },
+  {
+    "_id": "jingang-0122::gloss",
+    "chunk_id": "jingang-0122",
+    "style": "gloss",
+    "text": "“须菩提！如来所得的无上正等正觉，其中既非实有，也非虚无。因此，如来说：‘一切事物和道理，都是佛法（皆可显明觉悟之理）。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:04:59.845Z"
+  },
+  {
+    "_id": "jingang-0122::literal",
+    "chunk_id": "jingang-0122",
+    "style": "literal",
+    "text": "“须菩提！如来所得的无上正等正觉，在这之中既不是实有，也不是虚无，所以如来说：‘一切法都是佛法。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:08.695Z"
+  },
+  {
+    "_id": "jingang-0122::plain",
+    "chunk_id": "jingang-0122",
+    "style": "plain",
+    "text": "“须菩提！如来所得的无上正等正觉，其中既不是实有，也不是虚无。因此，如来说：‘一切法都是佛法。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:04.638Z"
+  },
+  {
+    "_id": "jingang-0123::gloss",
+    "chunk_id": "jingang-0123",
+    "style": "gloss",
+    "text": "“须菩提！所谓一切法，并没有固定不变的自性（不是真实不变），所以只是假名为一切法（随俗而立名）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:03.031Z"
+  },
+  {
+    "_id": "jingang-0123::literal",
+    "chunk_id": "jingang-0123",
+    "style": "literal",
+    "text": "“须菩提！所说的一切法，也就不是一切法，所以称为一切法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:09.007Z"
+  },
+  {
+    "_id": "jingang-0123::plain",
+    "chunk_id": "jingang-0123",
+    "style": "plain",
+    "text": "“须菩提！所说的一切法，并不是实有不变的一切法，所以才称为一切法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:05.277Z"
+  },
+  {
+    "_id": "jingang-0124::gloss",
+    "chunk_id": "jingang-0124",
+    "style": "gloss",
+    "text": "“须菩提！譬如一个人的身体高大。”须菩提说：“世尊！如来所说的身体高大，其实并非实有不变的大身（不执着于形体），只是称为大身。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:04.528Z"
+  },
+  {
+    "_id": "jingang-0124::literal",
+    "chunk_id": "jingang-0124",
+    "style": "literal",
+    "text": "“须菩提！譬如人的身体高大。”须菩提说：“世尊！如来所说人的身体高大，也就是并非大身，因此名为大身。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:10.452Z"
+  },
+  {
+    "_id": "jingang-0124::plain",
+    "chunk_id": "jingang-0124",
+    "style": "plain",
+    "text": "“须菩提！譬如有人的身体高大。”须菩提说：“世尊！如来所说的身体高大，并不是真有一个高大的实体，只是称为大身。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:09.083Z"
+  },
+  {
+    "_id": "jingang-0125::gloss",
+    "chunk_id": "jingang-0125",
+    "style": "gloss",
+    "text": "“须菩提！菩萨也是如此。如果他说：‘我应当使无量众生获得解脱（脱离生死苦海）’，那就不能称为菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:05.637Z"
+  },
+  {
+    "_id": "jingang-0125::literal",
+    "chunk_id": "jingang-0125",
+    "style": "literal",
+    "text": "“须菩提！菩萨也是这样，如果说‘我应当使无量众生得到灭度’，那就不能称为菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:10.596Z"
+  },
+  {
+    "_id": "jingang-0125::plain",
+    "chunk_id": "jingang-0125",
+    "style": "plain",
+    "text": "“须菩提！菩萨也是这样。如果他说：‘我要使无量众生得到灭度。’那就不能称为菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:08.982Z"
+  },
+  {
+    "_id": "jingang-0126::gloss",
+    "chunk_id": "jingang-0126",
+    "style": "gloss",
+    "text": "“为什么呢？须菩提！实际上，并没有一种固定不变的法（事物或观念）可以称为菩萨。因此，佛说：‘一切法中，都没有我相、人相、众生相、寿者相（皆非真实不变）。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:07.006Z"
+  },
+  {
+    "_id": "jingang-0126::literal",
+    "chunk_id": "jingang-0126",
+    "style": "literal",
+    "text": "“为什么呢？须菩提！实在没有一种法名为菩萨。因此，佛说：‘一切法没有我相、没有人相、没有众生相、没有寿者相。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:12.059Z"
+  },
+  {
+    "_id": "jingang-0126::plain",
+    "chunk_id": "jingang-0126",
+    "style": "plain",
+    "text": "“为什么呢？须菩提！实际上，并没有一种固定的法可以称为菩萨。所以，佛说：‘一切法都没有我相、人相、众生相、寿者相。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:09.467Z"
+  },
+  {
+    "_id": "jingang-0127::gloss",
+    "chunk_id": "jingang-0127",
+    "style": "gloss",
+    "text": "“须菩提！如果菩萨这样说：‘我应当庄严佛土（使佛国清净圆满）’，那就不能称为菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:07.418Z"
+  },
+  {
+    "_id": "jingang-0127::literal",
+    "chunk_id": "jingang-0127",
+    "style": "literal",
+    "text": "“须菩提！如果菩萨说‘我应当庄严佛土’，这就不叫菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:11.909Z"
+  },
+  {
+    "_id": "jingang-0127::plain",
+    "chunk_id": "jingang-0127",
+    "style": "plain",
+    "text": "“须菩提！如果菩萨说：‘我应当庄严佛土’，那他就不能称为菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:10.489Z"
+  },
+  {
+    "_id": "jingang-0128::gloss",
+    "chunk_id": "jingang-0128",
+    "style": "gloss",
+    "text": "“为什么呢？如来所说的庄严佛土（建设清净佛国），其实并无实在的庄严可执着，只是称为庄严。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:08.373Z"
+  },
+  {
+    "_id": "jingang-0128::literal",
+    "chunk_id": "jingang-0128",
+    "style": "literal",
+    "text": "“为什么呢？如来所说的庄严佛土，并非庄严，只是名为庄严。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:13.472Z"
+  },
+  {
+    "_id": "jingang-0128::plain",
+    "chunk_id": "jingang-0128",
+    "style": "plain",
+    "text": "“为什么呢？如来所说的庄严佛土，并不是真有一个庄严佛土的行为，只是称为庄严。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:09.669Z"
+  },
+  {
+    "_id": "jingang-0129::gloss",
+    "chunk_id": "jingang-0129",
+    "style": "gloss",
+    "text": "“须菩提！如果菩萨通达了无我、无固定实体的法（万法缘起无自性），如来便称他是真正的菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:06.788Z"
+  },
+  {
+    "_id": "jingang-0129::literal",
+    "chunk_id": "jingang-0129",
+    "style": "literal",
+    "text": "“须菩提！如果菩萨通达无我、无法，如来说这才名为真正的菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:13.474Z"
+  },
+  {
+    "_id": "jingang-0129::plain",
+    "chunk_id": "jingang-0129",
+    "style": "plain",
+    "text": "“须菩提！如果菩萨通达没有自我和一切法的道理，如来就称他是真正的菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:09.402Z"
+  },
+  {
+    "_id": "jingang-0130::gloss",
+    "chunk_id": "jingang-0130",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？如来有肉眼（凡人的眼睛）吗？”“是的，世尊！如来有肉眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:07.947Z"
+  },
+  {
+    "_id": "jingang-0130::literal",
+    "chunk_id": "jingang-0130",
+    "style": "literal",
+    "text": "“须菩提！你的意思怎样？如来有肉眼吗？”“是的，世尊！如来有肉眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:15.433Z"
+  },
+  {
+    "_id": "jingang-0130::plain",
+    "chunk_id": "jingang-0130",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？如来有肉眼吗？”“是的，世尊！如来有肉眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:13.263Z"
+  },
+  {
+    "_id": "jingang-0131::gloss",
+    "chunk_id": "jingang-0131",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？如来有天眼吗（能见凡眼所不见）？”“是的，世尊！如来有天眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:09.570Z"
+  },
+  {
+    "_id": "jingang-0131::literal",
+    "chunk_id": "jingang-0131",
+    "style": "literal",
+    "text": "“须菩提！你认为怎么样？如来有天眼吗？”“是的，世尊！如来有天眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:15.387Z"
+  },
+  {
+    "_id": "jingang-0131::plain",
+    "chunk_id": "jingang-0131",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？如来有天眼吗？”“是的，世尊！如来有天眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:13.328Z"
+  },
+  {
+    "_id": "jingang-0132::gloss",
+    "chunk_id": "jingang-0132",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？如来有智慧之眼（照见空性的智慧）吗？”“是的，世尊！如来有智慧之眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:10.622Z"
+  },
+  {
+    "_id": "jingang-0132::literal",
+    "chunk_id": "jingang-0132",
+    "style": "literal",
+    "text": "“须菩提！你认为怎样？如来有智慧之眼吗？”“是的，世尊！如来有智慧之眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:16.654Z"
+  },
+  {
+    "_id": "jingang-0132::plain",
+    "chunk_id": "jingang-0132",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？如来有慧眼吗？”“是的，世尊！如来有慧眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:13.464Z"
+  },
+  {
+    "_id": "jingang-0133::gloss",
+    "chunk_id": "jingang-0133",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？如来有法眼吗（洞察诸法的智慧眼）？”“是的，世尊！如来有法眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:10.748Z"
+  },
+  {
+    "_id": "jingang-0133::literal",
+    "chunk_id": "jingang-0133",
+    "style": "literal",
+    "text": "“须菩提！你认为怎么样？如来有法眼吗？”“是的，世尊！如来有法眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:17.368Z"
+  },
+  {
+    "_id": "jingang-0133::plain",
+    "chunk_id": "jingang-0133",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？如来有法眼吗？”“是的，世尊！如来有法眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:13.666Z"
+  },
+  {
+    "_id": "jingang-0134::gloss",
+    "chunk_id": "jingang-0134",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？如来有佛眼（觉察一切的智慧）吗？”“是的，世尊！如来有佛眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:12.099Z"
+  },
+  {
+    "_id": "jingang-0134::literal",
+    "chunk_id": "jingang-0134",
+    "style": "literal",
+    "text": "“须菩提！你认为怎样？如来有佛眼吗？”“是的，世尊！如来有佛眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:18.249Z"
+  },
+  {
+    "_id": "jingang-0134::plain",
+    "chunk_id": "jingang-0134",
+    "style": "plain",
+    "text": "“须菩提，你认为怎么样？如来有佛眼吗？”“是的，世尊！如来有佛眼。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:14.581Z"
+  },
+  {
+    "_id": "jingang-0135::gloss",
+    "chunk_id": "jingang-0135",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？恒河里所有的沙，佛把它们称为沙吗？”“是的，世尊！如来把它们称为沙。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:13.430Z"
+  },
+  {
+    "_id": "jingang-0135::literal",
+    "chunk_id": "jingang-0135",
+    "style": "literal",
+    "text": "“须菩提！你认为怎样？恒河中所有的沙，佛说是沙吗？”“是的，世尊！如来说是沙。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:18.251Z"
+  },
+  {
+    "_id": "jingang-0135::plain",
+    "chunk_id": "jingang-0135",
+    "style": "plain",
+    "text": "“须菩提！你怎么认为？恒河里所有的沙，佛说它们是沙吗？”“是的，世尊！如来说它们是沙。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:14.669Z"
+  },
+  {
+    "_id": "jingang-0136::gloss",
+    "chunk_id": "jingang-0136",
+    "style": "gloss",
+    "text": "“须菩提！你认为怎样？如果像一条恒河中的沙粒那样多，每一粒沙又各代表一条恒河；而这些恒河中所有沙粒的总数，又各代表一个佛世界（佛所教化的世界），这样的佛世界多不多？”须菩提回答：“非常多，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:12.783Z"
+  },
+  {
+    "_id": "jingang-0136::literal",
+    "chunk_id": "jingang-0136",
+    "style": "literal",
+    "text": "“须菩提！你认为怎样？如同一条恒河中所有的沙，有与这些沙数相等的恒河，这所有恒河中的沙数那么多的佛世界，这样算多吗？”“非常多，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:22.609Z"
+  },
+  {
+    "_id": "jingang-0136::plain",
+    "chunk_id": "jingang-0136",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？如果像一条恒河中所有沙粒那样，每一粒沙都代表一条恒河，而这些恒河中所有沙粒的总数，又代表同样数量的佛世界，这样的佛世界多不多？”“非常多，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:18.146Z"
+  },
+  {
+    "_id": "jingang-0137::gloss",
+    "chunk_id": "jingang-0137",
+    "style": "gloss",
+    "text": "佛告诉须菩提：“那些国土中的一切众生，无论有多少种心念，如来全都知道。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:13.118Z"
+  },
+  {
+    "_id": "jingang-0137::literal",
+    "chunk_id": "jingang-0137",
+    "style": "literal",
+    "text": "佛告诉须菩提：“那么多国土中，所有众生的种种心念，如来全都知道。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:20.639Z"
+  },
+  {
+    "_id": "jingang-0137::plain",
+    "chunk_id": "jingang-0137",
+    "style": "plain",
+    "text": "佛告诉须菩提：“那些国土中，所有众生的种种心念，如来全都知道。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:17.335Z"
+  },
+  {
+    "_id": "jingang-0138::gloss",
+    "chunk_id": "jingang-0138",
+    "style": "gloss",
+    "text": "“为什么呢？如来所说的种种心，都不是真实不变的心（因缘和合而生），只是暂且称为心。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:14.077Z"
+  },
+  {
+    "_id": "jingang-0138::literal",
+    "chunk_id": "jingang-0138",
+    "style": "literal",
+    "text": "“为什么呢？如来说各种心，都不是心，只是称为心。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:22.726Z"
+  },
+  {
+    "_id": "jingang-0138::plain",
+    "chunk_id": "jingang-0138",
+    "style": "plain",
+    "text": "“为什么呢？如来说种种心，其实都不是真实不变的心，只是称为心。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:17.745Z"
+  },
+  {
+    "_id": "jingang-0139::gloss",
+    "chunk_id": "jingang-0139",
+    "style": "gloss",
+    "text": "“为什么呢？须菩提！过去的心不可执取（已经消逝），现在的心不可执取（刹那变化），未来的心不可执取（尚未到来）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:14.857Z"
+  },
+  {
+    "_id": "jingang-0139::literal",
+    "chunk_id": "jingang-0139",
+    "style": "literal",
+    "text": "“为什么呢？须菩提！过去的心不可得，现在的心不可得，未来的心不可得。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:22.545Z"
+  },
+  {
+    "_id": "jingang-0139::plain",
+    "chunk_id": "jingang-0139",
+    "style": "plain",
+    "text": "“为什么呢？须菩提！过去的心无法得到，现在的心无法得到，未来的心也无法得到。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:18.011Z"
+  },
+  {
+    "_id": "jingang-0140::gloss",
+    "chunk_id": "jingang-0140",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？如果有人拿装满三千大千世界（佛教所说的广大世界）的七宝（七种珍宝）来布施，这个人因此得到的福德多不多？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:16.400Z"
+  },
+  {
+    "_id": "jingang-0140::literal",
+    "chunk_id": "jingang-0140",
+    "style": "literal",
+    "text": "“须菩提！你认为怎样？如果有人用装满三千大千世界的七宝来作布施，这个人以这个因缘所得的福多不多？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:23.778Z"
+  },
+  {
+    "_id": "jingang-0140::plain",
+    "chunk_id": "jingang-0140",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？如果有人用装满三千大千世界的七宝来布施，他因此得到的福德多不多？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:19.971Z"
+  },
+  {
+    "_id": "jingang-0141::gloss",
+    "chunk_id": "jingang-0141",
+    "style": "gloss",
+    "text": "“是的，世尊！这个人因为这样的因缘，获得的福德非常多。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:16.203Z"
+  },
+  {
+    "_id": "jingang-0141::literal",
+    "chunk_id": "jingang-0141",
+    "style": "literal",
+    "text": "“是的，世尊！这个人以这样的因缘，所得的福德非常多。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:22.130Z"
+  },
+  {
+    "_id": "jingang-0141::plain",
+    "chunk_id": "jingang-0141",
+    "style": "plain",
+    "text": "“是的，世尊！这个人因为这样的因缘，得到的福报非常多。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:19.068Z"
+  },
+  {
+    "_id": "jingang-0142::gloss",
+    "chunk_id": "jingang-0142",
+    "style": "gloss",
+    "text": "“须菩提！如果福德是实有不变的，如来就不会说所得福德很多；正因为福德本无固定实体（因缘所生），如来才说所得福德很多。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:18.398Z"
+  },
+  {
+    "_id": "jingang-0142::literal",
+    "chunk_id": "jingang-0142",
+    "style": "literal",
+    "text": "“须菩提！如果福德是实有的，如来就不说所得福德多；因为福德并非实有，所以如来说所得福德多。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:25.496Z"
+  },
+  {
+    "_id": "jingang-0142::plain",
+    "chunk_id": "jingang-0142",
+    "style": "plain",
+    "text": "“须菩提！如果福德是真实存在的，如来就不会说所得的福德很多；正因为福德并无实在的自性，如来才说所得的福德很多。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:21.693Z"
+  },
+  {
+    "_id": "jingang-0143::gloss",
+    "chunk_id": "jingang-0143",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？可以从圆满的色身（佛的完美身相）来认识佛吗？”“不可以，世尊！不应当凭圆满的色身来认识如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:17.901Z"
+  },
+  {
+    "_id": "jingang-0143::literal",
+    "chunk_id": "jingang-0143",
+    "style": "literal",
+    "text": "“须菩提！你认为如何？可以凭圆满的色身见到佛吗？”“不可以，世尊！不应当凭圆满的色身见到如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:27.032Z"
+  },
+  {
+    "_id": "jingang-0143::plain",
+    "chunk_id": "jingang-0143",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？能从佛圆满的色身来认识佛吗？”“不能，世尊！不应当从圆满的色身来认识如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:22.291Z"
+  },
+  {
+    "_id": "jingang-0144::gloss",
+    "chunk_id": "jingang-0144",
+    "style": "gloss",
+    "text": "“为什么呢？如来所说的圆满的色身，并非实有不变的圆满色身（只是因缘所成），只是方便称为圆满的色身。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:20.529Z"
+  },
+  {
+    "_id": "jingang-0144::literal",
+    "chunk_id": "jingang-0144",
+    "style": "literal",
+    "text": "“为什么呢？如来说圆满的色身，也就不是圆满的色身，只是名为圆满的色身。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:27.030Z"
+  },
+  {
+    "_id": "jingang-0144::plain",
+    "chunk_id": "jingang-0144",
+    "style": "plain",
+    "text": "“为什么呢？如来所说的圆满的色身，并不是真实不变的圆满色身，只是称为圆满的色身。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:22.366Z"
+  },
+  {
+    "_id": "jingang-0145::gloss",
+    "chunk_id": "jingang-0145",
+    "style": "gloss",
+    "text": "“须菩提！你怎么看？可以凭各种圆满的相貌特征（佛的庄严妙相）来认识如来吗？”“不可以，世尊！不应凭各种圆满的相貌特征来认识如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:19.494Z"
+  },
+  {
+    "_id": "jingang-0145::literal",
+    "chunk_id": "jingang-0145",
+    "style": "literal",
+    "text": "“须菩提！你的意思怎样？可以凭圆满的各种相貌见到如来吗？”“不可以，世尊！不应当凭圆满的各种相貌见到如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:27.394Z"
+  },
+  {
+    "_id": "jingang-0145::plain",
+    "chunk_id": "jingang-0145",
+    "style": "plain",
+    "text": "“须菩提！你怎么看？可以从种种圆满的相貌上见到如来吗？”“不可以，世尊！不应当从种种圆满的相貌上见到如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:22.526Z"
+  },
+  {
+    "_id": "jingang-0146::gloss",
+    "chunk_id": "jingang-0146",
+    "style": "gloss",
+    "text": "“为什么呢？如来说各种相貌都圆满具足，其实并非真实的圆满具足（不应执着外相），只是名为‘各种相貌圆满具足’。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:20.343Z"
+  },
+  {
+    "_id": "jingang-0146::literal",
+    "chunk_id": "jingang-0146",
+    "style": "literal",
+    "text": "“为什么呢？如来说诸相具足，就不是具足，只是名为诸相具足。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:27.033Z"
+  },
+  {
+    "_id": "jingang-0146::plain",
+    "chunk_id": "jingang-0146",
+    "style": "plain",
+    "text": "“为什么呢？如来所说的诸相具足，并不是真正的具足，只是称为诸相具足。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:23.086Z"
+  },
+  {
+    "_id": "jingang-0147::gloss",
+    "chunk_id": "jingang-0147",
+    "style": "gloss",
+    "text": "“须菩提！你不要以为如来心里有这样的念头：‘我应当有所说法。’千万不要这样想。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:19.975Z"
+  },
+  {
+    "_id": "jingang-0147::literal",
+    "chunk_id": "jingang-0147",
+    "style": "literal",
+    "text": "“须菩提！你不要说如来生起这样的念头：‘我应当有所说法。’不要生起这样的念头。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:28.886Z"
+  },
+  {
+    "_id": "jingang-0147::plain",
+    "chunk_id": "jingang-0147",
+    "style": "plain",
+    "text": "“须菩提！你不要以为如来有这样的念头：‘我应当说某种法。’千万不要这样想。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:24.390Z"
+  },
+  {
+    "_id": "jingang-0148::gloss",
+    "chunk_id": "jingang-0148",
+    "style": "gloss",
+    "text": "“为什么呢？如果有人说‘如来确实说了某种固定的法（真理教法）’，这就是诽谤佛，因为他没有理解我所说的意思。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:21.916Z"
+  },
+  {
+    "_id": "jingang-0148::literal",
+    "chunk_id": "jingang-0148",
+    "style": "literal",
+    "text": "“为什么呢？如果有人说‘如来有所说法’，就是诽谤佛，因为他不能理解我所说的缘故。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:29.919Z"
+  },
+  {
+    "_id": "jingang-0148::plain",
+    "chunk_id": "jingang-0148",
+    "style": "plain",
+    "text": "“为什么呢？如果有人说‘如来有所说法’，那就是诽谤佛，因为他没有理解我所说的意思。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:26.429Z"
+  },
+  {
+    "_id": "jingang-0149::gloss",
+    "chunk_id": "jingang-0149",
+    "style": "gloss",
+    "text": "“须菩提！所谓说法，其实没有固定的法可以宣说（法不可执着），这才称为说法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:22.264Z"
+  },
+  {
+    "_id": "jingang-0149::literal",
+    "chunk_id": "jingang-0149",
+    "style": "literal",
+    "text": "“须菩提！所谓说法，并没有法可以说，只是名为说法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:31.747Z"
+  },
+  {
+    "_id": "jingang-0149::plain",
+    "chunk_id": "jingang-0149",
+    "style": "plain",
+    "text": "“须菩提！所谓说法，其实没有什么法可以说，只是名为说法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:26.464Z"
+  },
+  {
+    "_id": "jingang-0150::gloss",
+    "chunk_id": "jingang-0150",
+    "style": "gloss",
+    "text": "这时，具足智慧的须菩提（“慧命”是尊称）对佛说：“世尊！未来世会不会有众生，听到这样的教法后生起信心呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:23.210Z"
+  },
+  {
+    "_id": "jingang-0150::literal",
+    "chunk_id": "jingang-0150",
+    "style": "literal",
+    "text": "这时，具慧命的须菩提对佛说：“世尊！是否有众生在未来世，听到宣说这一法而生起信心呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:31.816Z"
+  },
+  {
+    "_id": "jingang-0150::plain",
+    "chunk_id": "jingang-0150",
+    "style": "plain",
+    "text": "这时，德高有智慧的须菩提对佛说：“世尊！未来会不会有众生听到这样的说法，就生起信心呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:26.768Z"
+  },
+  {
+    "_id": "jingang-0151::gloss",
+    "chunk_id": "jingang-0151",
+    "style": "gloss",
+    "text": "佛说：“须菩提！他们既不能说是实有的众生，也不能说不是众生。为什么呢？须菩提！所谓‘众生’，如来说并非实有不变的众生（只是因缘和合），只是方便称为‘众生’。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:24.764Z"
+  },
+  {
+    "_id": "jingang-0151::literal",
+    "chunk_id": "jingang-0151",
+    "style": "literal",
+    "text": "佛说：“须菩提！他们不是众生，也不是非众生。为什么呢？须菩提！所谓众生，如来说不是众生，只是名为众生。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:31.950Z"
+  },
+  {
+    "_id": "jingang-0151::plain",
+    "chunk_id": "jingang-0151",
+    "style": "plain",
+    "text": "佛说：“须菩提！他们既不能说是众生，也不能说不是众生。为什么呢？须菩提！所谓众生，如来说并非实有的众生，只是名为众生。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:29.010Z"
+  },
+  {
+    "_id": "jingang-0152::gloss",
+    "chunk_id": "jingang-0152",
+    "style": "gloss",
+    "text": "须菩提对佛说：“世尊！佛证得无上正等正觉，其实是无所得吗（没有实法可得）？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:24.031Z"
+  },
+  {
+    "_id": "jingang-0152::literal",
+    "chunk_id": "jingang-0152",
+    "style": "literal",
+    "text": "须菩提对佛说：“世尊！佛证得无上正等正觉，是无所得吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:31.864Z"
+  },
+  {
+    "_id": "jingang-0152::plain",
+    "chunk_id": "jingang-0152",
+    "style": "plain",
+    "text": "须菩提对佛说：“世尊！佛证得无上正等正觉，其实是什么也没有得到吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:27.798Z"
+  },
+  {
+    "_id": "jingang-0153::gloss",
+    "chunk_id": "jingang-0153",
+    "style": "gloss",
+    "text": "“正是这样，正是这样！须菩提！我对于无上正等正觉，乃至连丝毫可以得到的法（固定实体）都没有，这才称为无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:24.547Z"
+  },
+  {
+    "_id": "jingang-0153::literal",
+    "chunk_id": "jingang-0153",
+    "style": "literal",
+    "text": "“正是这样，正是这样！须菩提！我对于无上正等正觉，乃至没有少许法可以获得，这就名为无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:33.254Z"
+  },
+  {
+    "_id": "jingang-0153::plain",
+    "chunk_id": "jingang-0153",
+    "style": "plain",
+    "text": "“正是这样，正是这样！须菩提！我对于无上正等正觉，连一丝一毫的法也未曾得到，所以称为无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:29.031Z"
+  },
+  {
+    "_id": "jingang-0154::gloss",
+    "chunk_id": "jingang-0154",
+    "style": "gloss",
+    "text": "“再者，须菩提！这种觉悟之法平等无差别，没有高低之分，因此称为无上正等正觉；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:25.705Z"
+  },
+  {
+    "_id": "jingang-0154::literal",
+    "chunk_id": "jingang-0154",
+    "style": "literal",
+    "text": "“再者，须菩提！这法平等，没有高下，这就叫作无上正等正觉；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:34.678Z"
+  },
+  {
+    "_id": "jingang-0154::plain",
+    "chunk_id": "jingang-0154",
+    "style": "plain",
+    "text": "“再者，须菩提！这种法平等无差别，没有高低之分，所以称为无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:30.530Z"
+  },
+  {
+    "_id": "jingang-0155::gloss",
+    "chunk_id": "jingang-0155",
+    "style": "gloss",
+    "text": "“因为不执着我相、人相、众生相、寿者相（四种分别执着），修行一切善法，就能证得无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:27.725Z"
+  },
+  {
+    "_id": "jingang-0155::literal",
+    "chunk_id": "jingang-0155",
+    "style": "literal",
+    "text": "“因为没有我相、没有人相、没有众生相、没有寿者相，修行一切善法，就能证得无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:36.357Z"
+  },
+  {
+    "_id": "jingang-0155::plain",
+    "chunk_id": "jingang-0155",
+    "style": "plain",
+    "text": "“不执着于我相、人相、众生相、寿者相，修行一切善法，就能证得无上正等正觉。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:30.860Z"
+  },
+  {
+    "_id": "jingang-0156::gloss",
+    "chunk_id": "jingang-0156",
+    "style": "gloss",
+    "text": "“须菩提！所谓善法，如来说并非固定不变、实有自性的善法（不可执着为实体），只是名为善法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:27.028Z"
+  },
+  {
+    "_id": "jingang-0156::literal",
+    "chunk_id": "jingang-0156",
+    "style": "literal",
+    "text": "“须菩提！所说的善法，如来说并非善法，只是名为善法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:38.253Z"
+  },
+  {
+    "_id": "jingang-0156::plain",
+    "chunk_id": "jingang-0156",
+    "style": "plain",
+    "text": "“须菩提！所谓善法，如来说它并非固定不变的善法，只是称为善法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:30.798Z"
+  },
+  {
+    "_id": "jingang-0157::gloss",
+    "chunk_id": "jingang-0157",
+    "style": "gloss",
+    "text": "“须菩提！假如有人把三千大千世界中所有须弥山（佛教中的最高山）那样多的七宝，聚集起来用于布施；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:28.509Z"
+  },
+  {
+    "_id": "jingang-0157::literal",
+    "chunk_id": "jingang-0157",
+    "style": "literal",
+    "text": "“须菩提！如果把三千大千世界中所有的须弥山王那样大的七宝堆聚起来，有人拿来布施；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:36.839Z"
+  },
+  {
+    "_id": "jingang-0157::plain",
+    "chunk_id": "jingang-0157",
+    "style": "plain",
+    "text": "“须菩提！假如有人把三千大千世界中所有须弥山那样多的七宝堆积起来，用来布施；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:31.994Z"
+  },
+  {
+    "_id": "jingang-0158::gloss",
+    "chunk_id": "jingang-0158",
+    "style": "gloss",
+    "text": "“如果有人对这部《智慧到彼岸经》，哪怕只是其中的四句偈，也能信受奉行、读诵，并为他人讲说，那么前面布施所得的福德，与此相比，百分不及一，百千万亿分也不及一，甚至用数字计算、用譬喻说明，都无法相比。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:30.518Z"
+  },
+  {
+    "_id": "jingang-0158::literal",
+    "chunk_id": "jingang-0158",
+    "style": "literal",
+    "text": "“如果有人对这部《智慧到彼岸经》，乃至其中的四句偈等，领受奉持、阅读诵念、为他人讲说，那么前述福德的百分之一也比不上它，乃至百千万亿分之一，甚至用计算和比喻都不能相比。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:36.901Z"
+  },
+  {
+    "_id": "jingang-0158::plain",
+    "chunk_id": "jingang-0158",
+    "style": "plain",
+    "text": "“如果有人受持、读诵这部《智慧到彼岸经》，哪怕只是其中的四句偈，并为他人讲说，那么前面所说的福德，与此相比，百分之一也不到，乃至百千万亿分之一也不到，甚至无法用数字计算，也无法用譬喻来形容。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:34.476Z"
+  },
+  {
+    "_id": "jingang-0159::gloss",
+    "chunk_id": "jingang-0159",
+    "style": "gloss",
+    "text": "“须菩提！你认为怎么样？你们不要以为如来心里有这样的念头：‘我应当救度众生（使其脱离苦海）。’须菩提！不要这样想。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:29.449Z"
+  },
+  {
+    "_id": "jingang-0159::literal",
+    "chunk_id": "jingang-0159",
+    "style": "literal",
+    "text": "“须菩提！你认为如何？你们不要说如来有这样的念头：‘我应当度众生。’须菩提！不要有这样的念头。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:38.255Z"
+  },
+  {
+    "_id": "jingang-0159::plain",
+    "chunk_id": "jingang-0159",
+    "style": "plain",
+    "text": "“须菩提！你怎么想？你们不要以为如来心里有这样的念头：‘我应当度化众生。’须菩提！不要这样想。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:33.491Z"
+  },
+  {
+    "_id": "jingang-0160::gloss",
+    "chunk_id": "jingang-0160",
+    "style": "gloss",
+    "text": "“为什么呢？实际上，并没有任何众生是如来所度化的。倘若如来认为有众生可度化，那就有了我相、人相、众生相、寿者相（四种虚妄执着）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:29.777Z"
+  },
+  {
+    "_id": "jingang-0160::literal",
+    "chunk_id": "jingang-0160",
+    "style": "literal",
+    "text": "“为什么呢？实在没有众生是如来所度的；如果有众生是如来所度的，如来就有我相、人相、众生相、寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:39.514Z"
+  },
+  {
+    "_id": "jingang-0160::plain",
+    "chunk_id": "jingang-0160",
+    "style": "plain",
+    "text": "“为什么呢？实际上，并没有任何众生是由如来度化的。如果如来度化了某个众生，如来就会有我相、人相、众生相、寿者相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:35.295Z"
+  },
+  {
+    "_id": "jingang-0161::gloss",
+    "chunk_id": "jingang-0161",
+    "style": "gloss",
+    "text": "“须菩提！如来所说的‘有我’，其实并没有真实的我，而凡夫（未悟之人）却认为有一个真实的我。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:30.806Z"
+  },
+  {
+    "_id": "jingang-0161::literal",
+    "chunk_id": "jingang-0161",
+    "style": "literal",
+    "text": "“须菩提！如来说有我，其实并不是有我，而凡夫之人却认为有我。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:40.861Z"
+  },
+  {
+    "_id": "jingang-0161::plain",
+    "chunk_id": "jingang-0161",
+    "style": "plain",
+    "text": "“须菩提！如来所说的‘有我’，其实并没有一个真实的我，只是凡夫认为有一个真实的我。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:35.157Z"
+  },
+  {
+    "_id": "jingang-0162::gloss",
+    "chunk_id": "jingang-0162",
+    "style": "gloss",
+    "text": "“须菩提！所谓凡夫，如来说并非有一个真实不变的凡夫（只是随俗假称）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:31.600Z"
+  },
+  {
+    "_id": "jingang-0162::literal",
+    "chunk_id": "jingang-0162",
+    "style": "literal",
+    "text": "“须菩提！所谓凡夫，如来说并非凡夫。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:40.747Z"
+  },
+  {
+    "_id": "jingang-0162::plain",
+    "chunk_id": "jingang-0162",
+    "style": "plain",
+    "text": "“须菩提！所谓凡夫，如来说并非真正的凡夫。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:35.109Z"
+  },
+  {
+    "_id": "jingang-0163::gloss",
+    "chunk_id": "jingang-0163",
+    "style": "gloss",
+    "text": "“须菩提！你认为怎样？可以凭三十二种庄严相貌（佛身的特征）来识别如来吗？”须菩提回答：“可以，可以！可以凭三十二种庄严相貌来识别如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:33.208Z"
+  },
+  {
+    "_id": "jingang-0163::literal",
+    "chunk_id": "jingang-0163",
+    "style": "literal",
+    "text": "“须菩提！你的意思怎样？可以凭三十二种相貌观察如来吗？”须菩提说：“是的，是的！可以凭三十二种相貌观察如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:42.218Z"
+  },
+  {
+    "_id": "jingang-0163::plain",
+    "chunk_id": "jingang-0163",
+    "style": "plain",
+    "text": "“须菩提！你认为怎么样？可以凭三十二种相貌特征来认识如来吗？”须菩提回答：“可以，可以！可以凭三十二种相貌特征来认识如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:36.687Z"
+  },
+  {
+    "_id": "jingang-0164::gloss",
+    "chunk_id": "jingang-0164",
+    "style": "gloss",
+    "text": "佛说：“须菩提！如果凭三十二种庄严相貌（佛身的特征）来识别如来，那么转轮圣王（具有同样相貌的圣王）也就是如来了。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:33.605Z"
+  },
+  {
+    "_id": "jingang-0164::literal",
+    "chunk_id": "jingang-0164",
+    "style": "literal",
+    "text": "佛说：“须菩提！如果凭三十二相观如来，那么转轮圣王就是如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:42.921Z"
+  },
+  {
+    "_id": "jingang-0164::plain",
+    "chunk_id": "jingang-0164",
+    "style": "plain",
+    "text": "佛说：“须菩提！如果可以凭三十二种相貌特征来识别如来，那么转轮圣王也就是如来了。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:38.272Z"
+  },
+  {
+    "_id": "jingang-0165::gloss",
+    "chunk_id": "jingang-0165",
+    "style": "gloss",
+    "text": "须菩提对佛说：“世尊！依我对佛所说义理的理解，不应当凭三十二种庄严相貌（佛身的特征）来认识如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:33.529Z"
+  },
+  {
+    "_id": "jingang-0165::literal",
+    "chunk_id": "jingang-0165",
+    "style": "literal",
+    "text": "须菩提对佛说：“世尊！按照我对佛所说义理的理解，不应当以三十二相来观如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:42.723Z"
+  },
+  {
+    "_id": "jingang-0165::plain",
+    "chunk_id": "jingang-0165",
+    "style": "plain",
+    "text": "须菩提对佛说：“世尊！依我对佛所说义理的理解，不应当凭三十二种相好来认识如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:39.081Z"
+  },
+  {
+    "_id": "jingang-0166::gloss",
+    "chunk_id": "jingang-0166",
+    "style": "gloss",
+    "text": "这时，世尊说了一首偈颂（佛经中的韵文）：",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:34.638Z"
+  },
+  {
+    "_id": "jingang-0166::literal",
+    "chunk_id": "jingang-0166",
+    "style": "literal",
+    "text": "这时，世尊便说偈语道：",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:44.256Z"
+  },
+  {
+    "_id": "jingang-0166::plain",
+    "chunk_id": "jingang-0166",
+    "style": "plain",
+    "text": "这时，世尊说了一首偈语：",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:39.439Z"
+  },
+  {
+    "_id": "jingang-0167::gloss",
+    "chunk_id": "jingang-0167",
+    "style": "gloss",
+    "text": "“如果凭外形见我，凭声音寻求我，这个人走的是邪道（执着外在表象），不能真正见到如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:35.673Z"
+  },
+  {
+    "_id": "jingang-0167::literal",
+    "chunk_id": "jingang-0167",
+    "style": "literal",
+    "text": "“如果凭外形见我，凭声音寻求我，这人走的是邪道，不能见到如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:45.265Z"
+  },
+  {
+    "_id": "jingang-0167::plain",
+    "chunk_id": "jingang-0167",
+    "style": "plain",
+    "text": "“如果凭外形见我，凭声音寻求我，这个人走的就是邪道，不能见到如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:39.697Z"
+  },
+  {
+    "_id": "jingang-0168::gloss",
+    "chunk_id": "jingang-0168",
+    "style": "gloss",
+    "text": "“须菩提！你如果这样想：‘如来不是凭借圆满的形相（指佛的庄严相貌），才证得无上正等正觉。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:35.726Z"
+  },
+  {
+    "_id": "jingang-0168::literal",
+    "chunk_id": "jingang-0168",
+    "style": "literal",
+    "text": "“须菩提！你若生起这样的念头：‘如来不是因为具足圆满之相，而证得无上正等正觉。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:54.078Z"
+  },
+  {
+    "_id": "jingang-0168::plain",
+    "chunk_id": "jingang-0168",
+    "style": "plain",
+    "text": "“须菩提！如果你这样想：‘如来不是因为具备圆满的相貌，才证得无上正等正觉。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:40.509Z"
+  },
+  {
+    "_id": "jingang-0169::gloss",
+    "chunk_id": "jingang-0169",
+    "style": "gloss",
+    "text": "“须菩提！不要这样想：‘如来不是凭圆满的身相（佛的种种妙相），证得无上正等正觉的。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:37.025Z"
+  },
+  {
+    "_id": "jingang-0169::literal",
+    "chunk_id": "jingang-0169",
+    "style": "literal",
+    "text": "“须菩提！不要这样想：‘如来不是因为具有圆满相貌，而证得无上正等正觉。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:55.355Z"
+  },
+  {
+    "_id": "jingang-0169::plain",
+    "chunk_id": "jingang-0169",
+    "style": "plain",
+    "text": "“须菩提！不要这样想：‘如来不是凭圆满的身相，证得无上正等正觉的。’”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:41.261Z"
+  },
+  {
+    "_id": "jingang-0170::gloss",
+    "chunk_id": "jingang-0170",
+    "style": "gloss",
+    "text": "“须菩提！你若这样想：‘发心追求无上正等正觉的人，主张一切法都是断灭的（彻底消失、不复存在）。’千万不要这样想。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:37.414Z"
+  },
+  {
+    "_id": "jingang-0170::literal",
+    "chunk_id": "jingang-0170",
+    "style": "literal",
+    "text": "“须菩提！你如果这样想：‘发心求无上正等正觉的人，宣说一切法是断灭之相。’不要这样想。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:55.198Z"
+  },
+  {
+    "_id": "jingang-0170::plain",
+    "chunk_id": "jingang-0170",
+    "style": "plain",
+    "text": "“须菩提！你如果认为：‘立志求取无上正等正觉的人，主张一切事物最终都会断绝消灭。’千万不要这样想。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:42.252Z"
+  },
+  {
+    "_id": "jingang-0171::gloss",
+    "chunk_id": "jingang-0171",
+    "style": "gloss",
+    "text": "“为什么呢？发起求取无上正等正觉之心的人，对于一切法（万事万物），不会主张断灭相（认为一切彻底虚无）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:37.719Z"
+  },
+  {
+    "_id": "jingang-0171::literal",
+    "chunk_id": "jingang-0171",
+    "style": "literal",
+    "text": "“为什么呢？发无上正等正觉心的人，对于一切法，不说断灭之相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:55.667Z"
+  },
+  {
+    "_id": "jingang-0171::plain",
+    "chunk_id": "jingang-0171",
+    "style": "plain",
+    "text": "“为什么呢？发心求无上正等正觉的人，不会认为一切法都是断灭的。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:42.852Z"
+  },
+  {
+    "_id": "jingang-0172::gloss",
+    "chunk_id": "jingang-0172",
+    "style": "gloss",
+    "text": "“须菩提！如果有菩萨用装满恒河沙数般无量世界的七宝（七种珍宝）来布施；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:38.546Z"
+  },
+  {
+    "_id": "jingang-0172::literal",
+    "chunk_id": "jingang-0172",
+    "style": "literal",
+    "text": "“须菩提！如果菩萨用装满恒河沙数那么多世界的七宝来布施；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:57.062Z"
+  },
+  {
+    "_id": "jingang-0172::plain",
+    "chunk_id": "jingang-0172",
+    "style": "plain",
+    "text": "“须菩提！如果有菩萨用装满恒河沙数那么多世界的七宝来布施；”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:50.924Z"
+  },
+  {
+    "_id": "jingang-0173::gloss",
+    "chunk_id": "jingang-0173",
+    "style": "gloss",
+    "text": "“如果又有人明白一切事物都没有固定不变的自我，并由此安住于无生法忍（确认诸法本来不生），那么这位菩萨所得的功德，胜过前面那位菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:39.802Z"
+  },
+  {
+    "_id": "jingang-0173::literal",
+    "chunk_id": "jingang-0173",
+    "style": "literal",
+    "text": "“如果又有人知道一切法无我，成就了忍，这位菩萨胜过前面那位菩萨所得的功德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:57.946Z"
+  },
+  {
+    "_id": "jingang-0173::plain",
+    "chunk_id": "jingang-0173",
+    "style": "plain",
+    "text": "“如果又有人明白一切事物都没有独立不变的自我，并由此达到安忍，那么这位菩萨所得的功德，胜过前面那位菩萨。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:51.141Z"
+  },
+  {
+    "_id": "jingang-0174::gloss",
+    "chunk_id": "jingang-0174",
+    "style": "gloss",
+    "text": "“须菩提！因为一切菩萨都不执取福德（不贪著福报）。”须菩提对佛说：“世尊！为什么说菩萨不执取福德呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:40.578Z"
+  },
+  {
+    "_id": "jingang-0174::literal",
+    "chunk_id": "jingang-0174",
+    "style": "literal",
+    "text": "“须菩提！因为诸菩萨不接受福德。”须菩提对佛说：“世尊！为什么菩萨不接受福德？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:59.166Z"
+  },
+  {
+    "_id": "jingang-0174::plain",
+    "chunk_id": "jingang-0174",
+    "style": "plain",
+    "text": "“须菩提！因为诸位菩萨不执受福德。”须菩提对佛说：“世尊！为什么说菩萨不执受福德呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:51.724Z"
+  },
+  {
+    "_id": "jingang-0175::gloss",
+    "chunk_id": "jingang-0175",
+    "style": "gloss",
+    "text": "“须菩提！菩萨所修的福德，不应贪恋执着，因此说不接受福德（不执着福德果报）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:41.162Z"
+  },
+  {
+    "_id": "jingang-0175::literal",
+    "chunk_id": "jingang-0175",
+    "style": "literal",
+    "text": "“须菩提！菩萨所作的福德，不应贪恋执着，因此说不接受福德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:59.607Z"
+  },
+  {
+    "_id": "jingang-0175::plain",
+    "chunk_id": "jingang-0175",
+    "style": "plain",
+    "text": "“须菩提！菩萨所修的福德，不应贪恋执着，所以说不接受福德。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:52.698Z"
+  },
+  {
+    "_id": "jingang-0176::gloss",
+    "chunk_id": "jingang-0176",
+    "style": "gloss",
+    "text": "“须菩提！如果有人说‘如来有时来、有时去，有时坐、有时卧’，这个人并没有理解我所说的含义（不可执着于形相）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:42.056Z"
+  },
+  {
+    "_id": "jingang-0176::literal",
+    "chunk_id": "jingang-0176",
+    "style": "literal",
+    "text": "“须菩提！如果有人说‘如来或来或去、或坐或卧’，这个人不理解我所说的意思。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:59.748Z"
+  },
+  {
+    "_id": "jingang-0176::plain",
+    "chunk_id": "jingang-0176",
+    "style": "plain",
+    "text": "“须菩提！如果有人说：‘如来有时来，有时去，有时坐，有时卧。’这个人并不明白我所说的意思。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:53.375Z"
+  },
+  {
+    "_id": "jingang-0177::gloss",
+    "chunk_id": "jingang-0177",
+    "style": "gloss",
+    "text": "“为什么呢？所谓如来，无所谓从哪里来，也无所谓到哪里去，所以称为如来（超越来去分别）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:41.284Z"
+  },
+  {
+    "_id": "jingang-0177::literal",
+    "chunk_id": "jingang-0177",
+    "style": "literal",
+    "text": "“为什么呢？如来，无所从来，也无所去，所以名为如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T03:59:59.606Z"
+  },
+  {
+    "_id": "jingang-0177::plain",
+    "chunk_id": "jingang-0177",
+    "style": "plain",
+    "text": "“为什么呢？如来无所从来，也无所去，所以称为如来。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:53.677Z"
+  },
+  {
+    "_id": "jingang-0178::gloss",
+    "chunk_id": "jingang-0178",
+    "style": "gloss",
+    "text": "“须菩提！如果有善男子、善女人，把三千大千世界（佛教所说的广大世界）粉碎成微尘，你认为怎样？这些微尘多不多？”“非常多，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:51.019Z"
+  },
+  {
+    "_id": "jingang-0178::literal",
+    "chunk_id": "jingang-0178",
+    "style": "literal",
+    "text": "“须菩提！如果善男子、善女人把三千大千世界粉碎成微尘，你认为怎么样？这些微尘是不是很多？”“非常多，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:01.343Z"
+  },
+  {
+    "_id": "jingang-0178::plain",
+    "chunk_id": "jingang-0178",
+    "style": "plain",
+    "text": "“须菩提！如果有善男子、善女人把三千大千世界碾碎成微尘，你认为怎么样？这些微尘多不多？”“非常多，世尊！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:02.872Z"
+  },
+  {
+    "_id": "jingang-0179::gloss",
+    "chunk_id": "jingang-0179",
+    "style": "gloss",
+    "text": "“为什么呢？如果这些微尘是真实存在的（并非因缘和合），佛就不会把它们称为微尘。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:50.717Z"
+  },
+  {
+    "_id": "jingang-0179::literal",
+    "chunk_id": "jingang-0179",
+    "style": "literal",
+    "text": "“为什么呢？如果这些微尘确实存在，佛就不会说这是微尘。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:01.883Z"
+  },
+  {
+    "_id": "jingang-0179::plain",
+    "chunk_id": "jingang-0179",
+    "style": "plain",
+    "text": "“为什么呢？因为如果这些微尘是真实存在的，佛就不会说它们是微尘。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:02.362Z"
+  },
+  {
+    "_id": "jingang-0180::gloss",
+    "chunk_id": "jingang-0180",
+    "style": "gloss",
+    "text": "“为什么呢？佛所说的微尘聚合，并非真实不变的微尘聚合，只是假名为微尘聚合（依世俗方便安立）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:51.926Z"
+  },
+  {
+    "_id": "jingang-0180::literal",
+    "chunk_id": "jingang-0180",
+    "style": "literal",
+    "text": "“为什么呢？佛所说的微尘众，就不是微尘众，只是名为微尘众。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:03.281Z"
+  },
+  {
+    "_id": "jingang-0180::plain",
+    "chunk_id": "jingang-0180",
+    "style": "plain",
+    "text": "“为什么呢？佛所说的微尘，并不是真实不变的微尘，只是称为微尘。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:59.339Z"
+  },
+  {
+    "_id": "jingang-0181::gloss",
+    "chunk_id": "jingang-0181",
+    "style": "gloss",
+    "text": "“世尊！如来所说的三千大千世界（佛教所说的广大宇宙），并非实有不变的世界，只是假名叫作‘世界’。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:54.912Z"
+  },
+  {
+    "_id": "jingang-0181::literal",
+    "chunk_id": "jingang-0181",
+    "style": "literal",
+    "text": "“世尊！如来所说的三千大千世界，就不是世界，只是名为世界。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:03.996Z"
+  },
+  {
+    "_id": "jingang-0181::plain",
+    "chunk_id": "jingang-0181",
+    "style": "plain",
+    "text": "“世尊！如来所说的三千大千世界，并不是实有不变的世界，只是称为世界。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:00.363Z"
+  },
+  {
+    "_id": "jingang-0182::gloss",
+    "chunk_id": "jingang-0182",
+    "style": "gloss",
+    "text": "“为什么呢？如果世界是真实存在的，那它就是一个不可分割的整体形相（一合相）。但如来所说的‘一合相’，并非真实不变的整体，只是假名为‘一合相’（随缘而立的名称）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:53.362Z"
+  },
+  {
+    "_id": "jingang-0182::literal",
+    "chunk_id": "jingang-0182",
+    "style": "literal",
+    "text": "“为什么呢？如果世界确实存在，那就是一个整体相。如来所说的一个整体相，并非一个整体相，只是名为一个整体相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:04.077Z"
+  },
+  {
+    "_id": "jingang-0182::plain",
+    "chunk_id": "jingang-0182",
+    "style": "plain",
+    "text": "“为什么呢？如果世界是真实存在的，那它就是一个统一的整体。如来所说的统一整体，并不是真实不变的统一整体，只是称作统一整体。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:59.123Z"
+  },
+  {
+    "_id": "jingang-0183::gloss",
+    "chunk_id": "jingang-0183",
+    "style": "gloss",
+    "text": "“须菩提！所谓一合相（万物和合的整体），其实无法用语言说清；只是凡夫（未觉悟的人）执着于这种观念。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:05:53.509Z"
+  },
+  {
+    "_id": "jingang-0183::literal",
+    "chunk_id": "jingang-0183",
+    "style": "literal",
+    "text": "“须菩提！所谓一合相，是不可言说的，只是凡夫之人贪恋执着这件事。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:03.927Z"
+  },
+  {
+    "_id": "jingang-0183::plain",
+    "chunk_id": "jingang-0183",
+    "style": "plain",
+    "text": "“须菩提！所谓一合相，其实是无法用语言说清楚的，只是凡夫执着于这种说法。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:02:59.216Z"
+  },
+  {
+    "_id": "jingang-0184::gloss",
+    "chunk_id": "jingang-0184",
+    "style": "gloss",
+    "text": "“须菩提！如果有人说：‘佛宣说了我见、人见、众生见、寿者见（四种执着见解）。’须菩提！你认为怎样？这个人理解我所说的含义吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:06:02.173Z"
+  },
+  {
+    "_id": "jingang-0184::literal",
+    "chunk_id": "jingang-0184",
+    "style": "literal",
+    "text": "“须菩提！如果有人说：‘佛说我见、人见、众生见、寿者见。’须菩提！你的意思怎样？这个人理解我所说的意义吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:06.055Z"
+  },
+  {
+    "_id": "jingang-0184::plain",
+    "chunk_id": "jingang-0184",
+    "style": "plain",
+    "text": "“须菩提！如果有人说：‘佛说过我见、人见、众生见、寿者见。’须菩提！你怎么看？这个人理解我所说的意思吗？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:03.295Z"
+  },
+  {
+    "_id": "jingang-0185::gloss",
+    "chunk_id": "jingang-0185",
+    "style": "gloss",
+    "text": "“世尊！这个人并没有理解如来所说的真实含义。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:06:02.551Z"
+  },
+  {
+    "_id": "jingang-0185::literal",
+    "chunk_id": "jingang-0185",
+    "style": "literal",
+    "text": "“世尊！这个人不理解如来所说的义理。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:05.778Z"
+  },
+  {
+    "_id": "jingang-0185::plain",
+    "chunk_id": "jingang-0185",
+    "style": "plain",
+    "text": "“世尊！这个人并不明白如来所说的含义。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:02.692Z"
+  },
+  {
+    "_id": "jingang-0186::gloss",
+    "chunk_id": "jingang-0186",
+    "style": "gloss",
+    "text": "“为什么呢？世尊所说的我见、人见、众生见、寿者见（四种执着），本来并非真实存在的我见、人见、众生见、寿者见，只是假名为我见、人见、众生见、寿者见。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:06:00.600Z"
+  },
+  {
+    "_id": "jingang-0186::literal",
+    "chunk_id": "jingang-0186",
+    "style": "literal",
+    "text": "“为什么呢？世尊所说的我见、人见、众生见、寿者见，就不是我见、人见、众生见、寿者见，所以称为我见、人见、众生见、寿者见。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:08.880Z"
+  },
+  {
+    "_id": "jingang-0186::plain",
+    "chunk_id": "jingang-0186",
+    "style": "plain",
+    "text": "“为什么呢？世尊所说的我见、人见、众生见、寿者见，并不是真实存在的我见、人见、众生见、寿者见，只是称为我见、人见、众生见、寿者见。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:03.230Z"
+  },
+  {
+    "_id": "jingang-0187::gloss",
+    "chunk_id": "jingang-0187",
+    "style": "gloss",
+    "text": "“须菩提！立志求无上正等正觉的人，对于一切事物和道理，都应当这样认知、这样看待、这样信受理解，不生起对一切法的执着（法相，即对法的分别执取）。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:06:01.483Z"
+  },
+  {
+    "_id": "jingang-0187::literal",
+    "chunk_id": "jingang-0187",
+    "style": "literal",
+    "text": "“须菩提！发起求无上正等正觉之心的人，对于一切法，应当这样了知，这样看待，这样信受理解，不生起法相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:08.089Z"
+  },
+  {
+    "_id": "jingang-0187::plain",
+    "chunk_id": "jingang-0187",
+    "style": "plain",
+    "text": "“须菩提！立志求取无上正等正觉的人，对于一切事物，都应当这样认识、这样看待、这样信受理解，而不执着于任何事物的表象。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:04.333Z"
+  },
+  {
+    "_id": "jingang-0188::gloss",
+    "chunk_id": "jingang-0188",
+    "style": "gloss",
+    "text": "“须菩提！所谓一切法的相状，如来说它并非真实不变的法相（不可执为实体），只是方便称为‘法相’。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:06:01.451Z"
+  },
+  {
+    "_id": "jingang-0188::literal",
+    "chunk_id": "jingang-0188",
+    "style": "literal",
+    "text": "“须菩提！所谓法相，如来说，就是非法相，因此称为法相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:08.166Z"
+  },
+  {
+    "_id": "jingang-0188::plain",
+    "chunk_id": "jingang-0188",
+    "style": "plain",
+    "text": "“须菩提！所谓法相，如来说它并不是真实不变的法相，只是称为法相。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:05.769Z"
+  },
+  {
+    "_id": "jingang-0189::gloss",
+    "chunk_id": "jingang-0189",
+    "style": "gloss",
+    "text": "“须菩提！如果有人拿装满无量阿僧祇世界（无数世界）的七宝，用来布施；又有善男子、善女人发起菩萨心（求觉悟并度众生），”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:06:00.708Z"
+  },
+  {
+    "_id": "jingang-0189::literal",
+    "chunk_id": "jingang-0189",
+    "style": "literal",
+    "text": "“须菩提！如果有人用装满无量阿僧祇世界的七宝来作布施；如果有发菩萨心的善男子、善女人，”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:08.708Z"
+  },
+  {
+    "_id": "jingang-0189::plain",
+    "chunk_id": "jingang-0189",
+    "style": "plain",
+    "text": "“须菩提！如果有人拿装满无量无数世界的七宝来布施；又有善男子、善女人发起菩萨心，”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:06.379Z"
+  },
+  {
+    "_id": "jingang-0190::gloss",
+    "chunk_id": "jingang-0190",
+    "style": "gloss",
+    "text": "“若能信受奉行这部经，哪怕只是其中的四句偈，并且领受牢记、阅读诵念、为他人讲解，他所得的福德也胜过前者。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:06:04.560Z"
+  },
+  {
+    "_id": "jingang-0190::literal",
+    "chunk_id": "jingang-0190",
+    "style": "literal",
+    "text": "“受持这部经，乃至其中的四句偈等，受持、读诵、为他人解说，他所得的福德胜过前者。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:10.418Z"
+  },
+  {
+    "_id": "jingang-0190::plain",
+    "chunk_id": "jingang-0190",
+    "style": "plain",
+    "text": "“如果能够信受奉持这部经，哪怕只是其中的四句偈，并且读诵、为别人讲解，他所获得的福德也胜过前面那个人。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:06.600Z"
+  },
+  {
+    "_id": "jingang-0191::gloss",
+    "chunk_id": "jingang-0191",
+    "style": "gloss",
+    "text": "“应当怎样为人讲说呢？不要执着于各种表相（外在形相），安住真如（真实本性），不为境界所动。为什么呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:06:04.821Z"
+  },
+  {
+    "_id": "jingang-0191::literal",
+    "chunk_id": "jingang-0191",
+    "style": "literal",
+    "text": "“怎样为别人演说？不执取形相，如如不动。为什么呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:10.491Z"
+  },
+  {
+    "_id": "jingang-0191::plain",
+    "chunk_id": "jingang-0191",
+    "style": "plain",
+    "text": "“应当怎样为别人讲说呢？不执着于任何相，如如不动。为什么呢？”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:06.882Z"
+  },
+  {
+    "_id": "jingang-0192::gloss",
+    "chunk_id": "jingang-0192",
+    "style": "gloss",
+    "text": "“一切因缘和合而生的事物（有生灭的现象），都如梦境、幻象、泡沫、影子，也如露水和闪电，应当这样去观照。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:06:05.574Z"
+  },
+  {
+    "_id": "jingang-0192::literal",
+    "chunk_id": "jingang-0192",
+    "style": "literal",
+    "text": "“一切有为之法，如梦、幻、泡、影，如露，也如闪电，应当作这样的观照。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:12.063Z"
+  },
+  {
+    "_id": "jingang-0192::plain",
+    "chunk_id": "jingang-0192",
+    "style": "plain",
+    "text": "“一切因缘和合而成的事物，都像梦、幻象、泡沫和影子，也像露水和闪电，应当这样去看待。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:07.441Z"
+  },
+  {
+    "_id": "jingang-0193::gloss",
+    "chunk_id": "jingang-0193",
+    "style": "gloss",
+    "text": "佛讲完这部经后，长老须菩提（德高年长者）以及众比丘、比丘尼（出家男女众）、优婆塞、优婆夷（在家男女信众），还有世间一切天神、人类和阿修罗（好斗的神众），听了佛所说的教法，都无比欢喜，诚心接受，并依教奉行。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:06:06.325Z"
+  },
+  {
+    "_id": "jingang-0193::literal",
+    "chunk_id": "jingang-0193",
+    "style": "literal",
+    "text": "佛讲说这部经完毕，长老须菩提以及众比丘、比丘尼、男居士、女居士，一切世间的天人、人、阿修罗，听闻佛所说的，都十分欢喜，信受并依教奉行。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:00:13.073Z"
+  },
+  {
+    "_id": "jingang-0193::plain",
+    "chunk_id": "jingang-0193",
+    "style": "plain",
+    "text": "佛讲完这部经后，长老须菩提和众比丘、比丘尼、男居士、女居士，以及世间一切天人、人和阿修罗，听了佛所说的话，都十分欢喜，诚心接受，并依教奉行。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-12-27T04:03:09.248Z"
+  },
+  {
     "_id": "xinjing-0000::gloss",
     "chunk_id": "xinjing-0000",
     "style": "gloss",
-    "text": "观自在菩萨深入修行智慧到彼岸时，清楚照见构成身心的五种要素全都没有固定不变的自性（并非什么都没有），因此超越了一切痛苦和困厄。舍利子，物质现象与空性没有差别，空性与物质现象也没有差别；物质现象就是空性，空性就是物质现象。感受、思想、意志、意识，也都是如此。舍利子，一切现象的空性（无固定自性），本来不生不灭，不污不净，不增不减。因此，在空性之中，并没有独立不变的物质现象，也没有独立不变的感受、思想、意志、意识；没有独立不变的眼、耳、鼻、舌、身体和心意（六种感官）；没有独立不变的形色、声音、气味、滋味、触觉和心念对象（六种境界）；没有独立不变的眼识领域，直至意识领域（十八界皆空）；没有独立不变的无明（对真实的迷惑），也没有独立不变的无明灭尽；直至没有独立不变的衰老死亡，也没有独立不变的衰老死亡灭尽。",
+    "text": "观自在菩萨深入修行智慧到彼岸时，清楚照见构成身心的五种要素全都没有固定不变的自性（并非什么都没有），因此超越了一切痛苦和困厄。",
     "model": "gpt-5.6-sol",
     "prompt_version": 1,
     "created_at": "2026-08-07T05:46:50.913Z"
@@ -12,7 +5250,7 @@
     "_id": "xinjing-0000::literal",
     "chunk_id": "xinjing-0000",
     "style": "literal",
-    "text": "观自在菩萨，修行甚深智慧到彼岸时，照见构成身心的五种要素全都是空的，度过一切苦难。舍利子，物质现象不异于空，空不异于物质现象；物质现象就是空，空就是物质现象。感受、思想、意志、意识，也都是这样。舍利子，这一切现象的空相，不生不灭，不污垢不清净，不增加不减少，因此空中没有物质现象，没有感受、思想、意志、意识；没有眼、耳、鼻、舌、身、意；没有物质现象、声音、气味、味道、触觉对象、意识对象；没有眼界，直到没有意识界；没有无明，也没有无明的灭尽；直到没有衰老死亡，也没有衰老死亡的灭尽。",
+    "text": "观自在菩萨，修行甚深智慧到彼岸时，照见构成身心的五种要素全都是空的，度过一切苦难。",
     "model": "gpt-5.6-sol",
     "prompt_version": 1,
     "created_at": "2026-08-07T05:46:38.388Z"
@@ -21,7 +5259,7 @@
     "_id": "xinjing-0000::plain",
     "chunk_id": "xinjing-0000",
     "style": "plain",
-    "text": "观自在菩萨深入修行智慧到彼岸时，清楚地看见构成身心的五种要素都是空的，从而超越了一切痛苦和灾难。舍利子，物质现象与空没有不同，空与物质现象也没有不同；物质现象就是空，空就是物质现象。感受、思想、意志、意识也是如此。舍利子，一切现象的空性，既不产生，也不消灭；既不污垢，也不清净；既不增加，也不减少。因此，在空性之中，没有物质现象，也没有感受、思想、意志、意识；没有眼、耳、鼻、舌、身体和意识；没有形色、声音、气味、味道、触觉对象和思想对象；没有眼的认知领域，直到没有意识的认知领域；没有无明，也没有无明的消除；直到没有衰老和死亡，也没有衰老和死亡的消除。",
+    "text": "观自在菩萨深入修行般若智慧时，看透组成身心的五种要素都没有固定不变的本质，因此超越了一切痛苦与困厄。",
     "model": "gpt-5.6-sol",
     "prompt_version": 1,
     "created_at": "2026-08-07T05:46:38.707Z"
@@ -30,52 +5268,403 @@
     "_id": "xinjing-0001::gloss",
     "chunk_id": "xinjing-0001",
     "style": "gloss",
-    "text": "没有苦、苦的根源、苦的止息和灭苦之道（四圣谛），没有智慧，也没有任何所得。正因为无所得，菩萨依靠到彼岸的智慧，内心便没有障碍；因为没有障碍，便没有恐惧，远离颠倒妄想（错误执着），最终达到涅槃。过去、现在、未来的一切佛，都依靠到彼岸的智慧，证得无上正等正觉。因此应当知道，到彼岸的智慧是威力巨大的咒，是光明破暗的咒，是至高无上的咒，是无可比拟的咒，能够消除一切苦难，真实不虚。",
+    "text": "舍利子，物质现象与空性没有差别，空性与物质现象也没有差别；物质现象就是空性，空性就是物质现象。",
     "model": "gpt-5.6-sol",
     "prompt_version": 1,
-    "created_at": "2026-08-07T05:46:43.204Z"
+    "created_at": "2026-08-07T05:46:50.913Z"
   },
   {
     "_id": "xinjing-0001::literal",
     "chunk_id": "xinjing-0001",
     "style": "literal",
-    "text": "没有苦、苦的集起、苦的止灭、通向苦灭的道路，没有智慧，也没有所得。因为无所得，菩萨依靠智慧到彼岸，心中没有障碍。因为没有障碍，便没有恐惧，远离颠倒妄想，最终达到涅槃。过去、现在、未来的一切佛，依靠智慧到彼岸，证得无上正等正觉。所以应当知道，智慧到彼岸是大神咒，是大光明咒，是至高无上的咒，是无可比拟的咒，能够消除一切苦，真实不虚。",
+    "text": "舍利子，物质现象不异于空，空不异于物质现象；物质现象就是空，空就是物质现象。",
     "model": "gpt-5.6-sol",
     "prompt_version": 1,
-    "created_at": "2026-08-07T05:46:32.970Z"
+    "created_at": "2026-08-07T05:46:38.388Z"
   },
   {
     "_id": "xinjing-0001::plain",
     "chunk_id": "xinjing-0001",
     "style": "plain",
-    "text": "没有苦、苦的根源、苦的止息和止息苦的道路；没有智慧，也没有所得。正因为无所得，菩萨依靠到彼岸的智慧，心中便没有障碍。因为没有障碍，所以没有恐惧，远离颠倒妄想，最终达到涅槃。过去、现在、未来的一切佛，也都依靠到彼岸的智慧，证得无上正等正觉。因此应当知道，到彼岸的智慧是具有大神力的咒，是放大光明的咒，是至高无上的咒，是无与伦比的咒，能消除一切痛苦，真实不虚。",
+    "text": "舍利子，物质现象并不离开空性，空性也不离开物质现象；物质现象就是空性，空性就是物质现象。",
     "model": "gpt-5.6-sol",
     "prompt_version": 1,
-    "created_at": "2026-08-07T05:46:38.345Z"
+    "created_at": "2026-08-07T05:46:38.707Z"
   },
   {
     "_id": "xinjing-0002::gloss",
     "chunk_id": "xinjing-0002",
     "style": "gloss",
-    "text": "所以宣说智慧到彼岸的咒语。咒语是：“去吧，去吧，去到彼岸吧，大家都去到彼岸吧，觉悟成就！”",
+    "text": "感受、思想、意志、意识，也都是如此。",
     "model": "gpt-5.6-sol",
     "prompt_version": 1,
-    "created_at": "2026-08-07T05:46:47.314Z"
+    "created_at": "2026-08-07T05:46:50.913Z"
   },
   {
     "_id": "xinjing-0002::literal",
     "chunk_id": "xinjing-0002",
     "style": "literal",
-    "text": "所以宣说智慧到彼岸咒，也就是宣说咒语道：“揭谛、揭谛，波罗揭谛，波罗僧揭谛，菩提萨婆诃。”",
+    "text": "感受、思想、意志、意识，也都是这样。",
     "model": "gpt-5.6-sol",
     "prompt_version": 1,
-    "created_at": "2026-08-07T05:46:40.792Z"
+    "created_at": "2026-08-07T05:46:38.388Z"
   },
   {
     "_id": "xinjing-0002::plain",
     "chunk_id": "xinjing-0002",
     "style": "plain",
-    "text": "所以宣说智慧到彼岸的咒语。咒语是：“揭谛，揭谛，波罗揭谛，波罗僧揭谛，菩提萨婆诃。”",
+    "text": "感受、认识、意志活动和意识，也都是如此。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.707Z"
+  },
+  {
+    "_id": "xinjing-0003::gloss",
+    "chunk_id": "xinjing-0003",
+    "style": "gloss",
+    "text": "舍利子，一切现象的空性（无固定自性），本来不生不灭，不污不净，不增不减。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:50.913Z"
+  },
+  {
+    "_id": "xinjing-0003::literal",
+    "chunk_id": "xinjing-0003",
+    "style": "literal",
+    "text": "舍利子，这一切现象的空相，不生不灭，不污垢不清净，不增加不减少，",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.388Z"
+  },
+  {
+    "_id": "xinjing-0003::plain",
+    "chunk_id": "xinjing-0003",
+    "style": "plain",
+    "text": "舍利子，一切现象的本相都是空：不生不灭，不染不净，不增不减。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.707Z"
+  },
+  {
+    "_id": "xinjing-0004::gloss",
+    "chunk_id": "xinjing-0004",
+    "style": "gloss",
+    "text": "因此，在空性之中，并没有独立不变的物质现象，也没有独立不变的感受、思想、意志、意识；",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:50.913Z"
+  },
+  {
+    "_id": "xinjing-0004::literal",
+    "chunk_id": "xinjing-0004",
+    "style": "literal",
+    "text": "因此空中没有物质现象，没有感受、思想、意志、意识；",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.388Z"
+  },
+  {
+    "_id": "xinjing-0004::plain",
+    "chunk_id": "xinjing-0004",
+    "style": "plain",
+    "text": "因此，空性中没有独立固定的物质，也没有感受、认识、意志和意识；",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.707Z"
+  },
+  {
+    "_id": "xinjing-0005::gloss",
+    "chunk_id": "xinjing-0005",
+    "style": "gloss",
+    "text": "没有独立不变的眼、耳、鼻、舌、身体和心意（六种感官）；没有独立不变的形色、声音、气味、滋味、触觉和心念对象（六种境界）；",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:50.913Z"
+  },
+  {
+    "_id": "xinjing-0005::literal",
+    "chunk_id": "xinjing-0005",
+    "style": "literal",
+    "text": "没有眼、耳、鼻、舌、身、意；没有物质现象、声音、气味、味道、触觉对象、意识对象；",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.388Z"
+  },
+  {
+    "_id": "xinjing-0005::plain",
+    "chunk_id": "xinjing-0005",
+    "style": "plain",
+    "text": "没有眼、耳、鼻、舌、身、意；没有色、声、香、味、触、法；",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.707Z"
+  },
+  {
+    "_id": "xinjing-0006::gloss",
+    "chunk_id": "xinjing-0006",
+    "style": "gloss",
+    "text": "没有独立不变的眼识领域，直至意识领域（十八界皆空）；",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:50.913Z"
+  },
+  {
+    "_id": "xinjing-0006::literal",
+    "chunk_id": "xinjing-0006",
+    "style": "literal",
+    "text": "没有眼界，直到没有意识界；",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.388Z"
+  },
+  {
+    "_id": "xinjing-0006::plain",
+    "chunk_id": "xinjing-0006",
+    "style": "plain",
+    "text": "没有眼的认知领域，一直到没有意识的认知领域。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.707Z"
+  },
+  {
+    "_id": "xinjing-0007::gloss",
+    "chunk_id": "xinjing-0007",
+    "style": "gloss",
+    "text": "没有独立不变的无明（对真实的迷惑），也没有独立不变的无明灭尽；直至没有独立不变的衰老死亡，也没有独立不变的衰老死亡灭尽。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:50.913Z"
+  },
+  {
+    "_id": "xinjing-0007::literal",
+    "chunk_id": "xinjing-0007",
+    "style": "literal",
+    "text": "没有无明，也没有无明的灭尽；直到没有衰老死亡，也没有衰老死亡的灭尽。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.388Z"
+  },
+  {
+    "_id": "xinjing-0007::plain",
+    "chunk_id": "xinjing-0007",
+    "style": "plain",
+    "text": "没有无明，也没有无明的尽头；一直到没有老与死，也没有老与死的尽头。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.707Z"
+  },
+  {
+    "_id": "xinjing-0008::gloss",
+    "chunk_id": "xinjing-0008",
+    "style": "gloss",
+    "text": "没有苦、苦的根源、苦的止息和灭苦之道（四圣谛），没有智慧，也没有任何所得。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:43.204Z"
+  },
+  {
+    "_id": "xinjing-0008::literal",
+    "chunk_id": "xinjing-0008",
+    "style": "literal",
+    "text": "没有苦、苦的集起、苦的止灭、通向苦灭的道路，没有智慧，也没有所得。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:32.970Z"
+  },
+  {
+    "_id": "xinjing-0008::plain",
+    "chunk_id": "xinjing-0008",
+    "style": "plain",
+    "text": "没有苦、苦的成因、苦的止息和通往止息的道路；没有智慧，也没有可以获得的东西。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.345Z"
+  },
+  {
+    "_id": "xinjing-0009::gloss",
+    "chunk_id": "xinjing-0009",
+    "style": "gloss",
+    "text": "正因为无所得，菩萨依靠到彼岸的智慧，内心便没有障碍；",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:43.204Z"
+  },
+  {
+    "_id": "xinjing-0009::literal",
+    "chunk_id": "xinjing-0009",
+    "style": "literal",
+    "text": "因为无所得，菩萨依靠智慧到彼岸，心中没有障碍。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:32.970Z"
+  },
+  {
+    "_id": "xinjing-0009::plain",
+    "chunk_id": "xinjing-0009",
+    "style": "plain",
+    "text": "正因为无所得，菩萨依靠般若智慧，内心没有障碍；",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.345Z"
+  },
+  {
+    "_id": "xinjing-0010::gloss",
+    "chunk_id": "xinjing-0010",
+    "style": "gloss",
+    "text": "因为没有障碍，便没有恐惧，远离颠倒妄想（错误执着），最终达到涅槃。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:43.204Z"
+  },
+  {
+    "_id": "xinjing-0010::literal",
+    "chunk_id": "xinjing-0010",
+    "style": "literal",
+    "text": "因为没有障碍，便没有恐惧，远离颠倒妄想，最终达到涅槃。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:32.970Z"
+  },
+  {
+    "_id": "xinjing-0010::plain",
+    "chunk_id": "xinjing-0010",
+    "style": "plain",
+    "text": "没有障碍，就没有恐惧，远离颠倒妄想，最终达到彻底安宁的解脱。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.345Z"
+  },
+  {
+    "_id": "xinjing-0011::gloss",
+    "chunk_id": "xinjing-0011",
+    "style": "gloss",
+    "text": "过去、现在、未来的一切佛，都依靠到彼岸的智慧，证得无上正等正觉。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:43.204Z"
+  },
+  {
+    "_id": "xinjing-0011::literal",
+    "chunk_id": "xinjing-0011",
+    "style": "literal",
+    "text": "过去、现在、未来的一切佛，依靠智慧到彼岸，证得无上正等正觉。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:32.970Z"
+  },
+  {
+    "_id": "xinjing-0011::plain",
+    "chunk_id": "xinjing-0011",
+    "style": "plain",
+    "text": "过去、现在、未来的一切佛，都是依靠般若智慧，证得无上正等正觉。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.345Z"
+  },
+  {
+    "_id": "xinjing-0012::gloss",
+    "chunk_id": "xinjing-0012",
+    "style": "gloss",
+    "text": "因此应当知道，到彼岸的智慧是威力巨大的咒，是光明破暗的咒，是至高无上的咒，是无可比拟的咒，",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:43.204Z"
+  },
+  {
+    "_id": "xinjing-0012::literal",
+    "chunk_id": "xinjing-0012",
+    "style": "literal",
+    "text": "所以应当知道，智慧到彼岸是大神咒，是大光明咒，是至高无上的咒，是无可比拟的咒，",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:32.970Z"
+  },
+  {
+    "_id": "xinjing-0012::plain",
+    "chunk_id": "xinjing-0012",
+    "style": "plain",
+    "text": "所以应当知道，般若智慧是大神咒，是大明咒，是无上咒，是无与伦比的咒；",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.345Z"
+  },
+  {
+    "_id": "xinjing-0013::gloss",
+    "chunk_id": "xinjing-0013",
+    "style": "gloss",
+    "text": "能够消除一切苦难，真实不虚。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:43.204Z"
+  },
+  {
+    "_id": "xinjing-0013::literal",
+    "chunk_id": "xinjing-0013",
+    "style": "literal",
+    "text": "能够消除一切苦，真实不虚。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:32.970Z"
+  },
+  {
+    "_id": "xinjing-0013::plain",
+    "chunk_id": "xinjing-0013",
+    "style": "plain",
+    "text": "它能消除一切苦，真实不虚。",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:38.345Z"
+  },
+  {
+    "_id": "xinjing-0014::gloss",
+    "chunk_id": "xinjing-0014",
+    "style": "gloss",
+    "text": "所以宣说智慧到彼岸的咒语。咒语是：",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:47.314Z"
+  },
+  {
+    "_id": "xinjing-0014::literal",
+    "chunk_id": "xinjing-0014",
+    "style": "literal",
+    "text": "所以宣说智慧到彼岸咒，也就是宣说咒语道：",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:40.792Z"
+  },
+  {
+    "_id": "xinjing-0014::plain",
+    "chunk_id": "xinjing-0014",
+    "style": "plain",
+    "text": "因此宣说般若波罗蜜多咒：",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:30.579Z"
+  },
+  {
+    "_id": "xinjing-0015::gloss",
+    "chunk_id": "xinjing-0015",
+    "style": "gloss",
+    "text": "“去吧，去吧，去到彼岸吧，大家都去到彼岸吧，觉悟成就！”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:47.314Z"
+  },
+  {
+    "_id": "xinjing-0015::literal",
+    "chunk_id": "xinjing-0015",
+    "style": "literal",
+    "text": "“揭谛、揭谛，波罗揭谛，波罗僧揭谛，菩提萨婆诃。”",
+    "model": "gpt-5.6-sol",
+    "prompt_version": 1,
+    "created_at": "2026-08-07T05:46:40.792Z"
+  },
+  {
+    "_id": "xinjing-0015::plain",
+    "chunk_id": "xinjing-0015",
+    "style": "plain",
+    "text": "“揭谛，揭谛，波罗揭谛，波罗僧揭谛，菩提萨婆诃。”",
     "model": "gpt-5.6-sol",
     "prompt_version": 1,
     "created_at": "2026-08-07T05:46:30.579Z"

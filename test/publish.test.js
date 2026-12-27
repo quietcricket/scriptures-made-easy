@@ -34,6 +34,15 @@ describe("buildBundle", () => {
     });
   });
 
+  it("carries reader-facing metadata and section names when present", () => {
+    const described = [
+      { ...sutras[0], short_title: "短", description: "讲什么", length_note: "几字", sections: { 1: "乙段" } },
+    ];
+    const { manifest, sutras: docs } = buildBundle({ sutras: described, chunks, translations });
+    expect(manifest.sutras[0]).toMatchObject({ short_title: "短", description: "讲什么", length_note: "几字" });
+    expect(docs.x.chunks.map((c) => c.section)).toEqual([undefined, "乙段"]);
+  });
+
   it("omits absent styles rather than emitting nulls", () => {
     const { sutras: docs } = buildBundle({ sutras, chunks, translations });
     expect(docs.x.chunks[1].translations).toEqual({ plain: "D" });

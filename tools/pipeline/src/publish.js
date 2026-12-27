@@ -26,6 +26,7 @@ export function buildBundle({ sutras, chunks, translations }) {
         id: chunk._id,
         seq: chunk.seq,
         original: chunk.original,
+        section: sutra.sections?.[chunk.seq],
         translations: byChunk.get(chunk._id) ?? {},
       })),
     };
@@ -33,6 +34,9 @@ export function buildBundle({ sutras, chunks, translations }) {
     manifestEntries.push({
       slug: sutra.slug,
       title: sutra.title,
+      short_title: sutra.short_title,
+      description: sutra.description,
+      length_note: sutra.length_note,
       order: sutra.order,
       chunk_count: list.length,
       content_version: sutra.content_version,

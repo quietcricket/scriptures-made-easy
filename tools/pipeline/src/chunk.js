@@ -14,6 +14,20 @@ function splitSentences(paragraph) {
   return tail.trim() ? [...matches, tail] : matches;
 }
 
+// For sutras read line by line: each non-empty line of the source is one chunk,
+// so the line breaks in data/raw/<slug>.txt are the hand-checked boundaries.
+export function chunkLines({ slug, text }) {
+  return text
+    .split("\n")
+    .filter((line) => line.trim())
+    .map((original, seq) => ({
+      _id: `${slug}-${String(seq).padStart(4, "0")}`,
+      sutra_slug: slug,
+      seq,
+      original,
+    }));
+}
+
 export function chunkText({ slug, text }) {
   const chunks = [];
   let buffer = [];
