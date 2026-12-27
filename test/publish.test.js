@@ -24,13 +24,13 @@ describe("buildBundle", () => {
     ]);
   });
 
-  it("nests translations under their chunk keyed by style", () => {
+  it("publishes only the plain translation, keyed by style", () => {
     const { sutras: docs } = buildBundle({ sutras, chunks, translations });
     expect(docs.x.chunks[0]).toEqual({
       id: "x-0000",
       seq: 0,
       original: "甲。",
-      translations: { literal: "A", plain: "B", gloss: "C" },
+      translations: { plain: "B" },
     });
   });
 

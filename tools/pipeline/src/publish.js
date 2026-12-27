@@ -1,8 +1,12 @@
+import { STYLES } from "./styles.js";
+
 export const SCHEMA_VERSION = 1;
 
 export function buildBundle({ sutras, chunks, translations }) {
+  const published = new Set(STYLES.map((s) => s.key));
   const byChunk = new Map();
   for (const tr of translations) {
+    if (!published.has(tr.style)) continue;
     if (!byChunk.has(tr.chunk_id)) byChunk.set(tr.chunk_id, {});
     byChunk.get(tr.chunk_id)[tr.style] = tr.text;
   }

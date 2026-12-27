@@ -1,21 +1,11 @@
+// Only 白话 is translated, checked and published. Older 字面 and 详解 texts stay in
+// data/translations.json but go nowhere from there.
 export const STYLES = [
-  {
-    key: "literal",
-    name: "直译严谨",
-    persona:
-      "你的风格是直译严谨:紧贴原文语序与结构,尽量一一对应,不增补原文没有的内容,只在现代汉语无法直接对应时才作最小改写。",
-  },
   {
     key: "plain",
     name: "白话流畅",
     persona:
       "你的风格是白话流畅:以现代汉语的自然表达为先,可以调整语序、拆分长句,让没有佛学背景的读者一读就懂。不增加原文没有的义理解释。",
-  },
-  {
-    key: "gloss",
-    name: "解释加注",
-    persona:
-      "你的风格是解释加注:在流畅白话的基础上,对专有名词、典故、隐含前提用括号作简短说明。注解要短,每处不超过十五字,不要展开长篇义理。",
   },
 ];
 
@@ -44,5 +34,18 @@ export function buildUserPrompt({ prev, current, next }) {
   if (prev) parts.push(`【上文】\n${prev}`);
   parts.push(`【本段】\n${current}`);
   if (next) parts.push(`【下文】\n${next}`);
+  return parts.join("\n\n");
+}
+
+export function buildBatchPrompt({ prev, lines, next }) {
+  const numbered = lines.map((line, i) => `${i + 1}. ${line}`).join("\n");
+  const parts = [];
+  if (prev) parts.push(`【上文】\n${prev}`);
+  parts.push(`【本段】\n${numbered}`);
+  if (next) parts.push(`【下文】\n${next}`);
+  parts.push(
+    `【本段】共 ${lines.length} 句，逐句翻译，句数和次序不变，不要把一句的意思挪到另一句。` +
+      '译文里的引号用“”和‘’，每句的引号自成一对。只输出一个 JSON 对象，键是句子编号，值是译文，例如 {"1":"……","2":"……"}。',
+  );
   return parts.join("\n\n");
 }

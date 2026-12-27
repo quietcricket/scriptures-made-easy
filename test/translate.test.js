@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { buildJobs, translateAll, MODEL, PROMPT_VERSION } from "../tools/pipeline/src/translate.js";
+import { buildBatches, buildJobs, parseBatch, translateAll, MODEL, PROMPT_VERSION } from "../tools/pipeline/src/translate.js";
 
 const chunks = [
   { _id: "x-0000", sutra_slug: "x", seq: 0, original: "甲。" },
@@ -12,8 +12,8 @@ const NOW = () => "2026-08-07T00:00:00.000Z";
 describe("buildJobs", () => {
   it("creates one job per chunk per style", () => {
     const jobs = buildJobs({ chunks, glossary });
-    expect(jobs).toHaveLength(6);
-    expect(new Set(jobs.map((j) => j.style))).toEqual(new Set(["literal", "plain", "gloss"]));
+    expect(jobs).toHaveLength(2);
+    expect(new Set(jobs.map((j) => j.style))).toEqual(new Set(["plain"]));
   });
 
   it("ids each job as chunkId::style", () => {
@@ -52,7 +52,7 @@ describe("translateAll", () => {
     });
 
     expect(failures).toEqual([]);
-    expect(translations).toHaveLength(6);
+    expect(translations).toHaveLength(2);
     expect(translations[0]).toMatchObject({
       style: expect.any(String),
       text: "译文",
@@ -78,9 +78,9 @@ describe("translateAll", () => {
     });
 
     expect(seen).not.toContain("x-0000::plain");
-    expect(seen).toHaveLength(5);
+    expect(seen).toHaveLength(1);
     expect(translations.find((t) => t._id === "x-0000::plain").text).toBe("旧译文");
-    expect(translations).toHaveLength(6);
+    expect(translations).toHaveLength(2);
   });
 
   it("retries a failing job and succeeds on a later attempt", async () => {
@@ -164,8 +164,8 @@ describe("translateAll", () => {
       now: NOW,
       onProgress: (done, total) => events.push([done, total]),
     });
-    expect(events).toHaveLength(6);
-    expect(events.at(-1)).toEqual([6, 6]);
+    expect(events).toHaveLength(2);
+    expect(events.at(-1)).toEqual([2, 2]);
   });
 
   it("fires onRecord once per successful translation, matching the returned records", async () => {
@@ -178,7 +178,7 @@ describe("translateAll", () => {
       onRecord: (record) => seen.push(record),
     });
 
-    expect(seen).toHaveLength(6);
+    expect(seen).toHaveLength(2);
     expect(seen.map((r) => r._id).sort()).toEqual(translations.map((t) => t._id).sort());
     for (const record of seen) {
       expect(translations).toContainEqual(record);
@@ -208,6 +208,50 @@ describe("translateAll", () => {
     expect(failures.map((f) => f.id)).toEqual(["bad::plain"]);
     expect(seen.map((r) => r._id)).not.toContain("x-0000::plain");
     expect(seen.map((r) => r._id)).not.toContain("bad::plain");
-    expect(seen).toHaveLength(5);
+    expect(seen).toHaveLength(1);
+  });
+});
+
+describe("batches", () => {
+  const lines = Array.from({ length: 5 }, (_, i) => ({ _id: `y-000${i}`, sutra_slug: "y", seq: i, original: `句${i}。` }));
+
+  it("groups consecutive missing lines, skips finished ones and never crosses sutras", () => {
+    const jobs = buildBatches({
+      chunks: [...chunks, ...lines],
+      glossary,
+      existing: [{ _id: "y-0002::plain" }],
+      size: 2,
+    });
+    expect(jobs.map((j) => j.items.map((i) => i.chunkId))).toEqual([
+      ["x-0000", "x-0001"],
+      ["y-0000", "y-0001"],
+      ["y-0003", "y-0004"],
+    ]);
+    expect(jobs[1].prompt).not.toContain("乙。");
+    expect(jobs[1].prompt).toContain("【下文】\n句2。");
+  });
+
+  it("adds a sutra's own terms and guidance to its prompts only", () => {
+    const extras = { y: { guidance: "多为问答。", terms: { 般若: "般若" } } };
+    const [x, y] = buildBatches({ chunks: [...chunks, ...lines], glossary, extras });
+    expect(x.prompt).toContain("般若 → 智慧");
+    expect(y.prompt).toContain("般若 → 般若");
+    expect(y.prompt).toContain("多为问答。");
+    expect(x.prompt).not.toContain("多为问答。");
+  });
+
+  it("stores one record per line and retries a reply with a line missing", async () => {
+    const replies = ['{"1":"一"}', '```json\n{"1":"一","2":"二"}\n```'];
+    const { translations, failures } = await translateAll({
+      jobs: buildBatches({ chunks, glossary }),
+      run: async () => replies.shift(),
+      now: NOW,
+    });
+    expect(failures).toEqual([]);
+    expect(translations.map((t) => [t._id, t.text])).toEqual([["x-0000::plain", "一"], ["x-0001::plain", "二"]]);
+  });
+
+  it("rejects blank lines", () => {
+    expect(() => parseBatch('{"1":"一","2":" "}', 2)).toThrow();
   });
 });

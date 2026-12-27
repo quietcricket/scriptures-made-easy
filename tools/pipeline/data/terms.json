@@ -15,7 +15,7 @@
     "term": "波罗蜜多",
     "reading": "bō luó mì duō",
     "meaning": "到彼岸",
-    "note": "从烦恼的这一边，到达解脱的那一边。"
+    "note": "从烦恼的这一边，到达解脱的那一边。也有圆满完成的意思。"
   },
   {
     "term": "菩提萨埵",
@@ -27,7 +27,7 @@
     "term": "五蕴",
     "reading": "wǔ yùn",
     "meaning": "构成身心的五种要素",
-    "note": "色、受、想、行、识。色是物质，后四种是心理活动。"
+    "note": "色、受、想、行、识，即物质、感受、认知、意志、意识。"
   },
   {
     "term": "舍利子",
@@ -63,7 +63,7 @@
     "term": "揭谛",
     "reading": "jiē dì",
     "meaning": "去、到达",
-    "note": "咒语传统上只念音、不翻译。“详解”一栏给出大意。"
+    "note": "咒语传统上只念音、不翻译。整句大意是：去吧，去吧，去到彼岸吧，大家都去到彼岸吧，觉悟成就！"
   },
   {
     "term": "萨婆诃",
@@ -159,7 +159,7 @@
     "term": "七宝",
     "reading": "qī bǎo",
     "meaning": "七种珍宝",
-    "note": "通常指金、银、琉璃、玻璃、砗磲、赤珠、玛瑙等。"
+    "note": "通常指金、银、琉璃、颇梨（水晶）、砗磲、赤珠、玛瑙，各经所列略有不同。"
   },
   {
     "term": "四句偈",
@@ -225,7 +225,7 @@
     "term": "波罗蜜",
     "reading": "bō luó mì",
     "meaning": "到彼岸",
-    "note": "“波罗蜜多”的简称。"
+    "note": "“波罗蜜多”的简称，也有圆满完成的意思。"
   },
   {
     "term": "三十二相",
@@ -253,7 +253,7 @@
   },
   {
     "term": "那由他",
-    "reading": "nuó yóu tā",
+    "reading": "nà yóu tā",
     "meaning": "极大的数目",
     "note": "梵语音译，古印度的数量单位。"
   },
@@ -283,7 +283,7 @@
   },
   {
     "term": "优婆塞",
-    "reading": "yōu pó sài",
+    "reading": "yōu pó sè",
     "meaning": "在家的男性信徒",
     "note": "梵语音译。"
   },
@@ -298,5 +298,815 @@
     "reading": "yǒu wéi fǎ",
     "meaning": "因缘和合而成的一切事物",
     "note": "凡是由条件组成、会生灭变化的，都是有为法。"
+  },
+  {
+    "term": "舍利弗",
+    "reading": "shè lì fú",
+    "meaning": "佛陀的大弟子",
+    "note": "即《心经》里的舍利子，在佛的弟子中以智慧第一著称。"
+  },
+  {
+    "term": "阿弥陀佛",
+    "reading": "ē mí tuó fó",
+    "meaning": "极乐世界的佛",
+    "note": "“阿弥陀”是梵语音译，意思是无量光、无量寿。"
+  },
+  {
+    "term": "阿弥陀",
+    "reading": "ē mí tuó",
+    "meaning": "无量光、无量寿",
+    "note": "梵语音译，极乐世界这位佛的名号。"
+  },
+  {
+    "term": "极乐",
+    "reading": "jí lè",
+    "meaning": "没有痛苦、只有安乐的国土",
+    "note": "经中说在西方，是阿弥陀佛的国土。"
+  },
+  {
+    "term": "文殊师利",
+    "reading": "wén shū shī lì",
+    "meaning": "文殊菩萨",
+    "note": "以智慧著称的大菩萨。"
+  },
+  {
+    "term": "阿逸多",
+    "reading": "ā yì duō",
+    "meaning": "弥勒菩萨",
+    "note": "弥勒的另一个名字，经中说将来会成佛。"
+  },
+  {
+    "term": "释提桓因",
+    "reading": "shì tí huán yīn",
+    "meaning": "帝释天",
+    "note": "忉利天的天主，佛教的护法神。"
+  },
+  {
+    "term": "栏楯",
+    "reading": "lán shǔn",
+    "meaning": "栏杆",
+    "note": "直的叫栏，横的叫楯。"
+  },
+  {
+    "term": "颇梨",
+    "reading": "pō lí",
+    "meaning": "水晶一类的宝石",
+    "note": "梵语音译，七宝之一，不是今天的玻璃。"
+  },
+  {
+    "term": "砗磲",
+    "reading": "chē qú",
+    "meaning": "海中大贝的壳",
+    "note": "质地洁白，古人看作珍宝，是七宝之一。"
+  },
+  {
+    "term": "八功德水",
+    "reading": "bā gōng dé shuǐ",
+    "meaning": "有八种好处的水",
+    "note": "如清净、清凉、甘美、柔软、润泽等。"
+  },
+  {
+    "term": "曼陀罗华",
+    "reading": "màn tuó luó huā",
+    "meaning": "天上的妙花",
+    "note": "“华”就是“花”。"
+  },
+  {
+    "term": "衣裓",
+    "reading": "yī gé",
+    "meaning": "衣襟",
+    "note": "用来兜花。也有人解释为盛花的器具。"
+  },
+  {
+    "term": "经行",
+    "reading": "jīng xíng",
+    "meaning": "来回缓步行走",
+    "note": "饭后或坐禅之间，有节制地慢慢走。"
+  },
+  {
+    "term": "白鹄",
+    "reading": "bái hú",
+    "meaning": "天鹅",
+    "note": "有的版本写作“白鹤”。"
+  },
+  {
+    "term": "迦陵频伽",
+    "reading": "jiā líng pín qié",
+    "meaning": "妙音鸟",
+    "note": "传说中叫声极美的鸟。"
+  },
+  {
+    "term": "共命之鸟",
+    "reading": "gòng mìng zhī niǎo",
+    "meaning": "一身两头的鸟",
+    "note": "传说中两个头共用一条性命。"
+  },
+  {
+    "term": "五根",
+    "reading": "wǔ gēn",
+    "meaning": "信、精进、念、定、慧",
+    "note": "五种能生出善法的根本。"
+  },
+  {
+    "term": "五力",
+    "reading": "wǔ lì",
+    "meaning": "五根增长后的力量",
+    "note": "同样是信、精进、念、定、慧，坚固到不被动摇。"
+  },
+  {
+    "term": "七菩提分",
+    "reading": "qī pú tí fēn",
+    "meaning": "通向觉悟的七个要素",
+    "note": "念、择法、精进、喜、轻安、定、舍，也叫七觉支。"
+  },
+  {
+    "term": "八圣道分",
+    "reading": "bā shèng dào fēn",
+    "meaning": "八正道",
+    "note": "正见、正思惟、正语、正业、正命、正精进、正念、正定。"
+  },
+  {
+    "term": "三恶道",
+    "reading": "sān è dào",
+    "meaning": "地狱、饿鬼、畜生",
+    "note": "三种痛苦的去处，也叫三恶趣。"
+  },
+  {
+    "term": "三恶趣",
+    "reading": "sān è qù",
+    "meaning": "地狱、饿鬼、畜生",
+    "note": "三种痛苦的去处，也叫三恶道。"
+  },
+  {
+    "term": "声闻",
+    "reading": "shēng wén",
+    "meaning": "听佛说法而修行的弟子",
+    "note": "以证得阿罗汉为目标。"
+  },
+  {
+    "term": "阿鞞跋致",
+    "reading": "ā pí bá zhì",
+    "meaning": "不退转",
+    "note": "修行到了不会再后退的地步。"
+  },
+  {
+    "term": "一生补处",
+    "reading": "yī shēng bǔ chù",
+    "meaning": "再过一生就成佛的菩萨",
+    "note": "“补处”指接替前一位佛的位置。"
+  },
+  {
+    "term": "一心不乱",
+    "reading": "yī xīn bù luàn",
+    "meaning": "心念专一，不散乱",
+    "note": "这里指念佛时专注在佛号上。"
+  },
+  {
+    "term": "广长舌相",
+    "reading": "guǎng cháng shé xiàng",
+    "meaning": "佛的三十二相之一",
+    "note": "象征所说真实不虚。"
+  },
+  {
+    "term": "五浊恶世",
+    "reading": "wǔ zhuó è shì",
+    "meaning": "充满五种浑浊的时代",
+    "note": "即劫浊、见浊、烦恼浊、众生浊、命浊。"
+  },
+  {
+    "term": "娑婆",
+    "reading": "suō pó",
+    "meaning": "我们所在的这个世界",
+    "note": "梵语音译，意思是“堪忍”，要忍受许多苦。"
+  },
+  {
+    "term": "观世音",
+    "reading": "guān shì yīn",
+    "meaning": "观音菩萨",
+    "note": "意思是观听世间众生的声音，前去救助。"
+  },
+  {
+    "term": "无尽意",
+    "reading": "wú jìn yì",
+    "meaning": "一位菩萨的名字",
+    "note": "本品中由这位菩萨向佛提问。"
+  },
+  {
+    "term": "罗刹",
+    "reading": "luó chà",
+    "meaning": "吃人的恶鬼",
+    "note": "梵语音译。"
+  },
+  {
+    "term": "夜叉",
+    "reading": "yè chā",
+    "meaning": "一种凶猛的鬼神",
+    "note": "梵语音译，有的作恶，有的护持佛法。"
+  },
+  {
+    "term": "杻械",
+    "reading": "chǒu xiè",
+    "meaning": "手铐和脚镣",
+    "note": "铐手的叫杻，锁脚的叫械。"
+  },
+  {
+    "term": "瞋恚",
+    "reading": "chēn huì",
+    "meaning": "愤怒怨恨",
+    "note": "与贪欲、愚痴合称三毒。"
+  },
+  {
+    "term": "唐捐",
+    "reading": "táng juān",
+    "meaning": "白白丢掉",
+    "note": "“唐”是徒然。福不唐捐，就是福德不会落空。"
+  },
+  {
+    "term": "辟支佛",
+    "reading": "pì zhī fó",
+    "meaning": "独自觉悟的人",
+    "note": "没有佛出世时，靠自己观察因缘而觉悟，也叫独觉或缘觉。"
+  },
+  {
+    "term": "梵王",
+    "reading": "fàn wáng",
+    "meaning": "大梵天王",
+    "note": "色界初禅天的天主。"
+  },
+  {
+    "term": "帝释",
+    "reading": "dì shì",
+    "meaning": "帝释天",
+    "note": "忉利天的天主，佛教的护法神。"
+  },
+  {
+    "term": "毗沙门",
+    "reading": "pí shā mén",
+    "meaning": "多闻天王",
+    "note": "四大天王之一，守护北方。"
+  },
+  {
+    "term": "乾闼婆",
+    "reading": "qián tà pó",
+    "meaning": "天上的乐神",
+    "note": "天龙八部之一。"
+  },
+  {
+    "term": "迦楼罗",
+    "reading": "jiā lóu luó",
+    "meaning": "金翅鸟",
+    "note": "天龙八部之一。"
+  },
+  {
+    "term": "紧那罗",
+    "reading": "jǐn nà luó",
+    "meaning": "歌神",
+    "note": "天龙八部之一。"
+  },
+  {
+    "term": "摩睺罗伽",
+    "reading": "mó hóu luó qié",
+    "meaning": "大蟒神",
+    "note": "天龙八部之一。"
+  },
+  {
+    "term": "人非人",
+    "reading": "rén fēi rén",
+    "meaning": "像人又不是人的众生",
+    "note": "也用作天龙八部的总称。"
+  },
+  {
+    "term": "施无畏者",
+    "reading": "shī wú wèi zhě",
+    "meaning": "给人勇气、除去恐惧的人",
+    "note": "观世音菩萨的另一个称号。"
+  },
+  {
+    "term": "璎珞",
+    "reading": "yīng luò",
+    "meaning": "珠玉串成的饰物",
+    "note": "挂在颈上或身上。"
+  },
+  {
+    "term": "四众",
+    "reading": "sì zhòng",
+    "meaning": "佛的四类弟子",
+    "note": "比丘、比丘尼、优婆塞、优婆夷。"
+  },
+  {
+    "term": "多宝佛",
+    "reading": "duō bǎo fó",
+    "meaning": "过去的一位佛",
+    "note": "《法华经》中，他的宝塔从地下涌出，为佛说法作证。"
+  },
+  {
+    "term": "蚖蛇",
+    "reading": "yuán shé",
+    "meaning": "毒蛇",
+    "note": "“蚖”是一种毒蛇。"
+  },
+  {
+    "term": "澍",
+    "reading": "shù",
+    "meaning": "降下（雨）",
+    "note": "及时雨润泽万物。"
+  },
+  {
+    "term": "无等等",
+    "reading": "wú děng děng",
+    "meaning": "没有什么能与它相等",
+    "note": "形容至高无上。"
+  },
+  {
+    "term": "大人",
+    "reading": "dà rén",
+    "meaning": "菩萨等有大智慧的人",
+    "note": "不是今天说的“成年人”。"
+  },
+  {
+    "term": "四大",
+    "reading": "sì dà",
+    "meaning": "地、水、火、风",
+    "note": "古印度认为构成物质的四种要素。"
+  },
+  {
+    "term": "五阴",
+    "reading": "wǔ yīn",
+    "meaning": "即五蕴",
+    "note": "色、受、想、行、识，即物质、感受、认知、意志、意识。"
+  },
+  {
+    "term": "罪薮",
+    "reading": "zuì sǒu",
+    "meaning": "罪恶聚集的地方",
+    "note": "“薮”原指草木丛生的湖泽。"
+  },
+  {
+    "term": "少欲无为",
+    "reading": "shǎo yù wú wéi",
+    "meaning": "减少欲望，不强求",
+    "note": "这里的“无为”指不被欲望推着去造作。"
+  },
+  {
+    "term": "四魔",
+    "reading": "sì mó",
+    "meaning": "妨碍修行的四种障碍",
+    "note": "烦恼魔、五阴魔、死魔、天魔。"
+  },
+  {
+    "term": "阴界",
+    "reading": "yīn jiè",
+    "meaning": "五阴与三界",
+    "note": "指身心和轮回的束缚，经中比作牢狱。“界”也有人解作十八界。"
+  },
+  {
+    "term": "五欲",
+    "reading": "wǔ yù",
+    "meaning": "对色、声、香、味、触的贪求",
+    "note": "也指财、色、名、食、睡。"
+  },
+  {
+    "term": "三衣",
+    "reading": "sān yī",
+    "meaning": "出家人的三种袈裟",
+    "note": "代表简朴的出家生活。"
+  },
+  {
+    "term": "梵行",
+    "reading": "fàn xíng",
+    "meaning": "清净的修行",
+    "note": "特指断除淫欲的生活。"
+  },
+  {
+    "term": "法身",
+    "reading": "fǎ shēn",
+    "meaning": "佛所证悟的真理之身",
+    "note": "不是血肉之身。这里比作渡人过河的船。"
+  },
+  {
+    "term": "如须弥山佛",
+    "reading": "rú xū mí shān fó",
+    "meaning": "一位佛的名号",
+    "note": "意思是像须弥山一样高大。"
+  },
+  {
+    "term": "首楞严",
+    "reading": "shǒu léng yán",
+    "meaning": "坚固究竟的定",
+    "note": "梵语音译。指彻底稳固、不会被动摇的禅定，也是这部经的名字。"
+  },
+  {
+    "term": "奢摩他",
+    "reading": "shē mó tā",
+    "meaning": "止，静定",
+    "note": "梵语音译。让心停下来、不散乱的修行。"
+  },
+  {
+    "term": "毗婆舍那",
+    "reading": "pí pó shè nà",
+    "meaning": "观，观察",
+    "note": "梵语音译。在安定中清楚地观察，常与奢摩他（止）并称“止观”。"
+  },
+  {
+    "term": "三摩提",
+    "reading": "sān mó tí",
+    "meaning": "定",
+    "note": "梵语音译，与“三昧”“三摩地”同源。指心专注安定的状态。"
+  },
+  {
+    "term": "三摩地",
+    "reading": "sān mó dì",
+    "meaning": "定",
+    "note": "梵语音译，与“三昧”“三摩提”同源。指心专注安定的状态。"
+  },
+  {
+    "term": "三昧",
+    "reading": "sān mèi",
+    "meaning": "定",
+    "note": "梵语音译。指心专注安定的状态。"
+  },
+  {
+    "term": "禅那",
+    "reading": "chán nà",
+    "meaning": "静虑",
+    "note": "梵语音译，简称“禅”。指安静而专注地思惟。"
+  },
+  {
+    "term": "摩登伽",
+    "reading": "mó dēng qié",
+    "meaning": "阿难遇到的女子",
+    "note": "本是种姓的名称。经中一位摩登伽女子用幻术迷住阿难，这部经由此开始。"
+  },
+  {
+    "term": "波斯匿王",
+    "reading": "bō sī nì wáng",
+    "meaning": "舍卫国的国王",
+    "note": "与佛同时代的国王，经中佛和他谈论衰老与不变。"
+  },
+  {
+    "term": "室罗筏城",
+    "reading": "shì luó fá chéng",
+    "meaning": "舍卫城",
+    "note": "古印度城市，佛常在这里说法。"
+  },
+  {
+    "term": "祇陀林",
+    "reading": "qí tuó lín",
+    "meaning": "祇陀太子的园林",
+    "note": "即祇园所在的树林，佛的讲堂就在这里。"
+  },
+  {
+    "term": "祇桓精舍",
+    "reading": "qí huán jīng shè",
+    "meaning": "祇园的寺院",
+    "note": "佛常住说法的地方。"
+  },
+  {
+    "term": "阿难",
+    "reading": "ā nán",
+    "meaning": "佛的弟子",
+    "note": "佛的堂弟，以记忆力好、听法最多著称。这部经的问答大多由他提出。"
+  },
+  {
+    "term": "如来藏",
+    "reading": "rú lái zàng",
+    "meaning": "人人本有的佛性",
+    "note": "指众生本来具有、只是被烦恼遮住的清净本性。"
+  },
+  {
+    "term": "客尘",
+    "reading": "kè chén",
+    "meaning": "来来去去的东西",
+    "note": "像旅店里的客人和空中的灰尘，来去不停。比喻不属于本性的烦恼和外境。"
+  },
+  {
+    "term": "前尘",
+    "reading": "qián chén",
+    "meaning": "眼前的外境",
+    "note": "“尘”指感官接触到的对象。"
+  },
+  {
+    "term": "攀缘",
+    "reading": "pān yuán",
+    "meaning": "心追着外境跑",
+    "note": "像攀着东西不放，心总是依附在外面的事物上。"
+  },
+  {
+    "term": "见精",
+    "reading": "jiàn jīng",
+    "meaning": "能看见的那个功能",
+    "note": "不是看到的东西，而是能看的本身。"
+  },
+  {
+    "term": "演若达多",
+    "reading": "yǎn ruò dá duō",
+    "meaning": "经中发狂的人",
+    "note": "他早晨照镜子，以为自己的头不见了，吓得到处乱跑。比喻本性从未丢失，只是自己迷惑。"
+  },
+  {
+    "term": "劫波罗",
+    "reading": "jié bō luó",
+    "meaning": "一种布料",
+    "note": "经中佛用一条花巾打了六个结，比喻六根的束缚。"
+  },
+  {
+    "term": "兜罗绵",
+    "reading": "dōu luó mián",
+    "meaning": "细软的棉絮",
+    "note": "形容佛的手非常柔软。"
+  },
+  {
+    "term": "圆通",
+    "reading": "yuán tōng",
+    "meaning": "圆满通达",
+    "note": "指修行没有障碍、处处相通。经中二十五位圣者各自说明从哪里入手达到圆通。"
+  },
+  {
+    "term": "无学",
+    "reading": "wú xué",
+    "meaning": "已经修完的人",
+    "note": "小乘修行的最高阶段，再没有需要学的，即阿罗汉。"
+  },
+  {
+    "term": "漏尽",
+    "reading": "lòu jìn",
+    "meaning": "烦恼断尽",
+    "note": "“漏”指烦恼，像器物漏水一样让人流失善心。"
+  },
+  {
+    "term": "缘觉",
+    "reading": "yuán jué",
+    "meaning": "观察因缘而觉悟的人",
+    "note": "又称辟支佛，靠自己观察因缘得到觉悟。"
+  },
+  {
+    "term": "檀越",
+    "reading": "tán yuè",
+    "meaning": "施主",
+    "note": "供养僧人衣食的人。"
+  },
+  {
+    "term": "旃陀罗",
+    "reading": "zhān tuó luó",
+    "meaning": "古印度最低的种姓",
+    "note": "多从事屠宰等工作，当时受人歧视。"
+  },
+  {
+    "term": "刹利",
+    "reading": "chà lì",
+    "meaning": "古印度的王族武士种姓",
+    "note": "又译刹帝利。"
+  },
+  {
+    "term": "自恣",
+    "reading": "zì zì",
+    "meaning": "互相检讨的集会",
+    "note": "安居结束那天，僧人请大家指出自己的过失。不是今天“放纵”的意思。"
+  },
+  {
+    "term": "阿阇黎",
+    "reading": "ā shé lí",
+    "meaning": "导师",
+    "note": "梵语音译。教导弟子规矩和行为的老师。"
+  },
+  {
+    "term": "恶叉聚",
+    "reading": "è chā jù",
+    "meaning": "成串的果实",
+    "note": "恶叉是一种树，果实三个长在一起。比喻迷惑、行为和苦果总是连在一起。"
+  },
+  {
+    "term": "庵摩罗",
+    "reading": "ān mó luó",
+    "meaning": "一种果实",
+    "note": "经中用“看掌中的庵摩罗果”比喻看得非常清楚。"
+  },
+  {
+    "term": "阎浮提",
+    "reading": "yán fú tí",
+    "meaning": "人类居住的大洲",
+    "note": "古印度认为人住在须弥山南边的这块大洲。"
+  },
+  {
+    "term": "由旬",
+    "reading": "yóu xún",
+    "meaning": "古印度的长度单位",
+    "note": "一般说是一天行军的路程，具体长短说法不一。"
+  },
+  {
+    "term": "摩尼",
+    "reading": "mó ní",
+    "meaning": "宝珠",
+    "note": "梵语音译，清净光明的宝珠。"
+  },
+  {
+    "term": "六入",
+    "reading": "liù rù",
+    "meaning": "六种感官的接触",
+    "note": "眼、耳、鼻、舌、身、意，外境由这里进入内心。"
+  },
+  {
+    "term": "十二处",
+    "reading": "shí èr chù",
+    "meaning": "六种感官和六种对象",
+    "note": "眼、耳、鼻、舌、身、意，加上色、声、香、味、触、法。"
+  },
+  {
+    "term": "十八界",
+    "reading": "shí bā jiè",
+    "meaning": "感官、对象和认识",
+    "note": "六根、六尘再加上由此产生的六种认识，共十八类。"
+  },
+  {
+    "term": "六根",
+    "reading": "liù gēn",
+    "meaning": "六种感官",
+    "note": "眼、耳、鼻、舌、身、意。"
+  },
+  {
+    "term": "六尘",
+    "reading": "liù chén",
+    "meaning": "六种感官对象",
+    "note": "色、声、香、味、触、法。"
+  },
+  {
+    "term": "色阴",
+    "reading": "sè yīn",
+    "meaning": "身体和物质",
+    "note": "五阴之一。“阴”与“蕴”同义，是遮盖、积聚的意思。"
+  },
+  {
+    "term": "受阴",
+    "reading": "shòu yīn",
+    "meaning": "感受",
+    "note": "五阴之一，指苦、乐等各种感受。"
+  },
+  {
+    "term": "想阴",
+    "reading": "xiǎng yīn",
+    "meaning": "认知和想象",
+    "note": "五阴之一，指心中取像、分辨。"
+  },
+  {
+    "term": "行阴",
+    "reading": "xíng yīn",
+    "meaning": "不停变化的心念",
+    "note": "五阴之一，像流水一样前后相续。"
+  },
+  {
+    "term": "识阴",
+    "reading": "shí yīn",
+    "meaning": "分别认识的心",
+    "note": "五阴之一，是最细微的一层。"
+  },
+  {
+    "term": "七趣",
+    "reading": "qī qù",
+    "meaning": "七种生命去处",
+    "note": "地狱、饿鬼、畜生、人、神仙、天、阿修罗。"
+  },
+  {
+    "term": "阐提",
+    "reading": "chǎn tí",
+    "meaning": "断了善根的人",
+    "note": "“一阐提”的略称，指不信因果、难以成佛的人。"
+  },
+  {
+    "term": "悉怛多般怛啰",
+    "reading": "xī dá duō bō dá luó",
+    "meaning": "白伞盖",
+    "note": "梵语音译，楞严咒的名称之一，比喻清净的慈悲覆盖一切。"
+  },
+  {
+    "term": "毗奈耶",
+    "reading": "pí nài yē",
+    "meaning": "戒律",
+    "note": "梵语音译，佛教的戒律典籍。"
+  },
+  {
+    "term": "波罗夷",
+    "reading": "bō luó yí",
+    "meaning": "最重的戒罪",
+    "note": "出家人犯了就要离开僧团。"
+  },
+  {
+    "term": "阿鼻",
+    "reading": "ā bí",
+    "meaning": "没有间断",
+    "note": "指受苦没有间断的地狱，又称无间地狱。"
+  },
+  {
+    "term": "外道",
+    "reading": "wài dào",
+    "meaning": "佛教以外的学派",
+    "note": "指在自己的心之外寻求解脱的各种学说。"
+  },
+  {
+    "term": "天魔",
+    "reading": "tiān mó",
+    "meaning": "扰乱修行的魔",
+    "note": "住在欲界最高的天，不愿见人脱离生死。"
+  },
+  {
+    "term": "波旬",
+    "reading": "bō xún",
+    "meaning": "魔王的名字",
+    "note": "经中多次扰乱佛和修行人。"
+  },
+  {
+    "term": "干慧",
+    "reading": "gān huì",
+    "meaning": "还不滋润的智慧",
+    "note": "贪欲已经干枯，但还没有得到佛法之水的滋润，是修行的最初阶段。"
+  },
+  {
+    "term": "等觉",
+    "reading": "děng jué",
+    "meaning": "与佛几乎相等的觉悟",
+    "note": "菩萨的最高阶段，再进一步就是佛。"
+  },
+  {
+    "term": "妙觉",
+    "reading": "miào jué",
+    "meaning": "佛的圆满觉悟",
+    "note": "修行的最后结果。"
+  },
+  {
+    "term": "僧伽梨",
+    "reading": "sēng qié lí",
+    "meaning": "僧人的大衣",
+    "note": "三衣中最大的一件，说法、进城时穿。"
+  },
+  {
+    "term": "涅槃僧",
+    "reading": "niè pán sēng",
+    "meaning": "僧人的裙",
+    "note": "僧人穿在下身的衣服。这里不是指涅槃的僧人。"
+  },
+  {
+    "term": "大势至",
+    "reading": "dà shì zhì",
+    "meaning": "阿弥陀佛身边的菩萨",
+    "note": "经中他说明自己由念佛进入圆通。"
+  },
+  {
+    "term": "俱胝",
+    "reading": "jù zhī",
+    "meaning": "很大的数目",
+    "note": "梵语音译，一般说是千万。"
+  },
+  {
+    "term": "末法",
+    "reading": "mò fǎ",
+    "meaning": "佛法衰微的时代",
+    "note": "佛去世很久以后，懂得和实行佛法的人越来越少的时期。"
+  },
+  {
+    "term": "陀罗尼",
+    "reading": "tuó luó ní",
+    "meaning": "总持，咒语",
+    "note": "梵语音译。原意是牢牢记住而不忘失，也用来称咒语。"
+  },
+  {
+    "term": "无生法忍",
+    "reading": "wú shēng fǎ rěn",
+    "meaning": "安住于不生不灭的道理",
+    "note": "“忍”是认可并安住，不是忍耐。"
+  },
+  {
+    "term": "阳燧",
+    "reading": "yáng suì",
+    "meaning": "对着太阳取火的铜镜",
+    "note": "古人用凹面铜镜聚集阳光点火。"
+  },
+  {
+    "term": "毗舍遮",
+    "reading": "pí shè zhē",
+    "meaning": "食精气的鬼",
+    "note": "梵语音译。"
+  },
+  {
+    "term": "鸠槃茶",
+    "reading": "jiū pán chá",
+    "meaning": "一种鬼",
+    "note": "梵语音译，传说会吸人的精气。"
+  },
+  {
+    "term": "富单那",
+    "reading": "fù dān nà",
+    "meaning": "一种鬼",
+    "note": "梵语音译，传说会使人发热生病。"
+  },
+  {
+    "term": "魑魅",
+    "reading": "chī mèi",
+    "meaning": "山林里的鬼怪",
+    "note": "古代传说中害人的精怪。"
+  },
+  {
+    "term": "五辛",
+    "reading": "wǔ xīn",
+    "meaning": "五种气味辛烈的菜",
+    "note": "大蒜、葱、韭菜一类。经中劝修行人不要吃。"
   }
 ]

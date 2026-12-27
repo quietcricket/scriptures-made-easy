@@ -1,9 +1,9 @@
 import { spawn } from "node:child_process";
-import { mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { buildJobs, translateAll, MODEL } from "../src/translate.js";
+import { buildBatches, translateAll, MODEL } from "../src/translate.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const dataDir = join(here, "..", "data");
@@ -23,9 +23,21 @@ try {
 let chunks = read("chunks.json");
 if (onlySlug) chunks = chunks.filter((c) => c.sutra_slug === onlySlug);
 
-const jobs = buildJobs({ chunks, glossary: read("glossary.json") });
-const remaining = jobs.filter((j) => !existing.some((t) => t._id === j.id)).length;
-console.log(`${jobs.length} jobs for ${chunks.length} chunks — ${remaining} to run`);
+// data/glossary.<slug>.json, where there is one, adds terms and guidance for that text alone.
+const extras = {};
+for (const slug of new Set(chunks.map((c) => c.sutra_slug))) {
+  if (existsSync(join(dataDir, `glossary.${slug}.json`))) extras[slug] = read(`glossary.${slug}.json`);
+}
+
+const jobs = buildBatches({
+  chunks,
+  glossary: read("glossary.json"),
+  existing,
+  extras,
+  size: Number(process.env.FOJING_BATCH ?? 8),
+}).slice(0, Number(process.env.FOJING_LIMIT ?? Infinity));
+const remaining = jobs.reduce((sum, job) => sum + job.items.length, 0);
+console.log(`${chunks.length} chunks — ${remaining} to translate in ${jobs.length} requests`);
 
 const CODEX_TIMEOUT_MS = 180_000;
 
