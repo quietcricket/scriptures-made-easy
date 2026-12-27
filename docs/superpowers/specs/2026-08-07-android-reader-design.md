@@ -143,10 +143,12 @@ Clickable reference: `docs/prototypes/line-reader.html`.
   (`"split": "line"` in `sutras.json`). IDs were re-cut before anything was published; they
   freeze at first publication.
 - **Opening screen.** First visit: a famous line and one button. Later: the line last reached.
-  Below, every sutra with its subject, length and status. 关于 is at the bottom.
-- **Reader.** Original above, modern text below. Tapping a line unfolds 字面 / 白话 / 详解;
-  tapping one keeps it for that line. Dotted words open a note from `data/terms.json`.
-  The bottom bar switches 对读 / 白话 / 原文. The title opens the contents.
+  Below, every sutra with its subject, length and status. 管理经文 at the bottom hides sutras
+  the reader does not want; their progress is kept. 关于 is beside it.
+- **Reader.** One translation, 白话. The bottom bar switches 对读 (both texts) / 白话 / 原文;
+  in the last two, tapping a line reveals the hidden text. Dotted words open a note from
+  `data/terms.json`. The title opens the contents. (Revised 2026-12-27: 字面 and 详解 were
+  dropped. Their existing texts stay in `data/translations.json`, unpublished.)
 - **About.** Purpose, how to read, AI-translation disclosure, source, privacy, and
   清除阅读记录.
 - **Seed.** Bundled content newer than what is stored now replaces it on launch.
