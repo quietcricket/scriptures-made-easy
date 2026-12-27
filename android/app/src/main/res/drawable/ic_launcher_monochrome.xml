@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The foreground in one colour, for themed icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="53.8"
+        android:scaleX="0.84"
+        android:scaleY="0.84">
+        <path
+            android:pathData="M54 28 C45.5 36 43.5 47 54 59 C64.5 47 62.5 36 54 28 Z"
+            android:strokeWidth="4.4"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M41 38.4 C37.8 36.8 34.6 36 31.6 36 C31.2 48 39.5 57.5 54 59 C68.5 57.5 76.8 48 76.4 36 C73.4 36 70.2 36.8 67 38.4"
+            android:strokeWidth="4.4"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M36 70 L72 70"
+            android:strokeWidth="4.4"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M43 79.5 L65 79.5"
+            android:strokeWidth="4.4"
+            android:strokeColor="#99FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

@@ -5,6 +5,7 @@
 
     <application
         android:name=".FojingApp"
+        android:icon="@mipmap/ic_launcher"
         android:label="佛典白话"
         android:supportsRtl="false"
         android:theme="@style/Theme.Fojing">
