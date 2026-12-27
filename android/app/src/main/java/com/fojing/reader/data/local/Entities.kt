@@ -10,6 +10,9 @@ data class SutraEntity(
     val order: Int,
     val chunkCount: Int,
     val contentVersion: Int,
+    val shortTitle: String = title,
+    val description: String = "",
+    val lengthNote: String = "",
 )
 
 @Entity(tableName = "chunk")
@@ -18,6 +21,7 @@ data class ChunkEntity(
     val sutraSlug: String,
     val seq: Int,
     val original: String,
+    val section: String? = null,
 )
 
 @Entity(tableName = "translation", primaryKeys = ["chunkId", "style"])

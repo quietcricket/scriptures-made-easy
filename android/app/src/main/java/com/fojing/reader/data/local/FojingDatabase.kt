@@ -12,7 +12,7 @@ import androidx.room.RoomDatabase
         TranslationEntity::class,
         VariantChoiceEntity::class,
     ],
-    version = 1,
+    version = 2,
     exportSchema = false,
 )
 abstract class FojingDatabase : RoomDatabase() {
@@ -28,7 +28,11 @@ abstract class FojingDatabase : RoomDatabase() {
                 context.applicationContext,
                 FojingDatabase::class.java,
                 "fojing.db",
-            ).build().also { instance = it }
+            )
+                // v2 split passages into lines, so v1 choices no longer point at the same
+                // text. Content is reloaded from the seed. Use real migrations after release.
+                .fallbackToDestructiveMigration()
+                .build().also { instance = it }
         }
     }
 }

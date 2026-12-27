@@ -4,6 +4,7 @@
     <uses-permission android:name="android.permission.INTERNET" />
 
     <application
+        android:name=".FojingApp"
         android:label="佛典白话"
         android:supportsRtl="false"
         android:theme="@style/Theme.Fojing">

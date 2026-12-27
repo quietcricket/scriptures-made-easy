@@ -17,6 +17,9 @@ data class ManifestEntry(
     val order: Int,
     @SerialName("chunk_count") val chunkCount: Int,
     @SerialName("content_version") val contentVersion: Int,
+    @SerialName("short_title") val shortTitle: String = title,
+    val description: String = "",
+    @SerialName("length_note") val lengthNote: String = "",
 )
 
 @Serializable
@@ -32,12 +35,19 @@ data class WireChunk(
     val seq: Int,
     val original: String,
     val translations: Map<String, String> = emptyMap(),
+    val section: String? = null,
 )
+
+/** A hard word: how it is read, what it means, and a short note. */
+@Serializable
+data class Term(val term: String, val reading: String, val meaning: String, val note: String)
 
 object WireFormat {
     private val json = Json { ignoreUnknownKeys = true }
 
     fun parseManifest(text: String): Manifest = json.decodeFromString(text)
+
+    fun parseTerms(text: String): List<Term> = json.decodeFromString(text)
 
     fun parseSutra(text: String): SutraDoc = json.decodeFromString(text)
 }
