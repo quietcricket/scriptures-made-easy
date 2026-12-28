@@ -1,10 +1,10 @@
 import { STYLES, buildSystemPrompt, buildUserPrompt, buildBatchPrompt } from "./styles.js";
+import { CommandNotFound } from "./translators.js";
 
-export const MODEL = "gpt-5.6-sol";
 export const PROMPT_VERSION = 1;
 
 /**
- * One job per (chunk, style). Codex takes a single prompt string, so the system
+ * One job per (chunk, style). The prompt is a single string, so the system
  * and user halves are concatenated here rather than sent as separate roles.
  */
 export function buildJobs({ chunks, glossary }) {
@@ -102,6 +102,7 @@ export async function translateAll({
   jobs,
   existing = [],
   run,
+  model,
   concurrency = 6,
   retries = 3,
   now = () => new Date().toISOString(),
@@ -133,7 +134,7 @@ export async function translateAll({
               chunk_id: item.chunkId,
               style: job.style,
               text: texts[i],
-              model: MODEL,
+              model,
               prompt_version: PROMPT_VERSION,
               created_at: now(),
             };
@@ -144,6 +145,7 @@ export async function translateAll({
           break;
         } catch (error) {
           lastError = error;
+          if (error instanceof CommandNotFound) throw error;
         }
       }
 

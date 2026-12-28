@@ -63,10 +63,40 @@ Open an issue first so that two people don't work on the same text. Then:
 1. Put the original in `raw/<slug>.txt`, one line per sentence, and note its source.
 2. Add an entry to `sutras.json`, following the existing ones. Keys in `sections` are the number of each section's first line, counted from 0.
 3. Run `npm run chunk` to create the line IDs.
-4. Write your translation into `translations.json`, or run `npm run translate <slug>` for a machine draft to revise line by line. The draft needs the [Codex CLI](https://github.com/openai/codex), signed in, and uses your own allowance.
+4. Translate it, whichever way suits you. See "Ways to translate" below.
 5. Credit the source on the about page (`AboutScreen.kt`), add 1 to `SUTRAS` in `ReaderFlowTest.kt`, then check and submit as in step 4 above.
 
 Please don't add, remove or split lines in the originals already here. IDs follow line numbers, so every later translation would move to the wrong line.
+
+### Ways to translate
+
+Any method is welcome: translate it yourself, revise a draft from any AI tool, or mix the two. Each line records who or what translated it in `model`. Whichever you choose, please read every line against the original before you submit it.
+
+**By hand**, or with the help of any chat app. Export the lines that have no translation yet:
+
+```bash
+npm run translate -- <slug> --worksheet draft.json
+```
+
+Fill in `text` for as many lines as you like, then import them:
+
+```bash
+npm run translate -- <slug> --import draft.json
+```
+
+Imported lines are recorded as `human`. If an AI wrote them, add `--model <model name>`.
+
+**With a command-line tool.** It gets the original, the lines around it and the fixed renderings, a few lines at a time, and an interrupted run picks up where it stopped:
+
+```bash
+npm run translate -- <slug>                  # Codex CLI (the default)
+npm run translate -- <slug> --with claude    # Claude Code
+npm run translate -- <slug> --with "ollama run qwen3" --model qwen3
+```
+
+`--with` takes any command that reads a prompt on standard input and prints the answer. You install and sign in to the tool yourself, and any cost or usage is yours. Add `--limit 2` first to try two requests.
+
+None of these ever change a line that already has a translation.
 
 ## Development
 

@@ -80,10 +80,40 @@ npm test
 1. 把原文放进 `raw/<经名>.txt`，一行一句，写明来源。
 2. 在 `sutras.json` 里加一项，照已有的经填写。`sections` 的编号是每段第一句的编号，从 0 开始。
 3. 运行 `npm run chunk` 生成句子编号。
-4. 自己把译文写进 `translations.json`，或运行 `npm run translate <经名>` 先得到机器初稿再逐句修改。机器翻译需要安装 [Codex CLI](https://github.com/openai/codex) 并登录，会占用您自己的额度。
+4. 翻译，方法任选，见下面的“怎样翻译”。
 5. 在应用的“关于”页（`AboutScreen.kt`）注明原文出处，把 `ReaderFlowTest.kt` 里的 `SUTRAS` 加 1，再按上面第 4 步检查并提交。
 
 已有的经文请不要增删或拆分原文的行：编号按行计算，改动会让后面的译文全部错位。
+
+### 怎样翻译
+
+用什么方法都可以：自己译、用任何人工智能工具起草再修改，或者两者结合。每一句都会在 `model` 里记下是谁译的。不管用哪种方法，提交前请逐句对照原文读一遍。
+
+**自己译**，或者用任何聊天工具帮忙。先导出还没有译文的句子：
+
+```bash
+npm run translate -- <经名> --worksheet 译稿.json
+```
+
+在每一句的 `text` 里填上译文，可以只填一部分，然后导入：
+
+```bash
+npm run translate -- <经名> --import 译稿.json
+```
+
+导入的译文记为 `human`。如果是人工智能译的，请加上 `--model <模型名>`。
+
+**让命令行工具起草。** 程序会把原文、前后文和统一译名一起交给它，一次几句，中断后可以接着跑：
+
+```bash
+npm run translate -- <经名>                  # Codex CLI（默认）
+npm run translate -- <经名> --with claude    # Claude Code
+npm run translate -- <经名> --with "ollama run qwen3" --model qwen3
+```
+
+`--with` 可以是任何从标准输入读取提示、把回答打印出来的命令。工具需要您自己安装和登录，费用或额度也由您自己承担。先加 `--limit 2` 试两次，看看效果。
+
+已有译文的句子，以上方法都不会改动。
 
 ## 开发
 

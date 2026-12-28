@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { buildBatches, buildJobs, parseBatch, translateAll, MODEL, PROMPT_VERSION } from "../tools/pipeline/src/translate.js";
+import { buildBatches, buildJobs, parseBatch, translateAll, PROMPT_VERSION } from "../tools/pipeline/src/translate.js";
 
 const chunks = [
   { _id: "x-0000", sutra_slug: "x", seq: 0, original: "甲。" },
@@ -48,6 +48,7 @@ describe("translateAll", () => {
     const { translations, failures } = await translateAll({
       jobs,
       run: async () => "译文",
+      model: "some-model",
       now: NOW,
     });
 
@@ -56,7 +57,7 @@ describe("translateAll", () => {
     expect(translations[0]).toMatchObject({
       style: expect.any(String),
       text: "译文",
-      model: MODEL,
+      model: "some-model",
       prompt_version: PROMPT_VERSION,
       created_at: "2026-08-07T00:00:00.000Z",
     });
@@ -89,7 +90,7 @@ describe("translateAll", () => {
       jobs: [{ id: "a::plain", chunkId: "a", style: "plain", prompt: "p" }],
       run: async () => {
         attempts++;
-        if (attempts < 3) throw new Error("codex blew up");
+        if (attempts < 3) throw new Error("the tool blew up");
         return "终于成功";
       },
       retries: 3,

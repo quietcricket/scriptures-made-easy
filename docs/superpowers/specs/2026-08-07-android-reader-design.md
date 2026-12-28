@@ -236,6 +236,12 @@ CBETA text
 The publish step replaces the superseded design's CloudBase seeding. It is the only
 pipeline stage that changed.
 
+> **Updated 2026-12-28.** Translation no longer depends on Codex or on one model. Lines can come
+> from a filled-in worksheet or from any command that reads a prompt and prints an answer
+> (`codex` and `claude` are built in), eight lines to a request. Only `plain` is translated, and
+> each record names its model. See "Ways to translate" in `README.en.md`. The rest of this
+> section describes the first run.
+
 **Model:** `gpt-5.6-sol`, driven through the locally installed Codex CLI
 (`codex exec`), authenticated by the developer's existing ChatGPT login. There is no API
 key and no per-token billing. Classical-to-modern translation is a judgment task and the

@@ -1,27 +1,96 @@
-import { spawn } from "node:child_process";
-import { existsSync, mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { existsSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { buildBatches, translateAll, MODEL } from "../src/translate.js";
+import { parseArgs } from "node:util";
+import { buildBatches, translateAll } from "../src/translate.js";
+import { chooseTranslator, CommandNotFound, runCommand } from "../src/translators.js";
+import { buildWorksheet, readWorksheet } from "../src/worksheet.js";
+
+const USAGE = `npm run translate -- [slug] [options]
+
+  --with <tool>        codex (default), claude, or any command that reads a prompt
+                       on stdin and prints the answer, e.g. "ollama run qwen3"
+  --model <name>       which model to use; for your own command, the name to record
+  --limit <n>          stop after n requests, for a trial
+  --worksheet <file>   write the untranslated lines to a file, to fill in by hand
+  --import <file>      add the filled lines (recorded as "human" unless --model is given)
+
+Lines that already have a translation are always left alone.`;
+
+function fail(message) {
+  console.error(message);
+  process.exit(1);
+}
+
+let args;
+try {
+  args = parseArgs({
+    allowPositionals: true,
+    options: {
+      with: { type: "string" },
+      model: { type: "string" },
+      limit: { type: "string" },
+      worksheet: { type: "string" },
+      import: { type: "string" },
+      help: { type: "boolean" },
+    },
+  });
+} catch (error) {
+  fail(`${error.message}\n\n${USAGE}`);
+}
+const { values: options, positionals } = args;
+if (options.help) {
+  console.log(USAGE);
+  process.exit(0);
+}
 
 const here = dirname(fileURLToPath(import.meta.url));
 const dataDir = join(here, "..", "data");
 const translationsPath = join(dataDir, "translations.json");
 
-const onlySlug = process.argv[2] ?? null; // e.g. `npm run translate xinjing`
+const onlySlug = positionals[0] ?? null;
 
 const read = (name) => JSON.parse(readFileSync(join(dataDir, name), "utf8"));
 
 let existing = [];
 try {
   existing = JSON.parse(readFileSync(translationsPath, "utf8"));
-} catch {
-  // First run — nothing to resume from.
+} catch (error) {
+  // Absent on a first run. Anything else, such as a damaged file, must not be taken for empty and overwritten.
+  if (error.code !== "ENOENT") fail(`cannot read translations.json: ${error.message}`);
 }
 
 let chunks = read("chunks.json");
 if (onlySlug) chunks = chunks.filter((c) => c.sutra_slug === onlySlug);
+if (chunks.length === 0) fail(`no lines for "${onlySlug}": add it to sutras.json and run npm run chunk first`);
+
+if (options.worksheet) {
+  if (existsSync(options.worksheet)) fail(`${options.worksheet} already exists`);
+  const rows = buildWorksheet({ chunks, existing });
+  writeFileSync(options.worksheet, JSON.stringify(rows, null, 2) + "\n");
+  console.log(`wrote ${rows.length} untranslated lines to ${options.worksheet}`);
+  process.exit(0);
+}
+
+if (options.import) {
+  try {
+    const rows = JSON.parse(readFileSync(options.import, "utf8"));
+    const { records, skipped } = readWorksheet({ rows, chunks, existing, model: options.model });
+    flush([...existing, ...records]);
+    console.log(`added ${records.length} translations`);
+    if (skipped.length > 0) console.log(`already translated, left alone: ${skipped.join(", ")}`);
+  } catch (error) {
+    fail(`nothing imported: ${error.message}`);
+  }
+  process.exit(0);
+}
+
+let translator;
+try {
+  translator = chooseTranslator({ using: options.with, model: options.model });
+} catch (error) {
+  fail(error.message);
+}
 
 // data/glossary.<slug>.json, where there is one, adds terms and guidance for that text alone.
 const extras = {};
@@ -35,79 +104,9 @@ const jobs = buildBatches({
   existing,
   extras,
   size: Number(process.env.FOJING_BATCH ?? 8),
-}).slice(0, Number(process.env.FOJING_LIMIT ?? Infinity));
+}).slice(0, Number(options.limit ?? Infinity));
 const remaining = jobs.reduce((sum, job) => sum + job.items.length, 0);
-console.log(`${chunks.length} chunks — ${remaining} to translate in ${jobs.length} requests`);
-
-const CODEX_TIMEOUT_MS = 180_000;
-
-/**
- * One `codex exec` per job. The reply is read from -o rather than parsed out of stdout.
- *
- * stdio MUST be ["ignore", "pipe", "pipe"] here. If Node is allowed to give the child
- * an open stdin *pipe* (the default when spawning, and what `promisify(execFile)` also
- * does), `codex exec` detects the piped stdin and blocks forever waiting to
- * "read additional input from stdin" that this caller never sends and never closes.
- * Every invocation hangs indefinitely — it looks like a rate-limit or concurrency
- * problem but is actually just an unread, unclosed pipe. Ignoring stdin outright is
- * what makes codex treat the run as non-interactive and proceed immediately.
- */
-function runCodex(prompt) {
-  const dir = mkdtempSync(join(tmpdir(), "fojing-"));
-  const outFile = join(dir, "out.txt");
-
-  return new Promise((resolve, reject) => {
-    const child = spawn(
-      "codex",
-      [
-        "exec",
-        "-m", MODEL,
-        "--ignore-user-config",
-        "--sandbox", "read-only",
-        "--ephemeral",
-        "--skip-git-repo-check",
-        "-C", dir,
-        "-o", outFile,
-        prompt,
-      ],
-      { stdio: ["ignore", "pipe", "pipe"] },
-    );
-
-    let stderr = "";
-    child.stderr.on("data", (chunk) => {
-      stderr += chunk;
-    });
-    // stdout is not consumed for its content (the reply comes from -o), but it must
-    // still be drained so the child cannot block on a full pipe buffer.
-    child.stdout.on("data", () => {});
-
-    const timer = setTimeout(() => {
-      child.kill("SIGKILL");
-      reject(new Error(`codex exec timed out after ${CODEX_TIMEOUT_MS}ms`));
-    }, CODEX_TIMEOUT_MS);
-    timer.unref?.();
-
-    child.on("error", (error) => {
-      clearTimeout(timer);
-      reject(error);
-    });
-
-    child.on("close", (code) => {
-      clearTimeout(timer);
-      if (code === 0) {
-        try {
-          resolve(readFileSync(outFile, "utf8"));
-        } catch (error) {
-          reject(error);
-        }
-      } else {
-        reject(new Error(`codex exec exited ${code}: ${stderr.trim()}`));
-      }
-    });
-  }).finally(() => {
-    rmSync(dir, { recursive: true, force: true });
-  });
-}
+console.log(`${chunks.length} chunks — ${remaining} to translate in ${jobs.length} requests to ${translator.model}`);
 
 // Writes atomically: a kill mid-write must never leave translations.json truncated
 // or corrupt, since the next run loads it straight back in as `existing`.
@@ -125,10 +124,11 @@ function flush(records) {
 const persisted = [...existing];
 let sinceFlush = 0;
 
-const { translations, failures } = await translateAll({
+const result = await translateAll({
   jobs,
   existing,
-  run: runCodex,
+  model: translator.model,
+  run: (prompt) => runCommand(translator.command, prompt),
   concurrency: Number(process.env.FOJING_CONCURRENCY ?? 6),
   onProgress: (done, total) => {
     if (done % 10 === 0 || done === total) console.log(`  ${done}/${total}`);
@@ -141,7 +141,11 @@ const { translations, failures } = await translateAll({
       sinceFlush = 0;
     }
   },
+}).catch((error) => {
+  if (!(error instanceof CommandNotFound)) throw error;
+  fail(`${error.message}\nInstall it, or choose another tool with --with. See npm run translate -- --help`);
 });
+const { translations, failures } = result;
 
 // Sorted so re-runs produce a stable diff rather than reordering the whole file.
 translations.sort((a, b) => a._id.localeCompare(b._id));
